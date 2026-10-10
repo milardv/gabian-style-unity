@@ -1,0 +1,14 @@
+{
+  "id": "boat-fishing",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/boat-fishing/boat-fishing-unpacked/source/untitled1.glb",
+  "size": [
+    15.69858455657959,
+    12.114749908447266,
+    11.312365531921387
+  ],
+  "originalTriangles": 27320,
+  "nearTriangles": 18000,
+  "farTriangles": 3000,
+  "materials": 5,
+  "textures": 4
+}

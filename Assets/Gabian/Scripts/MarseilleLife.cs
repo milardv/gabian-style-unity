@@ -1,0 +1,14 @@
+using System.Collections.Generic;using UnityEngine;
+namespace GabianStyle {
+// Original fictional scenes, anchored geographically. No real event or third-party team branding.
+public class MarseilleLife:MonoBehaviour {
+ public GabianGame game;readonly List<Transform> people=new List<Transform>();bool beach,stadium;float refresh;AudioSource breeze;
+ Vector3 Local(float lon,float lat){const double R=6378137;double scale=System.Math.Cos(43.29648*System.Math.PI/180),mx=R*5.36978*System.Math.PI/180,my=R*System.Math.Log(System.Math.Tan(System.Math.PI/4+43.29648*System.Math.PI/360));return new Vector3((float)((R*lon*System.Math.PI/180-mx)*scale),0,(float)((R*System.Math.Log(System.Math.Tan(System.Math.PI/4+lat*System.Math.PI/360))-my)*scale));}
+ Transform Person(Vector3 p,Color color){var root=new GameObject("Habitant fictif").transform;root.SetParent(transform);root.position=p;foreach(var part in new[]{new Vector3(0,.85f,0),new Vector3(0,1.65f,0)}){var go=GameObject.CreatePrimitive(part.y>1?PrimitiveType.Sphere:PrimitiveType.Capsule);go.transform.SetParent(root,false);go.transform.localPosition=part;go.transform.localScale=part.y>1?Vector3.one*.32f:new Vector3(.42f,.55f,.32f);go.GetComponent<MeshRenderer>().sharedMaterial=part.y>1?game.white:GabianArt.MakeLit(color);Destroy(go.GetComponent<Collider>());}return root;}
+ void Start(){breeze=gameObject.AddComponent<AudioSource>();breeze.loop=true;breeze.volume=.045f;int rate=22050;var samples=new float[rate*4];var random=new System.Random(19);float last=0;for(int i=0;i<samples.Length;i++){last=last*.97f+((float)random.NextDouble()*2-1)*.03f;samples[i]=last;}var clip=AudioClip.Create("Souffle marin original",samples.Length,1,rate,false);clip.SetData(samples,0);breeze.clip=clip;}
+ void Update(){if(game==null||game.world==null)return;if(game.started&&!breeze.isPlaying)breeze.Play();breeze.volume=game.paused?0:.025f;refresh+=Time.deltaTime;if(refresh<2)return;refresh=0;
+  var p=Local(5.3722f,43.2510f);if(!beach&&game.world.HasGround(p.x,-p.z)){beach=true;for(int i=0;i<16;i++){var at=p+new Vector3(Mathf.Sin(i*2.4f)*22,0,Mathf.Cos(i*2.4f)*17);at.y=game.world.Height(at.x,-at.z)+.15f;people.Add(Person(at,i%2==0?new Color(.83f,.26f,.12f):new Color(.09f,.3f,.65f)));}}
+  var v=Local(5.3959f,43.2698f);if(!stadium&&game.world.HasGround(v.x,-v.z)){stadium=true;for(int i=0;i<4;i++){var at=v+new Vector3((i-1.5f)*30,0,30);at.y=game.world.Height(at.x,-at.z,true)+2;var go=new GameObject("Fumigène — match fictif");go.transform.SetParent(transform);go.transform.position=at;var ps=go.AddComponent<ParticleSystem>();var main=ps.main;main.startColor=new Color(.38f,.64f,.9f,.28f);main.startLifetime=6;main.startSize=3;main.startSpeed=3;main.maxParticles=80;var renderer=go.GetComponent<ParticleSystemRenderer>();renderer.sharedMaterial=game.smoke;var emission=ps.emission;emission.rateOverTime=5;var force=ps.forceOverLifetime;force.enabled=true;force.x=1;force.y=.6f;ps.Play();}}
+ }
+}
+}

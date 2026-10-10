@@ -1,0 +1,3 @@
+import {createFlight,stepFlight} from '../../gabian-style/public/flight/physics.js';
+import {writeFileSync} from 'node:fs';
+const cases=[];for(const [name,input] of [['cruise',{targetSpeed:14}],['left',{targetSpeed:14,turn:-1}],['right',{targetSpeed:14,turn:1}],['climb',{targetSpeed:20,climb:1}],['glide',{targetSpeed:14,glide:true}],['nitro',{targetSpeed:14,nitro:true}]]){const s=createFlight(0,0,120);for(let i=0;i<600;i++)stepFlight(s,input,1/60);cases.push({name,input,...s});}writeFileSync(new URL('../Assets/Gabian/Tests/Editor/flight-reference.json',import.meta.url),JSON.stringify({cases},null,2));console.log('6 reference scenarios generated from original JS flight physics');

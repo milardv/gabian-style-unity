@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editor",
+      "filter": "FlightTests"
+    },
+    "result": {
+      "Summary": {
+        "Total": 4,
+        "Passed": 4,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "FlightTests.GlideHasNoThrustAndWingsSettle",
+          "Status": "Passed",
+          "Duration": 0.0131874,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "FlightTests.GroundCollisionAndBoundaryAreHandled",
+          "Status": "Passed",
+          "Duration": 0.0007923,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "FlightTests.LeftAndRightHaveOppositeHeadingChanges",
+          "Status": "Passed",
+          "Duration": 0.0003892,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "FlightTests.PortMatchesOriginalSixTenSecondScenarios",
+          "Status": "Passed",
+          "Duration": 0.0016894,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 0.76,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: FlightTests",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "/home/valm/IdeaProjects/gabian-style-unity"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

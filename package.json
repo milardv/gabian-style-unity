@@ -1,0 +1,1 @@
+{"name":"gabian-style-unity-web","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"start":"node Tools/serve.mjs","prepare:data":"python3 Tools/prepare-data.py && node Tools/prepare-buildings.mjs","reference:flight":"node Tools/flight-reference.mjs"}}

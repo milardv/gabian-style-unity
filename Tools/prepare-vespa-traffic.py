@@ -1,0 +1,4 @@
+import bpy,pathlib
+root=pathlib.Path(__file__).resolve().parents[1];bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.fbx(filepath=str(root/'Assets/Gabian/Models/Vespa/Vespa.fbx'));objects=[o for o in bpy.context.scene.objects if o.type=='MESH'];bpy.ops.object.select_all(action='DESELECT')
+for o in objects:o.select_set(True)
+bpy.context.view_layer.objects.active=objects[0];bpy.ops.object.join();obj=bpy.context.object;total=sum(len(p.vertices)-2 for p in obj.data.polygons);dec=obj.modifiers.new('Traffic simplification','DECIMATE');dec.ratio=min(1,7000/total);bpy.ops.object.modifier_apply(modifier=dec.name);bpy.ops.export_scene.fbx(filepath=str(root/'Assets/Gabian/Models/Vespa/VespaTraffic.fbx'),use_selection=True,axis_forward='-Z',axis_up='Y',bake_anim=False);print('Vespa traffic:',sum(len(p.vertices)-2 for p in obj.data.polygons),'triangles')

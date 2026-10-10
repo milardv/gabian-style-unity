@@ -1,0 +1,14 @@
+{
+  "id": "boat-a",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/boat-a/boat-a-unpacked/source/Boat A-unpacked/Boat A/Boat A.obj",
+  "size": [
+    4.008620262145996,
+    1.2785170078277588,
+    4.877912998199463
+  ],
+  "originalTriangles": 459525,
+  "nearTriangles": 17999,
+  "farTriangles": 2999,
+  "materials": 24,
+  "textures": 22
+}

@@ -1,0 +1,14 @@
+{
+  "id": "rowing-boat",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/rowing-boat/rowing-boat-unpacked/source/Cinnamon_Wind.fbx",
+  "size": [
+    6.853266716003418,
+    10.900643348693848,
+    2.439972400665283
+  ],
+  "originalTriangles": 4744,
+  "nearTriangles": 4744,
+  "farTriangles": 3000,
+  "materials": 1,
+  "textures": 1
+}

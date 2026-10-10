@@ -1,0 +1,14 @@
+{
+  "id": "tow-boat",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/tow-boat/tow-boat-unpacked/source/Untitled-unpacked/Untitled.obj",
+  "size": [
+    2.9667599201202393,
+    8.607979774475098,
+    4.3657331466674805
+  ],
+  "originalTriangles": 146636,
+  "nearTriangles": 18000,
+  "farTriangles": 2998,
+  "materials": 1,
+  "textures": 0
+}

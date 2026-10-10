@@ -1,0 +1,14 @@
+{
+  "id": "fishing-boat",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/fishing-boat/fishing-boat-unpacked/source/Lopo_Boat.fbx",
+  "size": [
+    2.2937984466552734,
+    6.205267906188965,
+    5.671555042266846
+  ],
+  "originalTriangles": 3761,
+  "nearTriangles": 3761,
+  "farTriangles": 3000,
+  "materials": 2,
+  "textures": 2
+}

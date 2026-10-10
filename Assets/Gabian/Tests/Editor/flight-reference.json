@@ -1,0 +1,147 @@
+{
+  "cases": [
+    {
+      "name": "cruise",
+      "input": {
+        "targetSpeed": 14
+      },
+      "x": 139.99999999999974,
+      "z": -8.572527594031364e-15,
+      "altitude": 120,
+      "heading": 1.5707963267948966,
+      "speed": 14,
+      "roll": 0,
+      "gamma": 0,
+      "pitch": 0.05271996883019172,
+      "flap": 0.41109415332326094,
+      "thrust": 1.4388295366513955,
+      "boost": false,
+      "nitro": false,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": 0
+    },
+    {
+      "name": "left",
+      "input": {
+        "targetSpeed": 14,
+        "turn": -1
+      },
+      "x": -7.094654378387321,
+      "z": -13.515177998017904,
+      "altitude": 120,
+      "heading": -9.386945852289722,
+      "speed": 14,
+      "roll": -1.0199999999999982,
+      "gamma": 2.7491236800241966e-17,
+      "pitch": 0.10073251556412825,
+      "flap": 0.5568068598373894,
+      "thrust": 1.9488240095146938,
+      "boost": false,
+      "nitro": false,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": 3.848773152033875e-16
+    },
+    {
+      "name": "right",
+      "input": {
+        "targetSpeed": 14,
+        "turn": 1
+      },
+      "x": -7.094654378387401,
+      "z": 13.515177998017823,
+      "altitude": 120,
+      "heading": 12.528538505879515,
+      "speed": 14,
+      "roll": 1.0199999999999982,
+      "gamma": 2.7491236800241966e-17,
+      "pitch": 0.10073251556412825,
+      "flap": 0.5568068598373894,
+      "thrust": 1.9488240095146938,
+      "boost": false,
+      "nitro": false,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": 3.848773152033875e-16
+    },
+    {
+      "name": "climb",
+      "input": {
+        "targetSpeed": 20,
+        "climb": 1
+      },
+      "x": 157.21960457927696,
+      "z": -9.626924275561202e-15,
+      "altitude": 185.09524716690288,
+      "heading": 1.5707963267948966,
+      "speed": 17.018321484290663,
+      "roll": 0,
+      "gamma": 0.42999313357457053,
+      "pitch": 0.46242111442907496,
+      "flap": 0.9999999999861121,
+      "thrust": 6,
+      "boost": false,
+      "nitro": false,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": 7.094335115762421
+    },
+    {
+      "name": "glide",
+      "input": {
+        "targetSpeed": 14,
+        "glide": true
+      },
+      "x": 108.62963678952507,
+      "z": -6.65164684934158e-15,
+      "altitude": 113.68988622931988,
+      "heading": 1.5707963267948966,
+      "speed": 8.85754372818033,
+      "roll": 0,
+      "gamma": -0.06499902809140959,
+      "pitch": 0.06626024436863484,
+      "flap": 0,
+      "thrust": 0,
+      "boost": false,
+      "nitro": false,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": -0.5753264202661698
+    },
+    {
+      "name": "nitro",
+      "input": {
+        "targetSpeed": 14,
+        "nitro": true
+      },
+      "x": 905.8886277960823,
+      "z": -5.5469680420723064e-14,
+      "altitude": 120,
+      "heading": 1.5707963267948966,
+      "speed": 99.99008627769115,
+      "roll": 0,
+      "gamma": 1.311011739121773e-19,
+      "pitch": 0.0010335194197095723,
+      "flap": 0.9999999999861121,
+      "thrust": 63.593779479683405,
+      "boost": false,
+      "nitro": true,
+      "stalled": false,
+      "collided": false,
+      "boundaryHit": false,
+      "time": 10.000000000000076,
+      "climb": 1.3108817690585199e-17
+    }
+  ]
+}

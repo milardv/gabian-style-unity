@@ -1,0 +1,31 @@
+{
+  "samples": [
+    {
+      "name": "Idle",
+      "maximumBoneMovement": 0.0184777044
+    },
+    {
+      "name": "Jump",
+      "maximumBoneMovement": 1.52918088
+    },
+    {
+      "name": "Run",
+      "maximumBoneMovement": 0.677240968
+    },
+    {
+      "name": "Walk",
+      "maximumBoneMovement": 0.6514379
+    }
+  ],
+  "wall": "Fa\u00e7ades g\u00e9n\u00e9r\u00e9es",
+  "distance": 70.7327957,
+  "origin": "(-291.34, 2.30, -471.33)",
+  "normal": "(-0.99, 0.00, -0.16)",
+  "painted": true,
+  "before": 0,
+  "after": 1,
+  "running": "Run",
+  "jump": "Jump",
+  "airborne": true,
+  "note": "Actual imported clip sampling checked after correcting Blender action-slot binding. Wall raycast and painting checked against streamed map fa\u00e7ade."
+}

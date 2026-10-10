@@ -1,0 +1,14 @@
+{
+  "id": "type-054a-class-frigate",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/type-054a-class-frigate/type-054a-class-frigate-unpacked/source/Type-054A Class Frigate-unpacked/Type 054A Class Frigate.obj",
+  "size": [
+    17.741741180419922,
+    135.46145629882812,
+    34.24883270263672
+  ],
+  "originalTriangles": 67936,
+  "nearTriangles": 24969,
+  "farTriangles": 6156,
+  "materials": 6,
+  "textures": 4
+}

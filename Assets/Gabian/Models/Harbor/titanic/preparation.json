@@ -1,0 +1,14 @@
+{
+  "id": "titanic",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/titanic/Titanic.obj",
+  "size": [
+    10.38772201538086,
+    1.1748106479644775,
+    2.778332471847534
+  ],
+  "originalTriangles": 2382985,
+  "nearTriangles": 827982,
+  "farTriangles": 822999,
+  "materials": 34,
+  "textures": 4
+}

@@ -1,0 +1,14 @@
+{
+  "id": "boat-4d",
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/Harbor/boat-4d/boat-4d-unpacked/source/Boat 4D-unpacked/Boat 4D/Boat 4D.obj",
+  "size": [
+    5.163139820098877,
+    13.732969284057617,
+    10.879056930541992
+  ],
+  "originalTriangles": 328375,
+  "nearTriangles": 21862,
+  "farTriangles": 21535,
+  "materials": 31,
+  "textures": 22
+}

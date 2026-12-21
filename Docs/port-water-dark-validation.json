@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-14T08:44:22.368564+00:00",
+  "cause": "Previous rectangle stopped at X=285 m, while masked basin water extends to X=340.08 m.",
+  "fix": "Shared larger harbour envelope, coastline mask preserved, dark blue-green water and sheltered waves in GabianSea.hlsl.",
+  "tests": {
+    "status": "completed",
+    "duration": 0.48,
+    "summary": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    },
+    "results": [
+      {
+        "FullName": "VieuxPortRenderingTests.HalfOfVieuxPortBerthsRemainStableAndOtherPortsArePreserved",
+        "Status": "Passed",
+        "Duration": 0.0409238,
+        "Message": null,
+        "StackTrace": null
+      },
+      {
+        "FullName": "VieuxPortRenderingTests.WaterHidesPhotographedBoatsWhileQuaysAndOtherSectorsKeepTheirPhotos(-200,-200)",
+        "Status": "Passed",
+        "Duration": 0.1144136,
+        "Message": null,
+        "StackTrace": null
+      },
+      {
+        "FullName": "VieuxPortRenderingTests.WaterHidesPhotographedBoatsWhileQuaysAndOtherSectorsKeepTheirPhotos(320,-200)",
+        "Status": "Passed",
+        "Duration": 0.0758017,
+        "Message": null,
+        "StackTrace": null
+      },
+      {
+        "FullName": "VieuxPortRenderingTests.WaterHidesPhotographedBoatsWhileQuaysAndOtherSectorsKeepTheirPhotos(330,-50)",
+        "Status": "Passed",
+        "Duration": 0.0403117,
+        "Message": null,
+        "StackTrace": null
+      },
+      {
+        "FullName": "VieuxPortRenderingTests.WaterHidesPhotographedBoatsWhileQuaysAndOtherSectorsKeepTheirPhotos(320,-400)",
+        "Status": "Passed",
+        "Duration": 0.0364722,
+        "Message": null,
+        "StackTrace": null
+      }
+    ]
+  },
+  "preview": "validation/port-water-dark.png",
+  "previewMethod": "Unity MCP RunCommand; actual four terrain sectors viewed from 15 m, isolated preview scene. Clear daytime lighting, fog disabled for inspection, previous editor globals restored.",
+  "build": {
+    "result": "Succeeded",
+    "seconds": 54.711953
+  },
+  "shaderCompilerMessages": 0,
+  "browser": {
+    "ready": true,
+    "frames": 329,
+    "sectors": 4,
+    "dataError": "",
+    "pageErrors": [],
+    "screenshot": "validation/port-water-web.png"
+  }
+}

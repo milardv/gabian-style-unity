@@ -1,0 +1,397 @@
+{
+  "summary": {
+    "total": 55,
+    "passed": 55,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "duration": 0.68,
+  "results": [
+    {
+      "FullName": "AircraftPhysicsTests.AccelerateRotateAndClimb",
+      "Status": "Passed",
+      "Duration": 0.0139802,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.BankTurnsAircraft",
+      "Status": "Passed",
+      "Duration": 0.0004981,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.CannotRetractGearOnGround",
+      "Status": "Passed",
+      "Duration": 0.0001849,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.EngineOffGlidesWithoutAccelerating",
+      "Status": "Passed",
+      "Duration": 0.0049052,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.FlapsLowerStallSpeed",
+      "Status": "Passed",
+      "Duration": 0.0001765,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.GearAndFlapsRespectExtensionSpeed",
+      "Status": "Passed",
+      "Duration": 0.000398,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.GearUpLandingFails",
+      "Status": "Passed",
+      "Duration": 0.0001122,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.LandStopBoardAndTakeoffAgain",
+      "Status": "Passed",
+      "Duration": 0.0012302,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.NoVerticalTakeoff",
+      "Status": "Passed",
+      "Duration": 0.0001245,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.StallMakesAircraftSink",
+      "Status": "Passed",
+      "Duration": 0.0003826,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AircraftPhysicsTests.WaterIsNotRunway",
+      "Status": "Passed",
+      "Duration": 0.0002631,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "FlightTests.GlideHasNoThrustAndWingsSettle",
+      "Status": "Passed",
+      "Duration": 0.0021949,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "FlightTests.GroundCollisionAndBoundaryAreHandled",
+      "Status": "Passed",
+      "Duration": 0.0012664,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "FlightTests.LeftAndRightHaveOppositeHeadingChanges",
+      "Status": "Passed",
+      "Duration": 0.0006344,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "FlightTests.PortMatchesOriginalSixTenSecondScenarios",
+      "Status": "Passed",
+      "Duration": 0.0022956,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.BoatDrivingTests.BoardingUsesHullInsteadOfDistantCentre",
+      "Status": "Passed",
+      "Duration": 0.0017882,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.BoatDrivingTests.BoardingUsesRotatedHull",
+      "Status": "Passed",
+      "Duration": 0.0001783,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.BoatDrivingTests.CustomSpeedOverridesDefault",
+      "Status": "Passed",
+      "Duration": 0.0005299,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.BoatDrivingTests.DifferentModelsHaveDifferentSpeeds",
+      "Status": "Passed",
+      "Duration": 0.0005129,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.GraffitiTests.DistantWallCannotBePainted",
+      "Status": "Passed",
+      "Duration": 0.0104188,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.GraffitiTests.OwnBodyDoesNotHideWall",
+      "Status": "Passed",
+      "Duration": 0.0042719,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.GraffitiTests.SprayCannotCrossOtherObstacle",
+      "Status": "Passed",
+      "Duration": 0.0056137,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.BoatClassesKeepAppropriateCapabilities",
+      "Status": "Passed",
+      "Duration": 0.0004036,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.ExcessiveTrimVentilatesAndLosesPerformance",
+      "Status": "Passed",
+      "Duration": 0.0042903,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.MotorCanFinishRaisingWhileThrottleIsHeld",
+      "Status": "Passed",
+      "Duration": 0.0006041,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.NegativeTrimReachesPlaningSpeedSooner",
+      "Status": "Passed",
+      "Duration": 0.0002915,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.NitroMakesMotorBoatFaster",
+      "Status": "Passed",
+      "Duration": 0.0027907,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.PositiveTrimImprovesCruisingSpeed",
+      "Status": "Passed",
+      "Duration": 0.0027435,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.RaisedDriveCannotGenerateThrustOrNitro",
+      "Status": "Passed",
+      "Duration": 0.000604,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.RaisingDriveAtSpeedIsRefusedButLoweringIsAllowed",
+      "Status": "Passed",
+      "Duration": 0.0001286,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.ReleasingThrottleKeepsMomentumAndSteeringHasInertia",
+      "Status": "Passed",
+      "Duration": 0.00084,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.ShallowWaterModeStaysSlowAndDisablesNitro",
+      "Status": "Passed",
+      "Duration": 0.001314,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GabianStyle.Tests.MotorBoatPhysicsTests.SpeedRemainsStableAcrossFrameRates",
+      "Status": "Passed",
+      "Duration": 0.0022203,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "MultiplayerTests.InvalidCoordinatesCannotSpawnRemotePlayers",
+      "Status": "Passed",
+      "Duration": 0.0033165,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "MultiplayerTests.RemotePlayerRendersAndChangesVehicleWithoutLocalCollision",
+      "Status": "Passed",
+      "Duration": 0.0129299,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "NativeWorldTests.LinuxQrContainsQuietBorder",
+      "Status": "Passed",
+      "Duration": 0.0090069,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "NativeWorldTests.NativeSectorHeightArraysKeepTerrainCoordinatesAndPhysics",
+      "Status": "Passed",
+      "Duration": 0.0254717,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "PierWalkingTests.CanWalkFromRoadToPierAndBackOverWater",
+      "Status": "Passed",
+      "Duration": 0.0154001,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "PierWalkingTests.PierAccessDoesNotAllowWalkingOnOpenWater",
+      "Status": "Passed",
+      "Duration": 0.0024545,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "PierWalkingTests.PierSupportsColliderHeightAndJumpLanding",
+      "Status": "Passed",
+      "Duration": 0.0019648,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.FlatRoadBrakingStillStops",
+      "Status": "Passed",
+      "Duration": 0.0097896,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RearWheelOnlyCanLeavePothole",
+      "Status": "Passed",
+      "Duration": 0.0077222,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.05f,0.4f,0.2f)",
+      "Status": "Passed",
+      "Duration": 0.0077578,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.41f,0.4f,0.2f)",
+      "Status": "Passed",
+      "Duration": 0.0072061,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.05f,0.4f,1.5f)",
+      "Status": "Passed",
+      "Duration": 0.0072317,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.41f,0.4f,1.5f)",
+      "Status": "Passed",
+      "Duration": 0.0070724,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.05f,2.0f,1.5f)",
+      "Status": "Passed",
+      "Duration": 0.0070481,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.RestartsAndLeavesPothole(1.41f,2.0f,1.5f)",
+      "Status": "Passed",
+      "Duration": 0.0070769,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ScooterTerrainTests.UnloadedGroundStillBlocksWithoutDroppingWheelHeight",
+      "Status": "Passed",
+      "Duration": 0.0067167,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.ElevatorCarriesPassengerAndReleasesAtWalkableUpperLanding",
+      "Status": "Passed",
+      "Duration": 0.0616727,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.NacelleCarriesPassengerAcrossInNinetySeconds",
+      "Status": "Passed",
+      "Duration": 0.107959,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.PedestrianCanCrossUpperPasserelleAboveWater",
+      "Status": "Passed",
+      "Duration": 0.0879294,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.SouthStaircaseAllowsReturningFromPasserelleToQuay",
+      "Status": "Passed",
+      "Duration": 0.0702124,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.StaircaseReachesUpperLandingAndPasserelle(0)",
+      "Status": "Passed",
+      "Duration": 0.0321898,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.StaircaseReachesUpperLandingAndPasserelle(1)",
+      "Status": "Passed",
+      "Duration": 0.0453601,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

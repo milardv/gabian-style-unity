@@ -1,1 +1,28 @@
-{"name":"gabian-style-unity-web","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"start":"node Tools/serve.mjs","prepare:data":"python3 Tools/prepare-data.py && node Tools/prepare-buildings.mjs","reference:flight":"node Tools/flight-reference.mjs"}}
+{
+  "name": "gabian-style-unity-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node Tools/serve.mjs",
+    "build:pages": "node Tools/build-pages.mjs",
+    "prepare:data": "python3 Tools/prepare-data.py && node Tools/prepare-buildings.mjs",
+    "reference:flight": "node Tools/flight-reference.mjs",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev",
+    "build:multiplayer": "node Tools/bundle-multiplayer.mjs",
+    "test:multiplayer": "node --test Tools/multiplayer-room.test.mjs",
+    "test:agents": "node --test Tools/agents-session.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0",
+    "wrangler": "^4.149.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.22.0"
+  }
+}

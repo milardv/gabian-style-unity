@@ -1,0 +1,13 @@
+using System.Collections.Generic;
+using GabianStyle;
+using NUnit.Framework;
+using UnityEngine;
+public class TunnelAccessTests {
+ GameObject root;MarseilleWorld.Chunk chunk;RoadSurfaceData data;
+ [SetUp]public void Setup(){root=new GameObject("Tunnel test");chunk=new MarseilleWorld.Chunk{root=root,size=2,ground=new[]{10f,10,10,10},sector=new Sector{w=-80,e=80,n=-80,s=80},detailed=true};data=new RoadSurfaceData{pieces=new[]{new RoadPiece{id="ramp",level=-1,entrance=true,portalStart=true,ax=0,az=0,bx=0,bz=50,ay=10,by=5,nax=-1,nbx=-1,width=12,sidewalk=1},new RoadPiece{id="interior",level=-1,ax=0,az=50,bx=0,bz=75,ay=5,by=5,nax=-1,nbx=-1,width=12,sidewalk=1}}};}
+ [TearDown]public void Cleanup(){Object.DestroyImmediate(root);foreach(var mesh in chunk.meshes)Object.DestroyImmediate(mesh);foreach(var mat in chunk.materials)Object.DestroyImmediate(mat);}
+ [Test]public void GroundNeverExtendsBeyondTheVisibleRoadEnds(){var surface=new CityRoadSurface(data);Assert.IsFalse(surface.TryLevel(0,-2,10,out _,out _));Assert.IsFalse(surface.OpenPortal(0,-2));Assert.IsTrue(surface.TryLevel(0,1,10,out _,out _));}
+ [Test]public void BothWallsAndCeilingAreSolidFromInside(){CityRoadSurface.Build(chunk,data);FlightCollision.AddMeshes(root,"tunnel");Physics.SyncTransforms();var inside=new Vector3(0,7,-60);foreach(var direction in new[]{Vector3.left,Vector3.right,Vector3.up})Assert.IsTrue(Physics.Raycast(inside,direction,10),"Missing inside face "+direction);}
+ [Test]public void ApronRampAndInteriorAreContinuousAndDriveableAcrossTheFullLane(){CityRoadSurface.Build(chunk,data);FlightCollision.AddMeshes(root,"tunnel");Physics.SyncTransforms();foreach(float x in new[]{-4f,0,4f}){float previous=10.035f;for(float z=-11.9f;z<74;z+=.5f){Assert.IsTrue(chunk.roads.TryLevel(x,z,previous+.1f,out float height,out _),$"Missing floor {x},{z}");Assert.Less(Mathf.Abs(height-previous),.1f);Assert.IsTrue(Physics.Raycast(new Vector3(x,height+1,-z),Vector3.down,out var hit,2));Assert.That(hit.point.y,Is.EqualTo(height).Within(.005),$"Visible floor mismatch {x},{z}");Assert.IsFalse(SceneryCollision.Box(new Vector3(x,height+.1f,-z),new Vector3(x,height+.1f,-z-.4f),new Vector3(0,.65f,0),new Vector3(1,.55f,2),Quaternion.identity,null,out _));previous=height;}}}
+ [Test]public void CarvingRoadsPreservesWorldTextureCoordinates(){CityRoadSurface.PrepareApproaches(chunk,data);var surface=new CityRoadSurface(data);var v=new List<Vector3>{new Vector3(-20,10,10),new Vector3(20,10,10),new Vector3(0,10,-20)};var uv=new List<Vector2>{new Vector2(-20,10),new Vector2(20,10),new Vector2(0,-20)};var tri=new List<int>{0,1,2};surface.CarvePortals(chunk,v,uv,tri,false);foreach(int i in tri)Assert.That(Vector2.Distance(uv[i],new Vector2(v[i].x,v[i].z)),Is.LessThan(.001));}
+}

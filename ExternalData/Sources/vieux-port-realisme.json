@@ -1,0 +1,53 @@
+{
+  "sols": {
+    "GroundAsphalt": {
+      "material": "asphalt_02",
+      "mean": [
+        114,
+        114,
+        114
+      ]
+    },
+    "GroundPaving": {
+      "material": "concrete_pavement_02",
+      "mean": [
+        180,
+        177,
+        170
+      ]
+    },
+    "GroundSetts": {
+      "material": "cobblestone_pavement",
+      "mean": [
+        114,
+        114,
+        114
+      ]
+    },
+    "tints": {
+      "QuaiPortAsphalt": [
+        0.761,
+        0.761,
+        0.796
+      ],
+      "QuaiPortPaving": [
+        0.605,
+        0.53,
+        0.546
+      ]
+    }
+  },
+  "facades": {
+    "modules": [
+      "FacadeEtageRelief.png",
+      "FacadeBoutiqueRelief.png",
+      "FacadeBoutiqueCouleur.png"
+    ],
+    "rive_neuve_plaster": [
+      0.712,
+      0.665,
+      0.6
+    ],
+    "panoramax": "f88c1204-0c47-4b72-b4a1-470431ec4143"
+  }
+}

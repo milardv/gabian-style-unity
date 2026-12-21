@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": {
+      "status": "completed",
+      "duration": 0.31,
+      "summary": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "MultiplayerTests.InvalidCoordinatesCannotSpawnRemotePlayers",
+          "Status": "Passed",
+          "Duration": 0.0653808,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "MultiplayerTests.RemotePlayerRendersAndChangesVehicleWithoutLocalCollision",
+          "Status": "Passed",
+          "Duration": 0.0282264,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "/home/valm/IdeaProjects/gabian-style-unity"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

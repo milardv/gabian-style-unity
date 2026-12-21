@@ -1,0 +1,214 @@
+{
+  "materials": [
+    {
+      "name": "AircraftMaterial_0",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        0.05000000074505806
+      ],
+      "texture": null
+    },
+    {
+      "name": "AircraftMaterial_1",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_0.png"
+    },
+    {
+      "name": "AircraftMaterial_2",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_1.png"
+    },
+    {
+      "name": "AircraftMaterial_4",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_2.png"
+    },
+    {
+      "name": "AircraftMaterial_5",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_3.png"
+    },
+    {
+      "name": "AircraftMaterial_6",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_4.png"
+    },
+    {
+      "name": "AircraftMaterial_7",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_5.png"
+    },
+    {
+      "name": "AircraftMaterial_8",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_6.png"
+    },
+    {
+      "name": "AircraftMaterial_9",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_7.png"
+    },
+    {
+      "name": "AircraftMaterial_10",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_8.png"
+    },
+    {
+      "name": "AircraftMaterial_11",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_9.png"
+    },
+    {
+      "name": "AircraftMaterial_12",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_10.png"
+    },
+    {
+      "name": "AircraftMaterial_13",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_11.png"
+    },
+    {
+      "name": "AircraftMaterial_14",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_12.png"
+    },
+    {
+      "name": "AircraftMaterial_15",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_13.png"
+    },
+    {
+      "name": "AircraftMaterial_16",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_14.png"
+    },
+    {
+      "name": "AircraftMaterial_17",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_15.png"
+    },
+    {
+      "name": "AircraftMaterial_18",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_16.png"
+    },
+    {
+      "name": "AircraftMaterial_19",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_17.png"
+    },
+    {
+      "name": "AircraftMaterial_20",
+      "color": [
+        0.5899999737739563,
+        0.5899999737739563,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "Texture_18.png"
+    },
+    {
+      "name": "AircraftMaterial_21",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Texture_19.png"
+    }
+  ]
+}

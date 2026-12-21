@@ -1,7 +1,130 @@
 {
-  "bytes": 37218802,
-  "seconds": 243.608052,
+  "bytes": 59576792,
+  "seconds": 300.404874,
   "result": "Succeeded",
   "testsRun": false,
-  "change": "Impacts entre Mustang, Vespa, TIER, circulation et véhicules garés : transfert de mouvement, glissement, rotation et reprise progressive du guidage"
+  "change": "Plongeurs côtiers, football et tennis sur les terrains cartographiés, ambiance de match au Vélodrome",
+  "boatModelsAdded": 12,
+  "marineBerths": 1693,
+  "marineTrips": 140,
+  "missingModel": "Ferry : aucune archive trouvée",
+  "webMemory": {
+    "initialMiB": 256,
+    "maximumMiB": 1024,
+    "growth": "Geometric"
+  },
+  "vieuxPortBerths": 1402,
+  "pontoonSegments": 75,
+  "largeMovingShips": 8,
+  "titanicPassengers": {
+    "desktop": 71,
+    "mobile": 40
+  },
+  "titanicFunnels": 4,
+  "fullVessels": {
+    "mooredDesktop": 80,
+    "mooredMobile": 36,
+    "smallMovingDesktop": 40,
+    "smallMovingMobile": 18,
+    "largeMovingDesktop": 8,
+    "largeMovingMobile": 3
+  },
+  "boarding": {
+    "key": "E",
+    "touchButton": true,
+    "vehicle": "human",
+    "shirt": "OM",
+    "maximumHeightAboveDeck": 95,
+    "returnToBird": true,
+    "walkableCells": {
+      "titanic": 260,
+      "type-054a-class-frigate": 15,
+      "boat-03b": 339
+    },
+    "walkRunJump": true,
+    "carrierTranslationAndRotation": true,
+    "manualValidationPending": true,
+    "freeMovement": true,
+    "sceneryCollisions": false
+  },
+  "flotation": "Flat water in ports, original measured photo relief offshore, per-model freeboard",
+  "carRelief": {
+    "baseStepToleranceMeters": 0.85,
+    "visibleClearanceMeters": 0.1,
+    "lowSpeedForceNewtons": 7600
+  },
+  "publicDeploymentPerformed": true,
+  "titanicFunnelRepair": {
+    "funnels": 4,
+    "nearTriangles": 1728,
+    "farTriangles": 576,
+    "removedDamagedTriangles": 1258,
+    "smokeRetained": true,
+    "sourceArchivesPreserved": true,
+    "generatedReconstruction": true
+  },
+  "cacheBuild": "38de2a84913c03e8",
+  "water": {
+    "coastalMasks": 14,
+    "maskPixels": 512,
+    "harborAlpha": 0.83,
+    "generatedSeabed": "ports only",
+    "generatedRippleTexture": "directional normal and height spectrum",
+    "offshoreOrthophotosRestored": true,
+    "sourceOrthophotosPreserved": true,
+    "geometricPortWaves": true,
+    "waveAmplitudeMeters": [
+      0.035,
+      0.02,
+      0.008
+    ],
+    "maximumCombinedAmplitudeMeters": 0.063,
+    "meanWaveHeightOffsetMeters": 0.075,
+    "stableCollisionPlane": true
+  },
+  "touchFlight": {
+    "dragOnCanvas": true,
+    "proportionalAxes": true,
+    "releaseResetsAxes": true,
+    "independentNitroButton": true,
+    "nitroVisibleWithCollapsedControls": true,
+    "manualValidationPending": true
+  },
+  "footGrounding": {
+    "triangleHeightAtSpawn": true,
+    "terrainFloorGuard": true,
+    "clearanceMeters": 0.06,
+    "pauseGravityWithoutLoadedGround": true,
+    "shipDeckPreserved": true,
+    "manualValidationPending": true
+  },
+  "deployment": {
+    "url": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+    "version": "0a68efad-29da-43bd-93bb-a7c3cf2f1b31",
+    "cacheBuild": "38de2a84913c03e8",
+    "httpVerified": true,
+    "gameplayTested": false
+  },
+  "cityRecreation": {
+    "footballPitches": 93,
+    "tennisCourts": 187,
+    "diveSpots": 318,
+    "activeSportSites": {
+      "desktop": 5,
+      "mobile": 3
+    },
+    "activeDiveGroups": {
+      "desktop": 8,
+      "mobile": 4
+    },
+    "velodromePlayers": 22,
+    "stadiumFlares": {
+      "desktop": 12,
+      "mobile": 8
+    },
+    "proceduralCrowdSound": true,
+    "originalAnimatedCharacters": true,
+    "fictiveScenes": true,
+    "manualValidationPending": true
+  }
 }

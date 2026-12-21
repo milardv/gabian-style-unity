@@ -1,0 +1,162 @@
+{
+  "tests": {
+    "Total": 45,
+    "Passed": 45,
+    "Failed": 0,
+    "Skipped": 0,
+    "Inconclusive": 0
+  },
+  "aircraftNative": {
+    "size": "(15.85, 3.91, 11.56)",
+    "restHeight": 2.345181,
+    "exit": true,
+    "reboard": true,
+    "parked": true,
+    "animatedCanopy": true,
+    "animatedGear": true,
+    "spot": "(-400.00, 2.36, 600.00)"
+  },
+  "motorBoatNative": {
+    "boarded": true,
+    "nitroKmh": 118.799423,
+    "tiltBlockedAtSpeed": true,
+    "tilt": 70.0,
+    "propellerBefore": -0.79711926,
+    "propellerAfter": 0.5576308,
+    "propellerRaised": 1.35475,
+    "center": "(-350.00, 0.00, -150.00)"
+  },
+  "mobileControls": [
+    {
+      "name": "desktop",
+      "sent": [
+        [
+          "GabianGame",
+          "SetSpeed",
+          "50"
+        ],
+        [
+          "GabianGame",
+          "StartFlight",
+          ""
+        ],
+        [
+          "GabianGame",
+          "SetAircraftPower",
+          "80"
+        ],
+        [
+          "GabianGame",
+          "SetAircraftPower",
+          "80"
+        ],
+        [
+          "GabianGame",
+          "CycleAircraftFlaps",
+          ""
+        ]
+      ],
+      "bodyOverflow": false,
+      "planeVisible": true
+    },
+    {
+      "name": "landscape",
+      "sent": [
+        [
+          "GabianGame",
+          "SetSpeed",
+          "50"
+        ],
+        [
+          "GabianGame",
+          "StartFlight",
+          ""
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:1"
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:0"
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:0"
+        ],
+        [
+          "GabianGame",
+          "ToggleAircraftGear",
+          ""
+        ]
+      ],
+      "bodyOverflow": false,
+      "planeVisible": true
+    },
+    {
+      "name": "portrait",
+      "sent": [
+        [
+          "GabianGame",
+          "SetSpeed",
+          "50"
+        ],
+        [
+          "GabianGame",
+          "StartFlight",
+          ""
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:1"
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:0"
+        ],
+        [
+          "GabianGame",
+          "SetInput",
+          "plane-brake:0"
+        ],
+        [
+          "GabianGame",
+          "ToggleAircraftGear",
+          ""
+        ]
+      ],
+      "bodyOverflow": false,
+      "planeVisible": true
+    }
+  ],
+  "aircraftCycle": {
+    "touchdown": true,
+    "stopped": true,
+    "exit": true,
+    "returned": true,
+    "departed": true,
+    "altitude": 282.029,
+    "fixture": "real terrain, local patch held during integration"
+  },
+  "webBuild": {
+    "bytes": 61794551,
+    "seconds": 120.609968,
+    "result": "Succeeded"
+  },
+  "webBrowser": {
+    "ready": true,
+    "vehicle": "plane",
+    "power": 50,
+    "planeSpeed": 327.12689208984375,
+    "birdVisible": false,
+    "sectors": 12,
+    "mascotHidden": true,
+    "errors": []
+  },
+  "mobileValidation": "Source interface tested with an engine stub at 844x390 and 390x844; no physical phone benchmark."
+}

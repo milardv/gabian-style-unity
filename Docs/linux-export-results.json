@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-12",
+  "build": {
+    "bytes": 2336451838,
+    "seconds": 17.761577,
+    "result": "Succeeded"
+  },
+  "online": {
+    "startupMs": 2173.655,
+    "coldTravelMs": 617.3119,
+    "warmTravelMs": 15.966800000000001,
+    "terrainSectors": 236,
+    "cachedDetailSectors": 21,
+    "detailLoads": 21,
+    "multiplayerPeers": 1,
+    "moved": true,
+    "human": true,
+    "aircraft": true,
+    "warmCache": true,
+    "multiplayerConnected": true,
+    "p95FrameMs": 24.43008041381836,
+    "memoryMb": 585.38330078125,
+    "graphics": "Mesa Intel(R) Iris(R) Xe Graphics (RPL-P)",
+    "errors": []
+  },
+  "relayPeer": {
+    "code": "T3VCR2",
+    "received": 113,
+    "sent": 178,
+    "nativeVehicle": "plane",
+    "nativeSector": "borely"
+  },
+  "offline": {
+    "startupMs": 2065.1689,
+    "coldTravelMs": 573.3494000000001,
+    "warmTravelMs": 9.3003,
+    "terrainSectors": 236,
+    "cachedDetailSectors": 21,
+    "detailLoads": 21,
+    "multiplayerPeers": 0,
+    "moved": true,
+    "human": true,
+    "aircraft": true,
+    "warmCache": true,
+    "multiplayerConnected": false,
+    "p95FrameMs": 23.174625396728516,
+    "memoryMb": 573.6377563476562,
+    "graphics": "Mesa Intel(R) Iris(R) Xe Graphics (RPL-P)",
+    "errors": []
+  },
+  "offlineIsolation": "unshare -Urn : aucune interface réseau externe",
+  "startupMeasurement": "Chargement du décor après ouverture de la scène, hors démarrage du moteur Unity",
+  "coldMeasurement": "Quartiers absents du cache du jeu ; le cache disque du système peut être chaud",
+  "sceneUnchanged": true
+}

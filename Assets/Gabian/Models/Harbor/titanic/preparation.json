@@ -7,8 +7,9 @@
     2.778332471847534
   ],
   "originalTriangles": 2382985,
-  "nearTriangles": 827982,
-  "farTriangles": 822999,
+  "nearTriangles": 34680,
+  "farTriangles": 29309,
   "materials": 34,
-  "textures": 4
+  "textures": 4,
+  "weldToleranceFraction": 0.0005
 }

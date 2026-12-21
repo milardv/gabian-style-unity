@@ -3,7 +3,7 @@ namespace GabianStyle {
 // NOAA approximate solar equations, Marseille 43.29648 N / 5.36978 E.
 // Fixed summer solstice, civil time UTC+2. Moon is decorative, not an ephemeris.
 public class MarseilleTime:MonoBehaviour {
- public float hour=14,daylight=1,night;Light sun;Camera view;Material sky;Color fog;
+ public float hour=14,daylight=1,night;Light sun;Camera view;Material sky;Color fog;Cubemap reflection;readonly Color[] face=new Color[ReflectionSize*ReflectionSize];const int ReflectionSize=16;
  public void Initialize(Light light,Camera camera,Material skyMaterial){sun=light;view=camera;sky=new Material(skyMaterial);RenderSettings.skybox=sky;RenderSettings.sun=sun;hour=PlayerPrefs.GetFloat("gabian-unity:hour",14);Apply();}
  public void SetHour(float value){hour=Mathf.Repeat(value,24);PlayerPrefs.SetFloat("gabian-unity:hour",hour);Apply();}
  void Apply(){
@@ -27,8 +27,17 @@ public class MarseilleTime:MonoBehaviour {
   fog=Color.Lerp(new Color(.018f,.035f,.075f),new Color(.64f,.80f,.86f),daylight);fog=Color.Lerp(fog,new Color(.8f,.43f,.28f),daylight*(1-Mathf.InverseLerp(0,15,elevation))*.35f);
   RenderSettings.fogColor=fog;view.backgroundColor=fog;
   sky.SetFloat("_Day",daylight);sky.SetVector("_SunDirection",direction);sky.SetColor("_SunColor",sun.color);
-  Shader.SetGlobalFloat("_GabianDay",daylight);Shader.SetGlobalFloat("_GabianNight",night);Shader.SetGlobalVector("_GabianSunDirection",direction);Shader.SetGlobalColor("_GabianSunColor",sun.color*sun.intensity);
+  Shader.SetGlobalFloat("_GabianDay",daylight);Shader.SetGlobalFloat("_GabianNight",night);Shader.SetGlobalVector("_GabianSunDirection",direction);Shader.SetGlobalColor("_GabianSunColor",sun.color*sun.intensity);Reflect();
  }
- void OnDestroy(){if(sky)Destroy(sky);}
+ // Glossy paint, glass and hulls reflect the current sky gradient instead of an empty
+ // environment. Sixteen texels per face, rebuilt only when the hour changes.
+ void Reflect(){if(!reflection){reflection=new Cubemap(ReflectionSize,TextureFormat.RGBAHalf,true);RenderSettings.defaultReflectionMode=DefaultReflectionMode.Custom;RenderSettings.customReflectionTexture=reflection;}
+  Color zenith=Color.Lerp(new Color(.006f,.012f,.036f),new Color(.16f,.42f,.72f),daylight),horizon=fog.linear,ground=new Color(.22f,.21f,.19f)*Mathf.Lerp(.05f,1,daylight);
+  for(int f=0;f<6;f++){for(int row=0;row<ReflectionSize;row++)for(int column=0;column<ReflectionSize;column++){float s=(column+.5f)/ReflectionSize*2-1,t=(row+.5f)/ReflectionSize*2-1;
+    float y=(f==2?1:f==3?-1:-t)/Mathf.Sqrt(1+s*s+t*t);float blend=1-Mathf.Clamp01(y);var color=y>=0?Color.Lerp(zenith,horizon,blend*blend*blend):Color.Lerp(horizon,ground,Mathf.Clamp01(-y*4));color.a=1;face[row*ReflectionSize+column]=color;}
+   reflection.SetPixels(face,(CubemapFace)f);}
+  reflection.Apply(true);
+ }
+ void OnDestroy(){if(sky)Destroy(sky);if(reflection){if(RenderSettings.customReflectionTexture==reflection)RenderSettings.customReflectionTexture=null;Destroy(reflection);}}
 }
 }

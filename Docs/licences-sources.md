@@ -67,3 +67,41 @@ Archives `ExternalModels/vespa.zip` et `ExternalModels/tree-low-poly-lowpoly.zip
 ### Mustang décapotable 1965
 
 Archive fournie `ExternalModels/65-ford-mustang-convertible.zip`. Auteur et licence non renseignés ; aucune autorisation générale de redistribution n’est supposée. Archives imbriquées et OBJ d’origine conservés dans `ExternalModels/Mustang`. MTL manquant reconstitué pour importer les noms des quatre matériaux ; textures fournies adaptées à URP et réduites à 2 048 / 1 024 pixels pour le web. Quatre roues séparées par composantes du maillage ; versions joueur et trafic simplifiées. Trafic fictif sur données IGN BD TOPO déjà préparées, Licence Ouverte 2.0. Conducteurs : modèle Quaternius CC0 et maillot fourni déjà crédités ci-dessus.
+
+### Flotte portuaire — archives fournies le 10 octobre 2026
+
+Les douze archives de bateaux ont été copiées de `/home/valm/Downloads` vers `ExternalModels/Harbor`, en conservant les originaux et leurs noms. Liste : bateau-riva-boat, boat-03b, boat-4d, boat-a, boat-fishing, boat, fishing-boat, rowing-boat, titanic, tow-boat, type-054a-class-frigate, viking-drakkar-long-boat-low-poly. Aucun auteur ni licence explicite trouvés dans ces archives : fichiers fournis par le propriétaire du projet, sans attribution inventée ni affirmation de licence ouverte. Le voilier historique existant conserve sa licence CC BY 4.0 et les crédits Ship Builder 9000.
+
+Adaptations : conversion OBJ/FBX/GLB/Collada/3DS, réparation des indices Collada et de chemins de textures, reconstruction du MTL absent de la frégate avec les textures jointes, réduction des images et de la géométrie, niveaux de détail, normalisation des dimensions et ligne de flottaison. Les originaux restent conservés. Les trajectoires sont fictives, sans données AIS ni horaires réels ; le Titanic et le drakkar relèvent du décor de fantaisie demandé.
+
+Le placement utilise les polygones de littoral déjà préparés IGN / BD TOPO (Licence Ouverte 2.0) et le [plan des bassins Est du port](https://mti-marseille.fr/wp-content/uploads/2020/10/Plan_Bassins_Est_bd.pdf). Aucun contenu graphique du PDF n’est incorporé au jeu.
+
+### Implantation des ports et flotte fictive
+
+Les centres des bassins et leurs chenaux sont des placements générés à partir des polygones littoraux déjà préparés. Référence descriptive consultée le 10 octobre 2026 : [Métropole AMP — liste des ports et coordonnées des capitaineries](https://ampmetropole.fr/wp-content/uploads/2022/09/listes-des-ports-et-ccordonne%CC%81es-des-capitaineries.pdf). La densité, les horaires, les trajectoires et les silhouettes présentes sont fictifs ; ce placement ne décrit pas la flotte réelle. Les licences des modèles restent celles du catalogue ci-dessus.
+
+Texture de rides des ports : génération procédurale originale par `Tools/prepare-port-water.py`, sans image tierce. Masques limités aux ports, dérivés du littoral préparé ; les sources et licences des données cartographiques restent inchangées.
+
+Terrains de foot et de tennis : © contributeurs OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright). Extraction Overpass du 11 octobre 2026, brut conservé dans `ExternalData/Sources/marseille-sports-osm.json`. Base dérivée publique `StreamingAssets/Marseille/sports-osm.json`, sous ODbL 1.0, avec identifiants et liens des objets OSM. Données séparées de la géométrie IGN. Personnages, animations, parties et ambiance sonore générés, scènes fictives, sans retransmission ni chant enregistré. Points de plongeon déduits du littoral et du relief pour le jeu, sans donnée de profondeur ni recommandation réelle.
+
+### Goéland animé
+
+« Seagull » par Dayvable, [Sketchfab](https://sketchfab.com/3d-models/seagull-dc42ffc81c86480e9e7f7752fa134174), CC BY 4.0, téléchargé le 14 novembre 2026. Licence d’origine : `Assets/Gabian/Models/Goeland/LICENCE.txt`. Adaptations : export FBX depuis Blender, prise unique découpée en « Battement » (boucle de 29 images) et « Plane », réorientation et mise à l’échelle par `GoelandBaker`. Le goéland en primitives reste le secours si le prefab manque.
+
+### Réalisme du Vieux-Port — 14 novembre 2026
+
+- Orthophoto du secteur 16872-12003 à 22 cm/px : Métropole Aix-Marseille-Provence, orthophoto 2022, WMS DataSud couche `MAMP`, même source et même licence que les photos de secteur. Rééchantillonnée en 4 096 px.
+- Sols : Poly Haven `asphalt_02`, `concrete_pavement_02`, `cobblestone_pavement` et enduit `painted_plaster_wall`, CC0, cartes 1k conservées dans `ExternalData/Sources/Materiaux`. Couleurs ramenées sur les palettes existantes ; rugosité rangée dans le canal alpha.
+- Relief des façades : deux modules originaux (étage, devanture) modélisés et cuits dans Blender par `Tools/blender/bake-facade-relief.py` ; sources et fichier `.blend` dans `ExternalData/Sources/Facade`. Ce ne sont pas des relevés d’immeubles ou de commerces réels.
+- Quai de Rive Neuve : teinte d’enduit et de pavés relevée sur la photo Panoramax `f88c1204-0c47-4b72-b4a1-470431ec4143` (Région Provence-Alpes-Côte d’Azur / Immergis, 21 octobre 2025, Licence Ouverte 2.0). La photo, trop peu définie, n’est pas plaquée sur les façades.
+- Reproduction : `python3 Tools/prepare-vieux-port.py` ; bilan dans `ExternalData/Sources/vieux-port-realisme.json`.
+
+
+### Bâtiments reconstruits d'après photo — 14 novembre 2026
+
+Projet source : `../vieux-port-3d` (scène Blender, calibrations, correspondances, attributions). Emprises et hauteurs : IGN BD TOPO V3, Licence Ouverte 2.0.
+
+- 2 quai du Port : texture dérivée de « Immeuble 2 Quai Port - Marseille II (FR13) - 2023-07-22 - 1.jpg », Chabe01, Wikimedia Commons, CC BY-SA 4.0. Photo projetée par caméra calibrée ; rez-de-chaussée, fin de rotonde, façade rue de la République et véranda reconstitués par hypothèse.
+- Hôtel de ville : texture dérivée de « Hôtel de Ville de Marseille janvier 2017.jpg », Superbenjamin, Wikimedia Commons, CC BY-SA 4.0. Façade sud redressée ; bâche et passants remplacés par symétrie ; autres faces par répétition.
+
+Les textures dérivées et les modèles qui les portent restent sous CC BY-SA 4.0 (`Assets/Gabian/Models/VieuxPort/LICENCE.txt`). Ce ne sont pas des relevés : les parties non photographiées sont des hypothèses documentées dans `vieux-port-3d/correspondances.json`.

@@ -1,0 +1,12 @@
+2-quai-du-port-facade.jpg et QuaiDuPort002 : dérivés de
+« Immeuble 2 Quai Port - Marseille II (FR13) - 2023-07-22 - 1.jpg » par Chabe01,
+https://commons.wikimedia.org/wiki/File:Immeuble_2_Quai_Port_-_Marseille_II_(FR13)_-_2023-07-22_-_1.jpg
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Photo redressée par caméra calibrée,
+rotonde déroulée, rez-de-chaussée masqué, partie cachée recopiée par symétrie. Dérivés sous CC BY-SA 4.0.
+Emprise et hauteurs : IGN BD TOPO, Licence Ouverte 2.0. Reconstruction : ../../../../../vieux-port-3d.
+
+hotel-de-ville-facade-sud.jpg et HotelDeVille : dérivés de
+« Hôtel de Ville de Marseille janvier 2017.jpg » par Superbenjamin,
+https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Ville_de_Marseille_janvier_2017.jpg
+CC BY-SA 4.0. Photo redressée par homographie, bâche et passants remplacés par symétrie,
+travées répétées sur les faces non photographiées. Dérivés sous CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+{
+  "kind": "Real WebGL motor, deterministic scripted orders; no model request or invented token measurement",
+  "at": "2026-10-17T16:21:33.723Z",
+  "walk": {
+    "maxSpeed": 5.800000190734863,
+    "distance": 19.0198974609375,
+    "jump": true
+  },
+  "vehicle": {
+    "kind": "scooter",
+    "maxSpeed": 30.673805236816406,
+    "distance": 119.32470703125,
+    "nitro": true,
+    "drift": true,
+    "returned": "human"
+  },
+  "errors": []
+}

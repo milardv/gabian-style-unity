@@ -1,0 +1,138 @@
+{
+  "kind": "Real local Codex, synthetic world observations; not evidence of physical driving",
+  "at": "2026-10-17T16:11:22.861Z",
+  "model": "gpt-6-luna",
+  "total": 6806,
+  "agents": [
+    {
+      "id": "ded39b85-e1c1-4f72-9270-641894a014ef",
+      "name": "Marius",
+      "model": "gpt-6-luna",
+      "personality": "Curieux, sociable et amateur de balades.",
+      "goal": "Propose à Nina de vérifier le passage au quai, puis approche de la voiture, monte, conduis 3 secondes, utilise la nitro 2 secondes, freine et attends. Maximum six ordres.",
+      "budget": 20000,
+      "calls": 1,
+      "distance": 0,
+      "runtime": "Attend sur le quai",
+      "task": "",
+      "plan": [
+        {
+          "action": "enter",
+          "target": "car",
+          "seconds": 1,
+          "turn": 0
+        },
+        {
+          "action": "drive",
+          "target": "",
+          "seconds": 3,
+          "turn": 0
+        },
+        {
+          "action": "nitro",
+          "target": "",
+          "seconds": 2,
+          "turn": 0
+        },
+        {
+          "action": "brake",
+          "target": "",
+          "seconds": 1,
+          "turn": 0
+        },
+        {
+          "action": "wait",
+          "target": "",
+          "seconds": 1,
+          "turn": 0
+        }
+      ],
+      "status": "ready",
+      "tokens": 6806,
+      "input": 6660,
+      "output": 146,
+      "cached": 0,
+      "reasoning": 0,
+      "usageIncomplete": false,
+      "intention": "Explorer les alentours avec Nina et faire la séquence demandée en voiture.",
+      "memory": [],
+      "stopped": false
+    },
+    {
+      "id": "bd308b5c-179e-4f20-8f5c-781269d9ed77",
+      "name": "Nina",
+      "model": "gpt-6-luna",
+      "personality": "Curieux, sociable et amateur de balades.",
+      "goal": "Aide Marius à explorer les alentours. Réponds à sa proposition et choisis une petite suite d’actions à pied.",
+      "budget": 20000,
+      "calls": 0,
+      "distance": 0,
+      "runtime": "Attend sur le quai",
+      "task": "Marius propose : Vérifie le passage au quai et dis-moi s’il est praticable.",
+      "plan": [],
+      "status": "ready",
+      "tokens": 0,
+      "input": 0,
+      "output": 0,
+      "cached": 0,
+      "reasoning": 0,
+      "usageIncomplete": false,
+      "intention": "Découvrir les environs",
+      "memory": [],
+      "stopped": false
+    }
+  ],
+  "logs": [
+    {
+      "seq": 2,
+      "at": 1792253482859,
+      "agentId": "ded39b85-e1c1-4f72-9270-641894a014ef",
+      "name": "Marius",
+      "target": "bd308b5c-179e-4f20-8f5c-781269d9ed77",
+      "text": "Nina, Vérifie le passage au quai et dis-moi s’il est praticable.",
+      "kind": "cooperation"
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "id": "ded39b85-e1c1-4f72-9270-641894a014ef",
+      "action": "plan",
+      "target": "",
+      "speech": "",
+      "intention": "Explorer les alentours avec Nina et faire la séquence demandée en voiture.",
+      "orders": [
+        {
+          "action": "enter",
+          "target": "car",
+          "seconds": 1,
+          "turn": 0
+        },
+        {
+          "action": "drive",
+          "target": "",
+          "seconds": 3,
+          "turn": 0
+        },
+        {
+          "action": "nitro",
+          "target": "",
+          "seconds": 2,
+          "turn": 0
+        },
+        {
+          "action": "brake",
+          "target": "",
+          "seconds": 1,
+          "turn": 0
+        },
+        {
+          "action": "wait",
+          "target": "",
+          "seconds": 1,
+          "turn": 0
+        }
+      ]
+    }
+  ]
+}

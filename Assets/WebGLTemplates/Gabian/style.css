@@ -20,10 +20,99 @@ select{width:100%;margin:7px 0 14px;padding:7px;background:var(--paper);color:va
 #touch-wheelie{width:92px;font-size:12px;line-height:1.15;touch-action:none}#wheelie[aria-pressed="true"],#touch-wheelie[aria-pressed="true"]{background:#164bc1;color:#fff8e5}
 
 #tier-interact{left:max(20px,env(safe-area-inset-left));top:145px;bottom:auto;transform:none;max-width:230px;padding:10px 14px;font-size:13px;background:rgba(255,248,229,.45);color:var(--ink);border:1px solid rgba(255,248,229,.6);backdrop-filter:blur(3px)}#tier-interact:hover{background:rgba(255,248,229,.7)}
-#current-street{position:fixed;z-index:8;left:max(20px,env(safe-area-inset-left));top:95px;max-width:230px;padding:8px 12px;border-radius:5px;background:rgba(255,248,229,.68);color:var(--ink);font-size:13px;line-height:1.3;pointer-events:none;overflow-wrap:anywhere}
-@media(max-width:600px){#current-street{left:14px;top:110px;max-width:190px;font-size:12px}#tier-interact{left:14px;top:160px;max-width:190px;font-size:12px}}
+#current-street{position:fixed;z-index:8;left:max(20px,env(safe-area-inset-left));top:95px;max-width:230px;padding:8px 12px;border-radius:5px;background:var(--paper);color:var(--ink);font-size:16px;font-weight:700;line-height:1.3;pointer-events:none;overflow-wrap:anywhere}
+@media(max-width:600px){#current-street{left:14px;top:110px;max-width:190px;font-size:14px}#tier-interact{left:14px;top:160px;max-width:190px;font-size:12px}}
 @media(max-height:500px){#current-street{top:140px;left:max(20px,env(safe-area-inset-left));max-width:220px}#tier-interact{top:185px;left:max(20px,env(safe-area-inset-left));max-width:220px}}
 
 #delivery-target{padding:10px 13px;border-top:1px solid #12347120;border-bottom:1px solid #12347120;background:#ffe797a6}#delivery-target .delivery-label{display:block;font-size:10px;letter-spacing:.08em;margin-bottom:5px;font-weight:700}#delivery-address{display:block;font-size:12px;line-height:1.4;overflow-wrap:anywhere}@media(max-width:600px),(max-height:500px){#delivery-target{padding:7px 9px}#delivery-address{font-size:11px}#delivery-target .delivery-label{font-size:9px}}
 
 #control-body{max-height:calc(100dvh - 200px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#12347166 transparent}#time-value{font-variant-numeric:tabular-nums}#time-season{display:block;line-height:1.4;margin-bottom:8px}@media(max-height:500px){#control-body{max-height:calc(100dvh - 125px)}}
+
+#quick-nitro{position:fixed;z-index:9;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center;justify-content:center;min-width:110px;min-height:58px;padding:12px 18px;background:var(--sun);color:var(--ink);border:2px solid var(--ink);font-weight:700;font-size:16px;touch-action:none;user-select:none}#quick-nitro svg{width:24px;height:24px;fill:currentColor}#quick-nitro:hover{background:#fff0bd}#quick-nitro[aria-pressed=true]{background:var(--blue);color:var(--paper)}#quick-nitro:disabled{opacity:.65;cursor:default}#flight-touch-hint{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(22px,env(safe-area-inset-bottom));margin:0;max-width:min(190px,calc(100% - 155px));padding:8px 10px;background:#fff8e5b8;border-radius:4px;font-size:12px;pointer-events:none}@media(pointer:coarse){.touch-actions{margin-bottom:76px}}
+
+/* The original web mascot rests its feet on the welcome panel itself. */
+#welcome{width:min(480px,calc(100% - 32px));min-height:0;padding:36px;display:block;top:calc(50% + 50px);overflow:visible}
+#welcome .intro h1{font-size:64px;letter-spacing:-.04em;margin:24px 0 20px}
+#welcome .intro p{margin-bottom:22px}
+.welcome-content{max-height:calc(100dvh - 230px);overflow-y:auto;overscroll-behavior:contain;padding:2px;scrollbar-width:thin;scrollbar-color:#12347166 transparent}
+.welcome-gabian{position:absolute;width:230px;height:166px;top:-160px;right:8px;background:transparent;border:0;padding:0;overflow:visible}
+.welcome-gabian:hover{background:transparent}
+.welcome-gabian svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 0 #1234710d)}
+#welcome .source-link{display:block;margin-top:16px}
+.mascot-head{transform-box:view-box;transform-origin:175px 118px;animation:gabian-snack 5s cubic-bezier(.77,0,.175,1) infinite}.mascot-beak{transform-box:view-box;transform-origin:225px 104px;animation:gabian-chew 5s ease infinite}.mascot-sardine{transform-box:view-box;transform-origin:257px 109px;animation:sardine-wiggle 5s ease infinite}.mascot-body{transform-box:view-box;transform-origin:145px 198px;animation:gabian-breathe 5s ease-in-out infinite}.mascot-eye{transform-box:view-box;transform-origin:213px 80px;animation:gabian-blink 5s linear infinite}.mascot-crumbs{animation:sardine-crumbs 5s ease infinite}.mascot-motion{display:block;border:0;background:transparent;padding:0;margin:13px 0 0;font-size:9px;color:#43577b;text-decoration:underline;text-underline-offset:3px}#welcome.mascot-paused svg *{animation-play-state:paused}
+@keyframes gabian-snack{0%,15%,65%,100%{transform:rotate(0deg)}25%,45%{transform:rotate(9deg)}35%,55%{transform:rotate(3deg)}}
+@keyframes gabian-chew{0%,18%,60%,100%{transform:rotate(0deg)}27%,47%{transform:rotate(11deg)}37%,55%{transform:rotate(2deg)}}
+@keyframes sardine-wiggle{0%,18%,65%,100%{transform:rotate(-4deg)}27%,47%{transform:rotate(15deg) translateY(-2px)}37%,57%{transform:rotate(-9deg)}}
+@keyframes gabian-breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.025)}}
+@keyframes gabian-blink{0%,69%,73%,100%{transform:scaleY(1)}71%{transform:scaleY(.12)}}
+@keyframes sardine-crumbs{0%,30%,65%,100%{opacity:0;transform:translateY(-4px)}40%{opacity:1;transform:translateY(0)}58%{opacity:0;transform:translateY(14px)}}
+
+body.mascot-hidden .welcome-gabian svg *{animation-play-state:paused}
+@media(max-width:600px){#welcome{top:calc(50% + 35px);padding:24px}#welcome .intro h1{font-size:52px}.welcome-gabian{width:180px;height:130px;top:-124px;right:0}.welcome-content{max-height:calc(100dvh - 205px)}}
+@media(max-height:650px){#welcome{top:calc(50% + 30px);padding:24px}.welcome-gabian{width:150px;height:108px;top:-102px;right:5px}.welcome-content{max-height:calc(100dvh - 170px)}#welcome .intro h1{font-size:44px;margin:16px 0}}
+@media(max-height:500px){#welcome{padding:18px}.welcome-gabian{width:110px;height:80px;top:-74px;right:8px}.welcome-content{max-height:calc(100dvh - 140px)}#welcome .intro h1{font-size:34px;margin:12px 0}#welcome .intro p{font-size:13px;margin-bottom:14px}}
+@media(prefers-reduced-motion:reduce){.welcome-gabian svg *{animation:none}.mascot-motion{display:none}}
+
+body.welcome-open #pause,body.welcome-open #view{display:none}#notice:empty{display:none}
+
+#boat-motor-panel{margin:12px 0}#boat-motor-status{margin:8px 0;font-weight:700}#boat-drive-controls small{display:block;margin:4px 0 9px;line-height:1.45}#boat-drive-controls input{width:100%;accent-color:var(--blue)}#boat-drive-controls output{float:right;font-variant-numeric:tabular-nums}#boat-tilt-toggle{width:100%;margin-top:6px}#touch #touch-trim-up,#touch #touch-trim-down,#touch #touch-tilt{width:82px;font-size:12px}button:disabled{opacity:.55;cursor:default}
+
+body.motor-boat #controls{max-height:calc(100dvh - 230px)}body.motor-boat #control-body{max-height:calc(100dvh - 280px);overflow-y:auto;overscroll-behavior:contain}@media(pointer:coarse) and (max-width:600px){body.motor-boat #telemetry{bottom:260px}}
+
+#plane-panel p{font-size:13px;margin:8px 0}#plane-panel small{display:block;line-height:1.4;margin:8px 0}.touch-actions [id^="touch-plane-"]{min-width:76px;font-size:12px}body.aircraft #controls{max-height:calc(100dvh - 230px)}body.aircraft #control-body{max-height:calc(100dvh - 280px);overflow-y:auto}@media(pointer:coarse) and (max-width:600px){body.aircraft #telemetry{bottom:260px}}
+
+#touch .touch-actions [id^="touch-plane-"]{font-size:12px;min-width:76px;max-width:82px}
+
+/* Primary touch controls stay outside the settings drawer. */
+#touch #touch-plane-power-control{max-width:none;pointer-events:auto;background:var(--paper);padding:8px 12px;width:100%;font-size:13px;touch-action:none}
+#touch #touch-plane-power{max-width:none;width:100%;margin:4px 0 0;min-height:44px;touch-action:none}
+#touch #touch-cry{width:76px;font-size:13px}
+@media(pointer:coarse){body.aircraft #touch{justify-content:space-between}body.aircraft .touch-actions{flex-wrap:wrap;justify-content:flex-end;max-width:260px;margin-bottom:0}body.aircraft #touch-plane-power-control{flex-basis:100%}#touch button[aria-pressed="true"]{background:var(--blue);color:var(--paper)}}
+@media(pointer:coarse) and (orientation:landscape){
+ #touch{left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
+ #touch .touch-actions{flex-direction:row;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:270px}
+ #touch button{min-height:44px}#touch #touch-handbrake,#touch #touch-wheelie{width:92px;font-size:12px}
+ #controls,body.aircraft #controls,body.motor-boat #controls{top:68px;bottom:auto;left:max(14px,env(safe-area-inset-left));width:230px;max-height:calc(100dvh - 200px)}
+ #control-body,body.aircraft #control-body,body.motor-boat #control-body{max-height:calc(100dvh - 250px);overflow-y:auto;overscroll-behavior:contain}
+ .panel-heading{min-height:44px;padding:3px 8px}.panel-heading button{min-height:44px}
+ #map-panel{top:68px;bottom:auto;right:max(14px,env(safe-area-inset-right));width:155px}#map{display:none}#visits{margin-top:3px}
+ #telemetry,body.aircraft #telemetry,body.motor-boat #telemetry{top:124px;bottom:auto;left:max(14px,env(safe-area-inset-left));right:auto;transform:none;padding:8px 10px;gap:12px}#telemetry strong{font-size:19px}#telemetry div:last-child{display:none}
+ #tier-interact{top:124px;left:auto;right:max(14px,env(safe-area-inset-right));bottom:auto;max-width:230px;min-height:44px}#current-street{top:180px;left:max(14px,env(safe-area-inset-left));max-width:172px;font-size:11px;padding:4px 8px}header .actions button{min-height:44px}
+ #notice{top:70px;max-width:calc(100% - 450px)}#flight-touch-hint{bottom:max(22px,env(safe-area-inset-bottom))}
+}
+
+/* Multiplayer extends the existing paper-and-blue controls without covering play. */
+#multi-panel{position:absolute;z-index:30;top:80px;right:max(28px,env(safe-area-inset-right));width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 100px);overflow:auto;background:var(--paper);border-radius:6px;padding:22px;box-shadow:0 10px 36px #12347130;overscroll-behavior:contain}
+.multi-heading{display:flex;align-items:start;justify-content:space-between;gap:14px}.multi-heading h2{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin:0;max-width:240px}.multi-heading button{padding:6px 9px;font-size:12px}.multi-intro{font-size:13px;color:#456080;margin:12px 0 20px}
+#multi-panel label{display:block;font-size:12px;margin:0 0 6px}#multi-panel input{width:100%;min-width:0;border:1px solid #12347155;border-radius:4px;background:#fffdf5;color:var(--ink);font:inherit;padding:10px;caret-color:var(--blue)}#multi-panel input::placeholder{color:#456080}#multi-panel button{min-height:40px}
+#multi-form{margin-top:16px}#multi-create{width:100%;text-align:center}.multi-join{margin-top:22px}.multi-join>div,.multi-link-row{display:flex;gap:8px}#multi-code{letter-spacing:.12em;text-transform:uppercase}.multi-invite{display:grid;grid-template-columns:176px 1fr;gap:16px;align-items:center;margin:20px 0}.multi-invite canvas{display:block;max-width:100%;height:auto}.multi-invite span{font-size:12px}.multi-invite strong{display:block;font-size:28px;letter-spacing:.10em;line-height:1.3;font-variant-numeric:tabular-nums}.multi-invite p{font-size:12px;line-height:1.5;margin:8px 0 12px}#multi-room h3{font-size:14px;margin:24px 0 10px}#multi-link{font-size:12px}#multi-players{list-style:none;padding:0;margin:0 0 18px}#multi-players li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #12347120;font-size:13px}#multi-players li button{font-size:12px;padding:6px 9px;min-height:32px}#multi-leave{color:#9b3213}#multi-status{font-size:12px;line-height:1.5;margin:12px 0 0;min-height:0}#multi-status:empty{display:none}.multi-error{color:#a42e18}
+#multi-labels{position:absolute;inset:0;pointer-events:none}.multi-player-label{position:absolute;transform:translate(-50%,-100%);max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--paper);color:var(--ink);border-radius:4px;padding:4px 7px;font-size:12px;box-shadow:0 3px 10px #12347124}
+@media(max-width:720px){header .actions{flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 170px)}#multi-panel{top:68px;right:14px;max-height:calc(100dvh - 82px);padding:16px}.multi-heading h2{font-size:20px}.multi-invite{grid-template-columns:140px 1fr;gap:12px}.multi-invite strong{font-size:25px}}
+@media(max-height:450px){#multi-panel{top:64px;max-height:calc(100dvh - 76px);width:min(420px,calc(100vw - 28px))}.multi-intro{margin:8px 0 12px}.multi-invite{grid-template-columns:128px 1fr;margin:12px 0}#multi-form{margin-top:12px}.multi-join{margin-top:16px}header .actions button{padding:7px 8px;font-size:11px}}
+/* The invite control remains reachable above the welcome art on short screens. */
+header{z-index:10}
+
+/* Keep an expanded controls panel above the flight HUD and touch controls. */
+#controls{z-index:10}
+
+/* Street identity remains readable when the controls are expanded. */
+#current-street{z-index:11;left:50%;top:auto;bottom:max(130px,env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(420px,calc(100vw - 40px));text-align:center}
+@media(max-height:500px){#current-street{top:70px;bottom:auto;max-width:calc(100vw - 520px);min-width:120px}}
+
+/* Every transport keeps independent direction and action controls on touch screens. */
+@media(any-pointer:coarse){
+ #touch .dpad{display:grid;pointer-events:auto;flex-shrink:0}
+ #touch .dpad button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:54px;height:54px;min-height:54px;line-height:1}
+ #touch .dpad small{font-size:9px;line-height:1.1}
+ body.touch-nitro #touch .touch-actions{margin-bottom:76px}
+ #flight-touch-hint{left:50%;bottom:24px;transform:translateX(-50%);max-width:calc(100vw - 430px);text-align:center}
+}
+@media(any-pointer:coarse) and (max-width:600px){#touch .touch-actions{max-width:170px}#flight-touch-hint{display:none}}
+
+/* District boundaries remain visible in the mini view; expanded view supports names and navigation. */
+#map-panel #map{display:block;touch-action:none}
+#map-panel.map-expanded{position:fixed;z-index:25;top:74px;right:14px;bottom:auto;width:min(700px,calc(100vw - 28px));max-height:calc(100dvh - 160px);overflow:hidden}
+#map-panel.map-expanded #map{width:100%;height:min(52dvh,440px);aspect-ratio:auto;cursor:grab}
+#map-panel.map-expanded #map:active{cursor:grabbing}
+#map-zoom{display:flex;gap:6px;align-items:center;margin-top:8px}#map-zoom button{min-width:44px;min-height:44px;padding:6px 12px}#map-center{margin-left:auto}
+@media(max-height:500px){#map-panel.map-expanded{top:64px;max-height:calc(100dvh - 78px)}#map-panel.map-expanded #map{height:calc(100dvh - 204px)}}

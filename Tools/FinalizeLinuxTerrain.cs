@@ -1,0 +1,11 @@
+using System;using System.IO;using System.Linq;using UnityEditor;using UnityEngine;using GabianStyle;
+public static class FinalizeLinuxTerrain {
+ public static string Run(){
+  string folder="Assets/Gabian/Generated/NativeTerrain",output="Builds/NativeTerrain/NativeTerrain";
+  var material=AssetDatabase.LoadAssetAtPath<Material>(folder+"/Monuments.mat");if(!material){material=GabianArt.MakeLit(new Color(.75f,.70f,.61f));AssetDatabase.CreateAsset(material,folder+"/Monuments.mat");}
+  int repaired=0;foreach(var path in Directory.GetFiles(folder,"*.prefab")){var prefab=PrefabUtility.LoadPrefabContents(path);bool changed=false;try{foreach(var collider in prefab.GetComponentsInChildren<MeshCollider>(true)){var mesh=collider.sharedMesh;if(!mesh||mesh.subMeshCount==0||mesh.GetIndexCount(0)<3){UnityEngine.Object.DestroyImmediate(collider);changed=true;}}foreach(var renderer in prefab.GetComponentsInChildren<MeshRenderer>(true)){var materials=renderer.sharedMaterials;bool missing=false;for(int i=0;i<materials.Length;i++)if(!materials[i]){materials[i]=material;missing=true;}if(missing){renderer.sharedMaterials=materials;changed=true;}}if(changed){PrefabUtility.SaveAsPrefabAsset(prefab,path);repaired++;}}finally{PrefabUtility.UnloadPrefabContents(prefab);}}
+  AssetDatabase.SaveAssets();PlayerSettings.bakeCollisionMeshes=true;PlayerSettings.SetGraphicsAPIs(BuildTarget.StandaloneLinux64,new[]{UnityEngine.Rendering.GraphicsDeviceType.OpenGLCore,UnityEngine.Rendering.GraphicsDeviceType.Vulkan});
+  var sectors=JsonUtility.FromJson<WorldManifest>(File.ReadAllText("ExternalData/Marseille/manifest.json")).tiles;var bundles=sectors.Select(s=>new AssetBundleBuild{assetBundleName=s.id,assetNames=new[]{folder+"/"+s.id+"-near.asset"}}).ToList();bundles.Add(new AssetBundleBuild{assetBundleName="horizon",assetNames=sectors.Select(s=>folder+"/"+s.id+"-far.asset").ToArray()});
+  bundles.Add(GabianLinuxBuild.SharedTerrainBuild());if(!BuildPipeline.BuildAssetBundles(output,bundles.ToArray(),BuildAssetBundleOptions.ChunkBasedCompression|BuildAssetBundleOptions.StrictMode,BuildTarget.StandaloneLinux64))throw new Exception("Native terrain finalization failed");return "Finalized "+sectors.Length+" sectors, repaired "+repaired+" prefabs";
+ }
+}

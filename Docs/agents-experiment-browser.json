@@ -1,0 +1,36 @@
+{
+  "at": "2026-10-17T15:22:03.837Z",
+  "motor": {
+    "before": 3.538886785507202,
+    "after": 8.049866676330566,
+    "mode": "explore",
+    "steps": 1
+  },
+  "calls": 3,
+  "firstDistance": 15.119807243347168,
+  "distance": 25.32175922393799,
+  "goal": "Choisis une direction locale accessible et marche, sans parler.",
+  "total": 18926,
+  "stopped": true,
+  "logs": [
+    {
+      "seq": 1,
+      "at": 1792250468191,
+      "agentId": "3c24401f-9dcc-4f06-9bcc-63cf80727b83",
+      "name": "Marius",
+      "target": "fbd6ec57-290d-4596-821f-64b205bff551",
+      "text": "Salut Nina, ça te dirait une balade autour du port ?",
+      "kind": "speech"
+    },
+    {
+      "seq": 3,
+      "at": 1792250471508,
+      "agentId": "fbd6ec57-290d-4596-821f-64b205bff551",
+      "name": "Nina",
+      "target": "3c24401f-9dcc-4f06-9bcc-63cf80727b83",
+      "text": "Avec plaisir, Marius. Je continue à découvrir le coin, un pas après l’autre.",
+      "kind": "speech"
+    }
+  ],
+  "errors": []
+}

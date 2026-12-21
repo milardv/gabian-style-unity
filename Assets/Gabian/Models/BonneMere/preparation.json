@@ -1,0 +1,33 @@
+{
+  "source": "/home/valm/IdeaProjects/gabian-style-unity/ExternalModels/BonneMere/tripo_convert_2d9f6734-a864-4252-ac9c-4cc12c2f44aa.fbx",
+  "originalTriangles": 501334,
+  "models": [
+    {
+      "name": "BonneMere",
+      "triangles": 80000
+    },
+    {
+      "name": "BonneMereFar",
+      "triangles": 12000
+    }
+  ],
+  "footprint": [
+    67.300793,
+    81.639152
+  ],
+  "height": 72.7,
+  "statueHeight": 11.2,
+  "towerAnchorSource": [
+    0.024,
+    -0.104
+  ],
+  "statueSourceBottom": 0.8,
+  "churchFloorSource": 0.3,
+  "groundAltitude": 138,
+  "towerTopAltitude": 210.7,
+  "clocher": [
+    101.292803,
+    1379.621085
+  ],
+  "yaw": -48.9943
+}

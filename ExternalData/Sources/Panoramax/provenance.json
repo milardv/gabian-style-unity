@@ -1,0 +1,33 @@
+{
+  "api": "https://api.panoramax.xyz/api/collections/cd0b48d7-d718-4ed2-b704-ae8bc73a8487/items/61bbf402-2201-40ea-a11c-3b769706bac6",
+  "id": "61bbf402-2201-40ea-a11c-3b769706bac6",
+  "date": "2025-10-21T08:52:51.743000+00:00",
+  "coordinates": [
+    5.3677555,
+    43.2958669
+  ],
+  "providers": [
+    {
+      "id": "da005b90-6ace-40f0-ad5c-72d3f40a363b",
+      "name": "région sud",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "Région Provence-Alpes-Côte d'Azur - Immergis",
+      "roles": [
+        "producer"
+      ]
+    }
+  ],
+  "license": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+  "original": "https://panoramax.ign.fr/api/pictures/61bbf402-2201-40ea-a11c-3b769706bac6/hd.jpg",
+  "outputs": [
+    "QuaiPortFacade.png",
+    "QuaiPortAsphalt.png",
+    "QuaiPortPaving.png"
+  ],
+  "edits": "Rectilinear projection, rectified upper-storey crop, exposure x1.3; procedural ground textures using sampled palettes.",
+  "scope": "Quai du Port game interpretation; repeated facade module, not a surveyed reconstruction of each building."
+}

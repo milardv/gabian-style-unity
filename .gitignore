@@ -16,3 +16,14 @@ Tools/__pycache__/
 .impeccable/
 .DS_Store
 ExternalModels/
+dist/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+# Prebuilt native terrain is reproducible from ExternalData; distributed in Linux builds.
+Assets/Gabian/Generated/NativeTerrain/
+node_modules/

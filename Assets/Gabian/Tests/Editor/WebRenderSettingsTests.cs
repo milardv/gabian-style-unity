@@ -1,0 +1,15 @@
+using System;using System.Collections;using System.Linq;using UnityEditor;using UnityEngine;using NUnit.Framework;
+public class WebRenderSettingsTests {
+ [UnityEngine.TestTools.UnityTest]public IEnumerator CatalogueSurvivesBuildAssetUnloadingAndRestoresItsNativeModel(){
+  var catalog=AssetDatabase.LoadAssetAtPath<GabianStyle.HarborCatalog>("Assets/Gabian/Models/Harbor/HarborCatalog.asset");
+  var model=Array.Find(catalog.models,m=>m.id=="historic-sloop");var original=AssetDatabase.GetAssetPath(model.marinaPrefab);var flags=catalog.hideFlags;
+  var type=AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("WebRenderSettings")).First(t=>t!=null);
+  using(var scope=(IDisposable)type.GetMethod("ForProject").Invoke(null,null)){
+   var operation=Resources.UnloadUnusedAssets();while(!operation.isDone)yield return null;
+   Assert.IsTrue(catalog);Assert.IsNotNull(Array.Find(catalog.models,m=>m.id=="historic-sloop").marinaPrefab);
+  }
+  Assert.AreEqual(original,AssetDatabase.GetAssetPath(Array.Find(catalog.models,m=>m.id=="historic-sloop").marinaPrefab));Assert.AreEqual(flags,catalog.hideFlags);
+ }
+ static object Read(object target,string property)=>target.GetType().GetProperty(property).GetValue(target);
+ [TestCase(false)][TestCase(true)]public void WebProfileIsAppliedAndNativeSettingsAreRestoredEvenOnFailure(bool fail){var pipeline=AssetDatabase.LoadAssetAtPath<ScriptableObject>("Assets/Settings/PC_RPAsset.asset");var renderer=AssetDatabase.LoadAssetAtPath<ScriptableObject>("Assets/Settings/PC_Renderer.asset");var feature=((IList)Read(renderer,"rendererFeatures")).Cast<object>().First(f=>f.GetType().Name=="ScreenSpaceAmbientOcclusion");var harbor=AssetDatabase.LoadAssetAtPath<GabianStyle.HarborCatalog>("Assets/Gabian/Models/Harbor/HarborCatalog.asset");var sloop=Array.Find(harbor.models,m=>m.id=="historic-sloop");var originalMarina=sloop.marinaPrefab;var webMarina=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Gabian/Models/HistoricSloop/WebMarina.prefab");Assert.IsNotNull(webMarina);var depth=Read(pipeline,"supportsCameraDepthTexture");var opaque=Read(pipeline,"supportsCameraOpaqueTexture");var mode=Read(renderer,"renderingMode");var active=Read(feature,"isActive");var type=AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("WebRenderSettings")).First(t=>t!=null);try{using(var scope=(IDisposable)type.GetMethod("ForProject").Invoke(null,null)){Assert.AreEqual(false,Read(pipeline,"supportsCameraDepthTexture"));Assert.AreEqual(false,Read(pipeline,"supportsCameraOpaqueTexture"));Assert.AreEqual("Forward",Read(renderer,"renderingMode").ToString());Assert.AreEqual(false,Read(feature,"isActive"));Assert.AreSame(webMarina,sloop.marinaPrefab);if(fail)throw new InvalidOperationException("Simulated build failure");}}catch(InvalidOperationException e){Assert.IsTrue(fail);Assert.AreEqual("Simulated build failure",e.Message);}Assert.AreEqual(depth,Read(pipeline,"supportsCameraDepthTexture"));Assert.AreEqual(opaque,Read(pipeline,"supportsCameraOpaqueTexture"));Assert.AreEqual(mode,Read(renderer,"renderingMode"));Assert.AreEqual(active,Read(feature,"isActive"));Assert.AreSame(originalMarina,sloop.marinaPrefab);}
+}

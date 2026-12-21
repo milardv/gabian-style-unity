@@ -1,0 +1,46 @@
+{
+  "kind": "Codex protocol benchmark with synthetic observations",
+  "model": "gpt-6-luna",
+  "calls": 2,
+  "total": 12252,
+  "input": 12156,
+  "output": 96,
+  "logs": [
+    {
+      "seq": 2,
+      "at": 1792250277007,
+      "agentId": "player",
+      "name": "Toi",
+      "target": "b78d0f88-2e52-4020-b631-c88c7bef1818",
+      "text": "Dis-moi en une courte phrase ce que tu essaies de faire.",
+      "kind": "speech"
+    },
+    {
+      "seq": 3,
+      "at": 1792250280049,
+      "agentId": "b78d0f88-2e52-4020-b631-c88c7bef1818",
+      "name": "Marius",
+      "target": "player",
+      "text": "Je cherche Nina pour lui proposer de découvrir le quai.",
+      "kind": "speech"
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "id": "b78d0f88-2e52-4020-b631-c88c7bef1818",
+      "action": "move",
+      "target": "quai",
+      "speech": "",
+      "intention": "Rejoindre Nina au quai pour lui proposer de le découvrir."
+    },
+    {
+      "seq": 4,
+      "id": "b78d0f88-2e52-4020-b631-c88c7bef1818",
+      "action": "speak",
+      "target": "player",
+      "speech": "Je cherche Nina pour lui proposer de découvrir le quai.",
+      "intention": "Répondre brièvement au joueur, puis poursuivre vers Nina."
+    }
+  ]
+}

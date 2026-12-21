@@ -1,0 +1,31 @@
+{
+  "origin": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+  "rows": [
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "touchPickerFocus": true,
+      "modes": [
+        "human",
+        "scooter",
+        "bird"
+      ],
+      "realUnity": true
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "touchPickerFocus": true,
+      "modes": [
+        "human",
+        "scooter",
+        "bird"
+      ],
+      "realUnity": true
+    }
+  ]
+}

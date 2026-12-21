@@ -1,0 +1,2598 @@
+{
+  "publishedAt": "2026-10-11T20:36:11.993734+00:00",
+  "url": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+  "version": "de135787-fa2c-4bde-8161-1b563994347a",
+  "cache": "f4d26b81ec32408e",
+  "assets": [
+    {
+      "file": "index.html",
+      "matchesLocal": true
+    },
+    {
+      "file": "app.js",
+      "matchesLocal": true
+    },
+    {
+      "file": "style.css",
+      "matchesLocal": true
+    },
+    {
+      "file": "multiplayer.bundle.js",
+      "matchesLocal": true
+    },
+    {
+      "file": "sw.js",
+      "matchesLocal": true
+    }
+  ],
+  "build": {
+    "bytes": 66481071,
+    "seconds": 237.48734299999998,
+    "result": "Succeeded"
+  },
+  "localBrowser": {
+    "url": "http://localhost:4184",
+    "telemetry": {
+      "transporterAction": "",
+      "transporterMoving": false,
+      "transporterFerryPosition": 0,
+      "transporterLiftHeight": 3.799999952316284,
+      "planeNearby": false,
+      "planeRiding": false,
+      "planeOnGround": false,
+      "planeStalled": false,
+      "planeCanExit": false,
+      "planePower": 65,
+      "planeGear": 0,
+      "planeFlaps": 0,
+      "planeVerticalSpeed": 0,
+      "hour": 14,
+      "x": -336.9771728515625,
+      "z": 395.3802795410156,
+      "altitude": 95,
+      "speed": 50.007080078125,
+      "heading": -1.6586161851882935,
+      "cameraYaw": 266.3564453125,
+      "flap": 0.42825716733932495,
+      "fps": 47.337276458740234,
+      "frameMs": 21.125,
+      "load": 1,
+      "mb": 109.91234588623047,
+      "wheelieAngle": 0,
+      "boatMotor": false,
+      "boatAdjustableDrive": false,
+      "boatNitro": false,
+      "boatPlaning": false,
+      "boatVentilating": false,
+      "boatTrim": 0,
+      "boatTrimTarget": 0,
+      "boatTilt": 0,
+      "boatTiltTarget": 0,
+      "boatNearby": false,
+      "boatRiding": false,
+      "boatName": "",
+      "boatTopSpeed": 0,
+      "shipNearby": false,
+      "shipAboard": false,
+      "shipName": "",
+      "wheelieActive": false,
+      "tierNearby": false,
+      "tierRiding": false,
+      "vespaNearby": false,
+      "vespaRiding": false,
+      "humanPose": "Idle",
+      "carNearby": false,
+      "carRiding": false,
+      "trafficCount": 15,
+      "humanAirborne": false,
+      "graffiti": 0,
+      "sectors": 12,
+      "score": 0,
+      "visits": 0,
+      "deliveries": 0,
+      "frames": 248,
+      "sectorLoading": false,
+      "sector": "port",
+      "ready": true,
+      "playing": false,
+      "glide": false,
+      "collided": false,
+      "nitro": false,
+      "birdVisible": true,
+      "message": "",
+      "error": "",
+      "source": "IGN LiDAR HD / BD TOPO ; M\u00e9tropole AMP orthophoto 2022 \u2014 Licence Ouverte 2.0",
+      "vehicle": "bird",
+      "boatModel": "Low Poly Sloop Sailing Ship",
+      "sailTrim": 0.800000011920929,
+      "sailBoom": 0.44999998807907104,
+      "sailHeel": 0,
+      "wind": 25,
+      "sailCount": 3,
+      "places": [
+        {
+          "key": "ch\u00e2teau d'if@-179,93",
+          "name": "ch\u00e2teau d'if",
+          "x": -3580.973876953125,
+          "z": 1860.6220703125,
+          "height": 0
+        },
+        {
+          "key": "phare de la joliette@-47,-16",
+          "name": "phare de la joliette",
+          "x": -937.9991455078125,
+          "z": -316.7414245605469,
+          "height": 0
+        },
+        {
+          "key": "phare sainte-marie@-47,-16",
+          "name": "phare sainte-marie",
+          "x": -937.9991455078125,
+          "z": -316.7414245605469,
+          "height": 0
+        },
+        {
+          "key": "palais du pharo@-48,13",
+          "name": "palais du pharo",
+          "x": -953.3621215820312,
+          "z": 250.79148864746094,
+          "height": 0
+        },
+        {
+          "key": "gare maritime croisi\u00e8re du j4@-36,-8",
+          "name": "gare maritime croisi\u00e8re du j4",
+          "x": -720.1493530273438,
+          "z": -166.53823852539062,
+          "height": 0
+        },
+        {
+          "key": "monument aux h\u00e9ros et victimes de la mer@-46,10",
+          "name": "monument aux h\u00e9ros et victimes de la mer",
+          "x": -918.2026977539062,
+          "z": 202.00624084472656,
+          "height": 0
+        },
+        {
+          "key": "palais du pharo@-47,13",
+          "name": "palais du pharo",
+          "x": -935.5507202148438,
+          "z": 250.4742431640625,
+          "height": 0
+        },
+        {
+          "key": "mucem-mus\u00e9e des civilisations de l'europe et de la m\u00e9diterran\u00e9e@-35,-2",
+          "name": "mucem-mus\u00e9e des civilisations de l'europe et de la m\u00e9diterran\u00e9e",
+          "x": -709.1727905273438,
+          "z": -31.308679580688477,
+          "height": 0
+        },
+        {
+          "key": "universit\u00e9 d'aix-marseille-direction de la communication@-48,17",
+          "name": "universit\u00e9 d'aix-marseille-direction de la communication",
+          "x": -962.2046508789062,
+          "z": 332.1224670410156,
+          "height": 0
+        },
+        {
+          "key": "parc \u00e9mile duclaux@-43,18",
+          "name": "parc \u00e9mile duclaux",
+          "x": -852.4209594726562,
+          "z": 364.8631896972656,
+          "height": 0
+        },
+        {
+          "key": "parc emile duclaux@-43,18",
+          "name": "parc emile duclaux",
+          "x": -852.4209594726562,
+          "z": 364.8631896972656,
+          "height": 0
+        },
+        {
+          "key": "monument aux morts d'orient et des terres lointaines@-78,58",
+          "name": "monument aux morts d'orient et des terres lointaines",
+          "x": -1568.8587646484375,
+          "z": 1164.3250732421875,
+          "height": 0
+        },
+        {
+          "key": "monument aux morts d'orient@-78,58",
+          "name": "monument aux morts d'orient",
+          "x": -1568.8587646484375,
+          "z": 1164.3250732421875,
+          "height": 0
+        },
+        {
+          "key": "porte de l'orient@-78,58",
+          "name": "porte de l'orient",
+          "x": -1568.8587646484375,
+          "z": 1164.3250732421875,
+          "height": 0
+        },
+        {
+          "key": "marseille - bureau municipal de proximit\u00e9 de saint-georges - 7e arrondissement@-48,42",
+          "name": "marseille - bureau municipal de proximit\u00e9 de saint-georges - 7e arrondissement",
+          "x": -951.334228515625,
+          "z": 846.9447631835938,
+          "height": 0
+        },
+        {
+          "key": "stade henri tasso@-45,39",
+          "name": "stade henri tasso",
+          "x": -908.1627197265625,
+          "z": 784.1803588867188,
+          "height": 0
+        },
+        {
+          "key": "paroisse saint-georges@-47,43",
+          "name": "paroisse saint-georges",
+          "x": -930.2965698242188,
+          "z": 856.3912353515625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-georges@-47,43",
+          "name": "\u00e9glise saint-georges",
+          "x": -930.2965698242188,
+          "z": 856.3912353515625,
+          "height": 0
+        },
+        {
+          "key": "parc valmer@-61,96",
+          "name": "parc valmer",
+          "x": -1225.005126953125,
+          "z": 1922.10009765625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint eug\u00e8ne d'endoume@-70,68",
+          "name": "\u00e9glise saint eug\u00e8ne d'endoume",
+          "x": -1405.1181640625,
+          "z": 1352.169677734375,
+          "height": 0
+        },
+        {
+          "key": "joliette@-10,-45",
+          "name": "joliette",
+          "x": -209.08421325683594,
+          "z": -899.4132690429688,
+          "height": 0
+        },
+        {
+          "key": "gare maritime corse de la joliette@-19,-45",
+          "name": "gare maritime corse de la joliette",
+          "x": -389.08551025390625,
+          "z": -906.5308837890625,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e khalid ibn walid (tabligh)@9,-47",
+          "name": "mosqu\u00e9e khalid ibn walid (tabligh)",
+          "x": 170.08444213867188,
+          "z": -930.6748657226562,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de la minoterie@-3,-54",
+          "name": "th\u00e9\u00e2tre de la minoterie",
+          "x": -55.518131256103516,
+          "z": -1083.364501953125,
+          "height": 0
+        },
+        {
+          "key": "tribunal administratif de marseille@-17,-30",
+          "name": "tribunal administratif de marseille",
+          "x": -334.7275695800781,
+          "z": -607.11474609375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e maison yellow@-14,-57",
+          "name": "mus\u00e9e maison yellow",
+          "x": -288.850830078125,
+          "z": -1136.9814453125,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre le mille-feuille@7,-27",
+          "name": "th\u00e9\u00e2tre le mille-feuille",
+          "x": 139.3090057373047,
+          "z": -530.7208862304688,
+          "height": 0
+        },
+        {
+          "key": "frac fonds r\u00e9gional d'art comptemporain provence-alpes-c\u00f4te d'azur@-8,-49",
+          "name": "frac fonds r\u00e9gional d'art comptemporain provence-alpes-c\u00f4te d'azur",
+          "x": -152.06153869628906,
+          "z": -973.3463134765625,
+          "height": 0
+        },
+        {
+          "key": "frac - fonds r\u00e9gional d'art comptemporain@-8,-49",
+          "name": "frac - fonds r\u00e9gional d'art comptemporain",
+          "x": -152.06153869628906,
+          "z": -973.3463134765625,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de la mer-l'r de la mer@5,-34",
+          "name": "th\u00e9\u00e2tre de la mer-l'r de la mer",
+          "x": 90.74076080322266,
+          "z": -674.509521484375,
+          "height": 0
+        },
+        {
+          "key": "gare maritime internationale de la major@-25,-25",
+          "name": "gare maritime internationale de la major",
+          "x": -504.89385986328125,
+          "z": -509.73333740234375,
+          "height": 0
+        },
+        {
+          "key": "statue henri tasso@-17,-5",
+          "name": "statue henri tasso",
+          "x": -333.3526611328125,
+          "z": -91.4985580444336,
+          "height": 0
+        },
+        {
+          "key": "le mus\u00e9e de l'illusion@-23,-11",
+          "name": "le mus\u00e9e de l'illusion",
+          "x": -460.8294982910156,
+          "z": -225.4735870361328,
+          "height": 0
+        },
+        {
+          "key": "\u00e9cole des hautes \u00e9tudes en sciences sociales@-9,-22",
+          "name": "\u00e9cole des hautes \u00e9tudes en sciences sociales",
+          "x": -182.10780334472656,
+          "z": -445.7223205566406,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre du lacydon@-2,-9",
+          "name": "th\u00e9\u00e2tre du lacydon",
+          "x": -44.83159637451172,
+          "z": -174.58572387695312,
+          "height": 0
+        },
+        {
+          "key": "h\u00f4tel de ville pavillon daviel@-1,-5",
+          "name": "h\u00f4tel de ville pavillon daviel",
+          "x": -28.374818801879883,
+          "z": -100.40312957763672,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 2e arrondissement@-20,-12",
+          "name": "mairie de marseille - 2e arrondissement",
+          "x": -390.25299072265625,
+          "z": -239.93338012695312,
+          "height": 0
+        },
+        {
+          "key": "chapelle sainte-catherine@-26,2",
+          "name": "chapelle sainte-catherine",
+          "x": -512.43115234375,
+          "z": 40.57026672363281,
+          "height": 0
+        },
+        {
+          "key": "salle de lenche - th\u00e9\u00e2tre joliette@-15,-7",
+          "name": "salle de lenche - th\u00e9\u00e2tre joliette",
+          "x": -309.81475830078125,
+          "z": -135.1231689453125,
+          "height": 0
+        },
+        {
+          "key": "centre international de la po\u00e9sie@-6,-23",
+          "name": "centre international de la po\u00e9sie",
+          "x": -122.69342041015625,
+          "z": -453.55194091796875,
+          "height": 0
+        },
+        {
+          "key": "statue monseigneur de belsunce@-22,-15",
+          "name": "statue monseigneur de belsunce",
+          "x": -436.9537353515625,
+          "z": -309.61553955078125,
+          "height": 0
+        },
+        {
+          "key": "chapelle des p\u00e9nitents blancsdu saint-esprit@-3,-8",
+          "name": "chapelle des p\u00e9nitents blancsdu saint-esprit",
+          "x": -56.722900390625,
+          "z": -153.3031463623047,
+          "height": 0
+        },
+        {
+          "key": "port center@-25,-26",
+          "name": "port center",
+          "x": -496.8939208984375,
+          "z": -522.4169311523438,
+          "height": 0
+        },
+        {
+          "key": "chapelle et hospice de la vieille charit\u00e9@-8,-22",
+          "name": "chapelle et hospice de la vieille charit\u00e9",
+          "x": -152.0583038330078,
+          "z": -449.47625732421875,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-laurent@-26,3",
+          "name": "\u00e9glise saint-laurent",
+          "x": -515.5439453125,
+          "z": 58.86103820800781,
+          "height": 0
+        },
+        {
+          "key": "la maison de la boule de la p\u00e9tanque et du jeu proven\u00e7al@-12,-17",
+          "name": "la maison de la boule de la p\u00e9tanque et du jeu proven\u00e7al",
+          "x": -237.30023193359375,
+          "z": -335.9716796875,
+          "height": 0
+        },
+        {
+          "key": "la maison de la boule@-12,-17",
+          "name": "la maison de la boule",
+          "x": -237.30023193359375,
+          "z": -335.9716796875,
+          "height": 0
+        },
+        {
+          "key": "fort saint-jean@-32,6",
+          "name": "fort saint-jean",
+          "x": -647.0579833984375,
+          "z": 115.06997680664062,
+          "height": 0
+        },
+        {
+          "key": "biblioth\u00e8que du panier@-2,-2",
+          "name": "biblioth\u00e8que du panier",
+          "x": -30.232606887817383,
+          "z": -49.413787841796875,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des docks romains@-7,-2",
+          "name": "mus\u00e9e des docks romains",
+          "x": -136.4279327392578,
+          "z": -36.78339767456055,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des arts africains, oc\u00e9aniens et am\u00e9rindiens@-7,-21",
+          "name": "mus\u00e9e des arts africains, oc\u00e9aniens et am\u00e9rindiens",
+          "x": -136.0487518310547,
+          "z": -410.1701965332031,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'arts africains, oc\u00e9aniens et am\u00e9rindiens -maaoa-@-7,-21",
+          "name": "mus\u00e9e d'arts africains, oc\u00e9aniens et am\u00e9rindiens -maaoa-",
+          "x": -136.0487518310547,
+          "z": -410.1701965332031,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e regards de provence@-25,-7",
+          "name": "mus\u00e9e regards de provence",
+          "x": -508.1030578613281,
+          "z": -133.31976318359375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'arch\u00e9ologie m\u00e9diterran\u00e9enne@-9,-21",
+          "name": "mus\u00e9e d'arch\u00e9ologie m\u00e9diterran\u00e9enne",
+          "x": -179.8894805908203,
+          "z": -416.4000244140625,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'arch\u00e9ologie m\u00e9diterran\u00e9enne -mam-@-9,-21",
+          "name": "mus\u00e9e d'arch\u00e9ologie m\u00e9diterran\u00e9enne -mam-",
+          "x": -179.8894805908203,
+          "z": -416.4000244140625,
+          "height": 0
+        },
+        {
+          "key": "villa m\u00e9diterran\u00e9e@-32,-4",
+          "name": "villa m\u00e9diterran\u00e9e",
+          "x": -632.4760131835938,
+          "z": -71.03334045410156,
+          "height": 0
+        },
+        {
+          "key": "cosquer m\u00e9diterran\u00e9e@-32,-4",
+          "name": "cosquer m\u00e9diterran\u00e9e",
+          "x": -632.4760131835938,
+          "z": -71.03334045410156,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des enfants-pr\u00e9au des accoules@-13,-7",
+          "name": "mus\u00e9e des enfants-pr\u00e9au des accoules",
+          "x": -255.91943359375,
+          "z": -130.44654846191406,
+          "height": 0
+        },
+        {
+          "key": "cath\u00e9drale de la major@-20,-19",
+          "name": "cath\u00e9drale de la major",
+          "x": -398.21563720703125,
+          "z": -372.9227600097656,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise de la vieille major@-18,-17",
+          "name": "\u00e9glise de la vieille major",
+          "x": -362.1747131347656,
+          "z": -331.3616943359375,
+          "height": 0
+        },
+        {
+          "key": "ancienne \u00e9glise de la major@-18,-17",
+          "name": "ancienne \u00e9glise de la major",
+          "x": -362.1747131347656,
+          "z": -331.3616943359375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise des accoules@-5,-7",
+          "name": "\u00e9glise des accoules",
+          "x": -93.512451171875,
+          "z": -130.26620483398438,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise notre dame des accoules@-5,-7",
+          "name": "\u00e9glise notre dame des accoules",
+          "x": -93.512451171875,
+          "z": -130.26620483398438,
+          "height": 0
+        },
+        {
+          "key": "m\u00e9morial des d\u00e9portations@-30,5",
+          "name": "m\u00e9morial des d\u00e9portations",
+          "x": -590.572509765625,
+          "z": 101.33782958984375,
+          "height": 0
+        },
+        {
+          "key": "chapelle des p\u00e9nitents noirs@-3,-21",
+          "name": "chapelle des p\u00e9nitents noirs",
+          "x": -69.89594268798828,
+          "z": -415.442626953125,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille@0,0",
+          "name": "mairie de marseille",
+          "x": 4.916292667388916,
+          "z": -6.428703784942627,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 3e arrondissement@-20,-12",
+          "name": "mairie de marseille - 3e arrondissement",
+          "x": -390.25299072265625,
+          "z": -239.93338012695312,
+          "height": 0
+        },
+        {
+          "key": "la cri\u00e9e-th\u00e9\u00e2tre national de marseille@-7,23",
+          "name": "la cri\u00e9e-th\u00e9\u00e2tre national de marseille",
+          "x": -144.0130157470703,
+          "z": 456.4791259765625,
+          "height": 0
+        },
+        {
+          "key": "la cri\u00e9e@-7,23",
+          "name": "la cri\u00e9e",
+          "x": -144.0130157470703,
+          "z": 456.4791259765625,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e du savon@-2,21",
+          "name": "mus\u00e9e du savon",
+          "x": -30.300662994384766,
+          "z": 410.11529541015625,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre off@4,21",
+          "name": "th\u00e9\u00e2tre off",
+          "x": 79.06902313232422,
+          "z": 414.6123352050781,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de tatie@2,20",
+          "name": "th\u00e9\u00e2tre de tatie",
+          "x": 45.254520416259766,
+          "z": 403.7760314941406,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e du santon marcel carbonel@-11,28",
+          "name": "mus\u00e9e du santon marcel carbonel",
+          "x": -217.4025421142578,
+          "z": 558.3533325195312,
+          "height": 0
+        },
+        {
+          "key": "stade t\u00e9ll\u00e8ne francis di giovanni@-2,61",
+          "name": "stade t\u00e9ll\u00e8ne francis di giovanni",
+          "x": -44.72303009033203,
+          "z": 1226.07763671875,
+          "height": 0
+        },
+        {
+          "key": "centre sp\u00e9cialis\u00e9 de soins aux toxicomanes espace puget bis@10,34",
+          "name": "centre sp\u00e9cialis\u00e9 de soins aux toxicomanes espace puget bis",
+          "x": 193.39874267578125,
+          "z": 675.360595703125,
+          "height": 0
+        },
+        {
+          "key": "conseil de prud'hommes de marseille@3,26",
+          "name": "conseil de prud'hommes de marseille",
+          "x": 64.92293548583984,
+          "z": 521.12548828125,
+          "height": 0
+        },
+        {
+          "key": "citadelle de marseille@-30,32",
+          "name": "citadelle de marseille",
+          "x": -609.6494750976562,
+          "z": 630.6077880859375,
+          "height": 0
+        },
+        {
+          "key": "badaboum th\u00e9\u00e2tre@4,20",
+          "name": "badaboum th\u00e9\u00e2tre",
+          "x": 76.18228149414062,
+          "z": 401.0021057128906,
+          "height": 0
+        },
+        {
+          "key": "abbaye saint-victor@-17,34",
+          "name": "abbaye saint-victor",
+          "x": -339.6155090332031,
+          "z": 687.8582763671875,
+          "height": 0
+        },
+        {
+          "key": "bas fort saint-nicolas@-27,20",
+          "name": "bas fort saint-nicolas",
+          "x": -548.7305297851562,
+          "z": 401.78240966796875,
+          "height": 0
+        },
+        {
+          "key": "fort saint nicolas -la citadelle-@-27,20",
+          "name": "fort saint nicolas -la citadelle-",
+          "x": -548.7305297851562,
+          "z": 401.78240966796875,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e de notre-dame de la garde@7,69",
+          "name": "mus\u00e9e de notre-dame de la garde",
+          "x": 141.1773223876953,
+          "z": 1384.2298583984375,
+          "height": 0
+        },
+        {
+          "key": "jardin du bois sacr\u00e9@5,77",
+          "name": "jardin du bois sacr\u00e9",
+          "x": 95.8369140625,
+          "z": 1549.9920654296875,
+          "height": 0
+        },
+        {
+          "key": "notre-dame de la garde@6,70",
+          "name": "notre-dame de la garde",
+          "x": 119.78804779052734,
+          "z": 1397.3572998046875,
+          "height": 0
+        },
+        {
+          "key": "ch\u00e2teau talabot@9,136",
+          "name": "ch\u00e2teau talabot",
+          "x": 170.606201171875,
+          "z": 2714.640380859375,
+          "height": 0
+        },
+        {
+          "key": "parc balneaire du prado@8,180",
+          "name": "parc balneaire du prado",
+          "x": 155.4416961669922,
+          "z": 3599.25341796875,
+          "height": 0
+        },
+        {
+          "key": "gare routi\u00e8re de marseille-03@40,-42",
+          "name": "gare routi\u00e8re de marseille-03",
+          "x": 808.2108154296875,
+          "z": -833.1463012695312,
+          "height": 0
+        },
+        {
+          "key": "gare saint-charles@42,-33",
+          "name": "gare saint-charles",
+          "x": 840.8359375,
+          "z": -666.2343139648438,
+          "height": 0
+        },
+        {
+          "key": "gare de marseille saint-charles@45,-38",
+          "name": "gare de marseille saint-charles",
+          "x": 905.6527099609375,
+          "z": -758.4566040039062,
+          "height": 0
+        },
+        {
+          "key": "gare saint-charles@45,-38",
+          "name": "gare saint-charles",
+          "x": 905.6527099609375,
+          "z": -758.4566040039062,
+          "height": 0
+        },
+        {
+          "key": "jules guesde@16,-31",
+          "name": "jules guesde",
+          "x": 326.6920166015625,
+          "z": -617.0453491210938,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e el-taqwa (la pi\u00e9t\u00e9)@17,-35",
+          "name": "mosqu\u00e9e el-taqwa (la pi\u00e9t\u00e9)",
+          "x": 336.510009765625,
+          "z": -693.5982666015625,
+          "height": 0
+        },
+        {
+          "key": "porte d'aix@20,-30",
+          "name": "porte d'aix",
+          "x": 402.1953430175781,
+          "z": -597.9345092773438,
+          "height": 0
+        },
+        {
+          "key": "le parvis des arts@17,-50",
+          "name": "le parvis des arts",
+          "x": 348.9879150390625,
+          "z": -997.1209106445312,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre up - parvis des arts@17,-50",
+          "name": "th\u00e9\u00e2tre up - parvis des arts",
+          "x": 348.9879150390625,
+          "z": -997.1209106445312,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e es-salam - la paix@32,-29",
+          "name": "mosqu\u00e9e es-salam - la paix",
+          "x": 637.8776245117188,
+          "z": -581.9476318359375,
+          "height": 0
+        },
+        {
+          "key": "biblioth\u00e8que universitaire saint-charles-espace fernand pouillon@31,-46",
+          "name": "biblioth\u00e8que universitaire saint-charles-espace fernand pouillon",
+          "x": 623.2915649414062,
+          "z": -919.1973876953125,
+          "height": 0
+        },
+        {
+          "key": "parc urbain de la porte d'aix@20,-35",
+          "name": "parc urbain de la porte d'aix",
+          "x": 397.56182861328125,
+          "z": -693.2086181640625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-lazare@19,-48",
+          "name": "\u00e9glise saint-lazare",
+          "x": 383.93505859375,
+          "z": -963.7012939453125,
+          "height": 0
+        },
+        {
+          "key": "aix-marseille universit\u00e9@36,-51",
+          "name": "aix-marseille universit\u00e9",
+          "x": 716.0789184570312,
+          "z": -1014.4871215820312,
+          "height": 0
+        },
+        {
+          "key": "i.u.t. universit\u00e9 de provence@42,-51",
+          "name": "i.u.t. universit\u00e9 de provence",
+          "x": 844.9752197265625,
+          "z": -1020.0072021484375,
+          "height": 0
+        },
+        {
+          "key": "antenne u.f.r. lettres art com sc lan@37,-55",
+          "name": "antenne u.f.r. lettres art com sc lan",
+          "x": 747.4287719726562,
+          "z": -1093.198974609375,
+          "height": 0
+        },
+        {
+          "key": "ufr sciences universit\u00e9 aix-marseille@38,-56",
+          "name": "ufr sciences universit\u00e9 aix-marseille",
+          "x": 766.239990234375,
+          "z": -1114.4732666015625,
+          "height": 0
+        },
+        {
+          "key": "antenne u.f.r. langues angl germ u.f.r. lea@38,-55",
+          "name": "antenne u.f.r. langues angl germ u.f.r. lea",
+          "x": 755.779541015625,
+          "z": -1101.9644775390625,
+          "height": 0
+        },
+        {
+          "key": "fontaine fossati@44,-15",
+          "name": "fontaine fossati",
+          "x": 874.474609375,
+          "z": -293.904296875,
+          "height": 0
+        },
+        {
+          "key": "vieux port@19,3",
+          "name": "vieux port",
+          "x": 380.3507385253906,
+          "z": 67.55946350097656,
+          "height": 0
+        },
+        {
+          "key": "colbert@18,-21",
+          "name": "colbert",
+          "x": 360.0333557128906,
+          "z": -420.3643493652344,
+          "height": 0
+        },
+        {
+          "key": "noailles@45,-5",
+          "name": "noailles",
+          "x": 906.7440795898438,
+          "z": -108.6832046508789,
+          "height": 0
+        },
+        {
+          "key": "notre-dame du mont carmel@10,-23",
+          "name": "notre-dame du mont carmel",
+          "x": 209.46987915039062,
+          "z": -457.5686340332031,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise conventuelle des b\u00e9n\u00e9dictins@47,17",
+          "name": "\u00e9glise conventuelle des b\u00e9n\u00e9dictins",
+          "x": 944.8153686523438,
+          "z": 332.67236328125,
+          "height": 0
+        },
+        {
+          "key": "institut pluridisciplinaire de l'eau et de l'environnement@52,-6",
+          "name": "institut pluridisciplinaire de l'eau et de l'environnement",
+          "x": 1031.985595703125,
+          "z": -110.50108337402344,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e el-muhsininne (des bienfaiteurs)@11,-21",
+          "name": "mosqu\u00e9e el-muhsininne (des bienfaiteurs)",
+          "x": 213.33938598632812,
+          "z": -415.77325439453125,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e al-quds@33,-6",
+          "name": "mosqu\u00e9e al-quds",
+          "x": 655.5164794921875,
+          "z": -115.9825439453125,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e mission@42,-12",
+          "name": "mosqu\u00e9e mission",
+          "x": 844.6487426757812,
+          "z": -233.89297485351562,
+          "height": 0
+        },
+        {
+          "key": "association des r\u00e9sidents du foyer@30,-19",
+          "name": "association des r\u00e9sidents du foyer",
+          "x": 606.7991333007812,
+          "z": -376.041015625,
+          "height": 0
+        },
+        {
+          "key": "maison du m'zab@37,-6",
+          "name": "maison du m'zab",
+          "x": 748.5427856445312,
+          "z": -129.59939575195312,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e tahara@43,7",
+          "name": "mosqu\u00e9e tahara",
+          "x": 853.5982055664062,
+          "z": 147.7327117919922,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre mazenod@48,16",
+          "name": "th\u00e9\u00e2tre mazenod",
+          "x": 951.08544921875,
+          "z": 311.8243103027344,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e averro\u00e8s - rissala@29,-25",
+          "name": "mosqu\u00e9e averro\u00e8s - rissala",
+          "x": 571.62109375,
+          "z": -497.9837951660156,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e bilal@39,-26",
+          "name": "mosqu\u00e9e bilal",
+          "x": 788.3495483398438,
+          "z": -515.0770874023438,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 7e arrondissement@37,-3",
+          "name": "mairie de marseille - 7e arrondissement",
+          "x": 744.429443359375,
+          "z": -69.01175689697266,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9math\u00e8que de marseille@43,-24",
+          "name": "cin\u00e9math\u00e8que de marseille",
+          "x": 862.5654907226562,
+          "z": -482.3233337402344,
+          "height": 0
+        },
+        {
+          "key": "musama mus\u00e9e du savon de marseille@16,-6",
+          "name": "musama mus\u00e9e du savon de marseille",
+          "x": 328.96624755859375,
+          "z": -126.54695129394531,
+          "height": 0
+        },
+        {
+          "key": "op\u00e9ra municipal de marseille@25,17",
+          "name": "op\u00e9ra municipal de marseille",
+          "x": 494.33209228515625,
+          "z": 348.1015625,
+          "height": 0
+        },
+        {
+          "key": "jardin des vestiges@21,-6",
+          "name": "jardin des vestiges",
+          "x": 411.0492248535156,
+          "z": -123.4677963256836,
+          "height": 0
+        },
+        {
+          "key": "site arch\u00e9ologique de la bourse - port antique@21,-6",
+          "name": "site arch\u00e9ologique de la bourse - port antique",
+          "x": 411.0492248535156,
+          "z": -123.4677963256836,
+          "height": 0
+        },
+        {
+          "key": "site arch\u00e9ologique du port antique jardin des vestiges@21,-6",
+          "name": "site arch\u00e9ologique du port antique jardin des vestiges",
+          "x": 411.0492248535156,
+          "z": -123.4677963256836,
+          "height": 0
+        },
+        {
+          "key": "palais de la bourse@22,1",
+          "name": "palais de la bourse",
+          "x": 444.3330383300781,
+          "z": 17.14540672302246,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'histoire de marseille@24,-6",
+          "name": "mus\u00e9e d'histoire de marseille",
+          "x": 470.8824768066406,
+          "z": -111.84361267089844,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'histoire de marseille -mhm-@24,-6",
+          "name": "mus\u00e9e d'histoire de marseille -mhm-",
+          "x": 470.8824768066406,
+          "z": -111.84361267089844,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise de la mission de france saint-pie x@39,-11",
+          "name": "\u00e9glise de la mission de france saint-pie x",
+          "x": 780.7150268554688,
+          "z": -222.25189208984375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise la sainte-trinit\u00e9@42,15",
+          "name": "\u00e9glise la sainte-trinit\u00e9",
+          "x": 838.8792724609375,
+          "z": 309.6803894042969,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9ma artplexe@54,-12",
+          "name": "cin\u00e9ma artplexe",
+          "x": 1081.1573486328125,
+          "z": -246.6194610595703,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise les r\u00e9collets - saint-th\u00e9odore@53,-23",
+          "name": "\u00e9glise les r\u00e9collets - saint-th\u00e9odore",
+          "x": 1053.018310546875,
+          "z": -469.0419921875,
+          "height": 0
+        },
+        {
+          "key": "m\u00e9morial de la marseillaise@35,-7",
+          "name": "m\u00e9morial de la marseillaise",
+          "x": 701.9158325195312,
+          "z": -132.7130584716797,
+          "height": 0
+        },
+        {
+          "key": "theatre de l'oeuvre@42,-9",
+          "name": "theatre de l'oeuvre",
+          "x": 840.4631958007812,
+          "z": -189.73670959472656,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de l'\u0153uvre@42,-9",
+          "name": "th\u00e9\u00e2tre de l'\u0153uvre",
+          "x": 840.4631958007812,
+          "z": -189.73670959472656,
+          "height": 0
+        },
+        {
+          "key": "chapelle des bernardines@48,0",
+          "name": "chapelle des bernardines",
+          "x": 968.129638671875,
+          "z": 6.4353766441345215,
+          "height": 0
+        },
+        {
+          "key": "chapelle du lyc\u00e9e thiers@48,0",
+          "name": "chapelle du lyc\u00e9e thiers",
+          "x": 968.129638671875,
+          "z": 6.4353766441345215,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre du gymnase@52,-7",
+          "name": "th\u00e9\u00e2tre du gymnase",
+          "x": 1030.4542236328125,
+          "z": -130.78497314453125,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre des bernardines@48,0",
+          "name": "th\u00e9\u00e2tre des bernardines",
+          "x": 955.317138671875,
+          "z": 2.5403103828430176,
+          "height": 0
+        },
+        {
+          "key": "alcazar biblioth\u00e8que de marseille@28,-14",
+          "name": "alcazar biblioth\u00e8que de marseille",
+          "x": 567.546630859375,
+          "z": -272.5289611816406,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-f\u00e9rr\u00e9ol-les augustins@19,1",
+          "name": "\u00e9glise saint-f\u00e9rr\u00e9ol-les augustins",
+          "x": 385.7231750488281,
+          "z": 24.742937088012695,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-ferr\u00e9ol@19,1",
+          "name": "\u00e9glise saint-ferr\u00e9ol",
+          "x": 385.7231750488281,
+          "z": 24.742937088012695,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-cannat les pr\u00eacheurs@15,-10",
+          "name": "\u00e9glise saint-cannat les pr\u00eacheurs",
+          "x": 299.00830078125,
+          "z": -193.82447814941406,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-cannat@15,-10",
+          "name": "\u00e9glise saint-cannat",
+          "x": 299.00830078125,
+          "z": -193.82447814941406,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9ma les vari\u00e9t\u00e9s@40,-7",
+          "name": "cin\u00e9ma les vari\u00e9t\u00e9s",
+          "x": 801.994140625,
+          "z": -131.94049072265625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-th\u00e9odore@26,-21",
+          "name": "\u00e9glise saint-th\u00e9odore",
+          "x": 516.1078491210938,
+          "z": -423.9668884277344,
+          "height": 0
+        },
+        {
+          "key": "antenne u.f.r. droit science politique@52,-7",
+          "name": "antenne u.f.r. droit science politique",
+          "x": 1039.378662109375,
+          "z": -134.42184448242188,
+          "height": 0
+        },
+        {
+          "key": "antenne ufr \u00e9conomie et gestion@23,-19",
+          "name": "antenne ufr \u00e9conomie et gestion",
+          "x": 463.4926452636719,
+          "z": -388.084228515625,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 1er arrondissement@37,-3",
+          "name": "mairie de marseille - 1er arrondissement",
+          "x": 744.429443359375,
+          "z": -69.01175689697266,
+          "height": 0
+        },
+        {
+          "key": "fontaine estrangin@33,34",
+          "name": "fontaine estrangin",
+          "x": 656.8054809570312,
+          "z": 688.30126953125,
+          "height": 0
+        },
+        {
+          "key": "estrangin@32,35",
+          "name": "estrangin",
+          "x": 646.9299926757812,
+          "z": 691.4089965820312,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre le phare@50,29",
+          "name": "th\u00e9\u00e2tre le phare",
+          "x": 1003.3223266601562,
+          "z": 579.028076171875,
+          "height": 0
+        },
+        {
+          "key": "tribunal administratif de marseille@21,29",
+          "name": "tribunal administratif de marseille",
+          "x": 414.1619873046875,
+          "z": 570.2757568359375,
+          "height": 0
+        },
+        {
+          "key": "tribunal de commerce de marseille@18,30",
+          "name": "tribunal de commerce de marseille",
+          "x": 362.615478515625,
+          "z": 596.4703369140625,
+          "height": 0
+        },
+        {
+          "key": "tribunal judiciaire de marseille@16,30",
+          "name": "tribunal judiciaire de marseille",
+          "x": 325.73760986328125,
+          "z": 601.1174926757812,
+          "height": 0
+        },
+        {
+          "key": "mont\u00e9vid\u00e9o@31,55",
+          "name": "mont\u00e9vid\u00e9o",
+          "x": 626.693603515625,
+          "z": 1109.8099365234375,
+          "height": 0
+        },
+        {
+          "key": "pr\u00e9fecture de police des bouches-du-rh\u00f4ne@44,31",
+          "name": "pr\u00e9fecture de police des bouches-du-rh\u00f4ne",
+          "x": 873.11669921875,
+          "z": 615.0055541992188,
+          "height": 0
+        },
+        {
+          "key": "tribunal pour enfants de marseille@16,31",
+          "name": "tribunal pour enfants de marseille",
+          "x": 320.9866027832031,
+          "z": 616.1509399414062,
+          "height": 0
+        },
+        {
+          "key": "monument comm\u00e9moratif au roi alexandre 1er de yougoslavie@45,33",
+          "name": "monument comm\u00e9moratif au roi alexandre 1er de yougoslavie",
+          "x": 901.5077514648438,
+          "z": 650.1246948242188,
+          "height": 0
+        },
+        {
+          "key": "monument comm\u00e9moratif au roi alexandre 1er de yougoslavie et \u00e0 louis barthou@45,33",
+          "name": "monument comm\u00e9moratif au roi alexandre 1er de yougoslavie et \u00e0 louis barthou",
+          "x": 901.5077514648438,
+          "z": 650.1246948242188,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise notre-dame du rosaire@47,56",
+          "name": "\u00e9glise notre-dame du rosaire",
+          "x": 949.6732788085938,
+          "z": 1129.7974853515625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-philippe notre-dame de lourdes@17,49",
+          "name": "\u00e9glise saint-philippe notre-dame de lourdes",
+          "x": 348.8331604003906,
+          "z": 972.4506225585938,
+          "height": 0
+        },
+        {
+          "key": "mama - maison de l'artisanat et des m\u00e9tiers d'art@17,21",
+          "name": "mama - maison de l'artisanat et des m\u00e9tiers d'art",
+          "x": 341.3315124511719,
+          "z": 429.5348815917969,
+          "height": 0
+        },
+        {
+          "key": "cour administrative d'appel de marseille@37,37",
+          "name": "cour administrative d'appel de marseille",
+          "x": 731.7765502929688,
+          "z": 733.8428955078125,
+          "height": 0
+        },
+        {
+          "key": "maison de th\u00e9\u00e2tre la cit\u00e9@45,55",
+          "name": "maison de th\u00e9\u00e2tre la cit\u00e9",
+          "x": 896.76806640625,
+          "z": 1093.438720703125,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre la cit\u00e9@45,55",
+          "name": "th\u00e9\u00e2tre la cit\u00e9",
+          "x": 896.76806640625,
+          "z": 1093.438720703125,
+          "height": 0
+        },
+        {
+          "key": "eglise saint-joseph intra-muros@36,47",
+          "name": "eglise saint-joseph intra-muros",
+          "x": 711.4000244140625,
+          "z": 942.9862670898438,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-joseph@36,47",
+          "name": "\u00e9glise saint-joseph",
+          "x": 711.4000244140625,
+          "z": 942.9862670898438,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-nicolas de myre@43,44",
+          "name": "\u00e9glise saint-nicolas de myre",
+          "x": 863.5320434570312,
+          "z": 881.3258056640625,
+          "height": 0
+        },
+        {
+          "key": "couvent saint-lazare dit des dominicains@47,55",
+          "name": "couvent saint-lazare dit des dominicains",
+          "x": 936.8405151367188,
+          "z": 1099.2586669921875,
+          "height": 0
+        },
+        {
+          "key": "couvent des dominicains@47,55",
+          "name": "couvent des dominicains",
+          "x": 936.8405151367188,
+          "z": 1099.2586669921875,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise r\u00e9form\u00e9e de france@36,23",
+          "name": "\u00e9glise r\u00e9form\u00e9e de france",
+          "x": 712.89404296875,
+          "z": 455.98712158203125,
+          "height": 0
+        },
+        {
+          "key": "grande synagogue breteuil@31,53",
+          "name": "grande synagogue breteuil",
+          "x": 627.7744140625,
+          "z": 1055.451416015625,
+          "height": 0
+        },
+        {
+          "key": "grande synagogue@31,53",
+          "name": "grande synagogue",
+          "x": 627.7744140625,
+          "z": 1055.451416015625,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e cantini@34,24",
+          "name": "mus\u00e9e cantini",
+          "x": 681.4177856445312,
+          "z": 473.81927490234375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-charles@23,25",
+          "name": "\u00e9glise saint-charles",
+          "x": 452.5849304199219,
+          "z": 500.76446533203125,
+          "height": 0
+        },
+        {
+          "key": "alliance fran\u00e7aise@40,49",
+          "name": "alliance fran\u00e7aise",
+          "x": 806.9412231445312,
+          "z": 973.7228393554688,
+          "height": 0
+        },
+        {
+          "key": "universit\u00e9 du temps libre@42,43",
+          "name": "universit\u00e9 du temps libre",
+          "x": 843.4933471679688,
+          "z": 853.4227294921875,
+          "height": 0
+        },
+        {
+          "key": "pr\u00e9fecture de la r\u00e9gion provence-alpes-c\u00f4te d'azur@42,35",
+          "name": "pr\u00e9fecture de la r\u00e9gion provence-alpes-c\u00f4te d'azur",
+          "x": 846.9205322265625,
+          "z": 708.7775268554688,
+          "height": 0
+        },
+        {
+          "key": "pr\u00e9fecture des bouches-du-rh\u00f4ne@42,35",
+          "name": "pr\u00e9fecture des bouches-du-rh\u00f4ne",
+          "x": 846.9205322265625,
+          "z": 708.7775268554688,
+          "height": 0
+        },
+        {
+          "key": "la c\u00f4merie@35,79",
+          "name": "la c\u00f4merie",
+          "x": 703.1659545898438,
+          "z": 1589.9019775390625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-fran\u00e7ois d'assise@15,78",
+          "name": "\u00e9glise saint-fran\u00e7ois d'assise",
+          "x": 302.3260803222656,
+          "z": 1562.5694580078125,
+          "height": 0
+        },
+        {
+          "key": "jardin du r\u00e9servoir@29,84",
+          "name": "jardin du r\u00e9servoir",
+          "x": 587.55126953125,
+          "z": 1683.711669921875,
+          "height": 0
+        },
+        {
+          "key": "clinique bouchard@40,76",
+          "name": "clinique bouchard",
+          "x": 807.0352172851562,
+          "z": 1529.892333984375,
+          "height": 0
+        },
+        {
+          "key": "parc des soeurs franciscaines@33,82",
+          "name": "parc des soeurs franciscaines",
+          "x": 669.960693359375,
+          "z": 1631.1650390625,
+          "height": 0
+        },
+        {
+          "key": "parc des soeurs franciscaines missionnaires de marie@33,82",
+          "name": "parc des soeurs franciscaines missionnaires de marie",
+          "x": 669.960693359375,
+          "z": 1631.1650390625,
+          "height": 0
+        },
+        {
+          "key": "monast\u00e8re des clarisses@51,111",
+          "name": "monast\u00e8re des clarisses",
+          "x": 1013.563232421875,
+          "z": 2222.91015625,
+          "height": 0
+        },
+        {
+          "key": "stade flotte@42,130",
+          "name": "stade flotte",
+          "x": 830.0027465820312,
+          "z": 2594.658447265625,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 8e arrondissement@51,146",
+          "name": "mairie de marseille - 8e arrondissement",
+          "x": 1019.2160034179688,
+          "z": 2924.8955078125,
+          "height": 0
+        },
+        {
+          "key": "villa bagatelle@51,146",
+          "name": "villa bagatelle",
+          "x": 1019.2160034179688,
+          "z": 2924.8955078125,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 6e arrondissement@51,146",
+          "name": "mairie de marseille - 6e arrondissement",
+          "x": 1019.2160034179688,
+          "z": 2924.8955078125,
+          "height": 0
+        },
+        {
+          "key": "parc de bagatelle@32,158",
+          "name": "parc de bagatelle",
+          "x": 631.2922973632812,
+          "z": 3154.9384765625,
+          "height": 0
+        },
+        {
+          "key": "ch\u00e2teau bor\u00e9ly@50,217",
+          "name": "ch\u00e2teau bor\u00e9ly",
+          "x": 995.6691284179688,
+          "z": 4349.35693359375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des arts d\u00e9coratifs de la fa\u00efence et de la mode@49,218",
+          "name": "mus\u00e9e des arts d\u00e9coratifs de la fa\u00efence et de la mode",
+          "x": 988.7055053710938,
+          "z": 4355.35302734375,
+          "height": 0
+        },
+        {
+          "key": "ch\u00e2teau bor\u00e9ly - mus\u00e9e des arts d\u00e9coratifs, de la fa\u00efence et de la mode@49,218",
+          "name": "ch\u00e2teau bor\u00e9ly - mus\u00e9e des arts d\u00e9coratifs, de la fa\u00efence et de la mode",
+          "x": 988.7055053710938,
+          "z": 4355.35302734375,
+          "height": 0
+        },
+        {
+          "key": "parc borely@54,206",
+          "name": "parc borely",
+          "x": 1073.98876953125,
+          "z": 4119.603515625,
+          "height": 0
+        },
+        {
+          "key": "parc bor\u00e9ly@54,206",
+          "name": "parc bor\u00e9ly",
+          "x": 1073.98876953125,
+          "z": 4119.603515625,
+          "height": 0
+        },
+        {
+          "key": "clinique de bonneveine@51,258",
+          "name": "clinique de bonneveine",
+          "x": 1025.4771728515625,
+          "z": 5152.7490234375,
+          "height": 0
+        },
+        {
+          "key": "centre de conservation et de ressources du mucem@70,-67",
+          "name": "centre de conservation et de ressources du mucem",
+          "x": 1393.678955078125,
+          "z": -1334.248779296875,
+          "height": 0
+        },
+        {
+          "key": "compagnie aurige th\u00e9\u00e2tre les argonautes@75,-28",
+          "name": "compagnie aurige th\u00e9\u00e2tre les argonautes",
+          "x": 1491.5576171875,
+          "z": -565.7537231445312,
+          "height": 0
+        },
+        {
+          "key": "cabinet des monnaies et m\u00e9dailles@71,-68",
+          "name": "cabinet des monnaies et m\u00e9dailles",
+          "x": 1420.712890625,
+          "z": -1362.4884033203125,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e grobet-labadi\u00e9@94,-38",
+          "name": "mus\u00e9e grobet-labadi\u00e9",
+          "x": 1879.4512939453125,
+          "z": -761.8700561523438,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des beaux-arts@98,-45",
+          "name": "mus\u00e9e des beaux-arts",
+          "x": 1961.100830078125,
+          "z": -903.2698974609375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des beaux-arts -mba-@98,-45",
+          "name": "mus\u00e9e des beaux-arts -mba-",
+          "x": 1961.100830078125,
+          "z": -903.2698974609375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e des beaux-arts de marseille@98,-45",
+          "name": "mus\u00e9e des beaux-arts de marseille",
+          "x": 1961.100830078125,
+          "z": -903.2698974609375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-pierre saint-paul@92,-29",
+          "name": "\u00e9glise saint-pierre saint-paul",
+          "x": 1843.5999755859375,
+          "z": -582.558837890625,
+          "height": 0
+        },
+        {
+          "key": "fontaine des dana\u00efdes@63,-17",
+          "name": "fontaine des dana\u00efdes",
+          "x": 1259.6751708984375,
+          "z": -345.1537780761719,
+          "height": 0
+        },
+        {
+          "key": "r\u00e9form\u00e9s canebi\u00e8re@63,-19",
+          "name": "r\u00e9form\u00e9s canebi\u00e8re",
+          "x": 1264.79248046875,
+          "z": -375.8573303222656,
+          "height": 0
+        },
+        {
+          "key": "la divine com\u00e9die@56,9",
+          "name": "la divine com\u00e9die",
+          "x": 1110.16259765625,
+          "z": 171.1804962158203,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre des 3 act@72,-10",
+          "name": "th\u00e9\u00e2tre des 3 act",
+          "x": 1443.2510986328125,
+          "z": -192.05667114257812,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre du carr\u00e9 rond@62,15",
+          "name": "th\u00e9\u00e2tre du carr\u00e9 rond",
+          "x": 1240.3641357421875,
+          "z": 302.8579406738281,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre strapontin@93,9",
+          "name": "th\u00e9\u00e2tre strapontin",
+          "x": 1869.244384765625,
+          "z": 175.9938201904297,
+          "height": 0
+        },
+        {
+          "key": "palais des arts@57,3",
+          "name": "palais des arts",
+          "x": 1136.1270751953125,
+          "z": 68.77951049804688,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise \u00e9vang\u00e9lique la plaine@70,-3",
+          "name": "\u00e9glise \u00e9vang\u00e9lique la plaine",
+          "x": 1398.345703125,
+          "z": -54.05918884277344,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de la ferronnerie@70,-19",
+          "name": "th\u00e9\u00e2tre de la ferronnerie",
+          "x": 1392.4613037109375,
+          "z": -370.0305480957031,
+          "height": 0
+        },
+        {
+          "key": "marseille - bureau municipal de proximit\u00e9 de la canebi\u00e8re - 1er arrondissement@57,-16",
+          "name": "marseille - bureau municipal de proximit\u00e9 de la canebi\u00e8re - 1er arrondissement",
+          "x": 1147.87890625,
+          "z": -310.0708312988281,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre du petit matin@84,16",
+          "name": "th\u00e9\u00e2tre du petit matin",
+          "x": 1682.438232421875,
+          "z": 328.0494689941406,
+          "height": 0
+        },
+        {
+          "key": "clinique sainte-\u00e9lisabeth@94,-19",
+          "name": "clinique sainte-\u00e9lisabeth",
+          "x": 1883.058349609375,
+          "z": -385.83209228515625,
+          "height": 0
+        },
+        {
+          "key": "la baleine@56,15",
+          "name": "la baleine",
+          "x": 1128.390380859375,
+          "z": 306.3765869140625,
+          "height": 0
+        },
+        {
+          "key": "zimzam@57,11",
+          "name": "zimzam",
+          "x": 1145.4443359375,
+          "z": 218.13259887695312,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-vincent-de-paul@65,-13",
+          "name": "\u00e9glise saint-vincent-de-paul",
+          "x": 1307.762939453125,
+          "z": -260.53826904296875,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise les r\u00e9form\u00e9s - saint-vincent de paul@65,-13",
+          "name": "\u00e9glise les r\u00e9form\u00e9s - saint-vincent de paul",
+          "x": 1307.762939453125,
+          "z": -260.53826904296875,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise des r\u00e9form\u00e9s@65,-13",
+          "name": "\u00e9glise des r\u00e9form\u00e9s",
+          "x": 1307.762939453125,
+          "z": -260.53826904296875,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre le t\u00e9tard@75,14",
+          "name": "th\u00e9\u00e2tre le t\u00e9tard",
+          "x": 1504.9007568359375,
+          "z": 274.9702453613281,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-michel archange@99,0",
+          "name": "\u00e9glise saint-michel archange",
+          "x": 1983.017578125,
+          "z": -2.8275156021118164,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise de la dormition de la m\u00e8re de dieu@56,-24",
+          "name": "\u00e9glise de la dormition de la m\u00e8re de dieu",
+          "x": 1117.4576416015625,
+          "z": -478.81207275390625,
+          "height": 0
+        },
+        {
+          "key": "od\u00e9on@60,-10",
+          "name": "od\u00e9on",
+          "x": 1206.1485595703125,
+          "z": -193.18771362304688,
+          "height": 0
+        },
+        {
+          "key": "fontaine cantini@57,59",
+          "name": "fontaine cantini",
+          "x": 1131.9375,
+          "z": 1175.8858642578125,
+          "height": 0
+        },
+        {
+          "key": "notre-dame du mont@56,20",
+          "name": "notre-dame du mont",
+          "x": 1127.5291748046875,
+          "z": 403.5233459472656,
+          "height": 0
+        },
+        {
+          "key": "baille@92,46",
+          "name": "baille",
+          "x": 1842.604248046875,
+          "z": 910.8805541992188,
+          "height": 0
+        },
+        {
+          "key": "castellane@58,61",
+          "name": "castellane",
+          "x": 1166.1214599609375,
+          "z": 1217.3895263671875,
+          "height": 0
+        },
+        {
+          "key": "marseille - bureau municipal de proximit\u00e9 de lodi - 6e arrondissement@71,45",
+          "name": "marseille - bureau municipal de proximit\u00e9 de lodi - 6e arrondissement",
+          "x": 1423.8726806640625,
+          "z": 906.321533203125,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre l'art d\u00fb@65,48",
+          "name": "th\u00e9\u00e2tre l'art d\u00fb",
+          "x": 1299.2705078125,
+          "z": 968.7030029296875,
+          "height": 0
+        },
+        {
+          "key": "biblioth\u00e8que de castellane@58,61",
+          "name": "biblioth\u00e8que de castellane",
+          "x": 1166.1239013671875,
+          "z": 1217.2894287109375,
+          "height": 0
+        },
+        {
+          "key": "p\u00f4le psychiatrie centre@99,42",
+          "name": "p\u00f4le psychiatrie centre",
+          "x": 1984.7869873046875,
+          "z": 836.67236328125,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise notre-dame du mont@63,26",
+          "name": "\u00e9glise notre-dame du mont",
+          "x": 1259.79345703125,
+          "z": 528.2972412109375,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre marie jeanne@66,36",
+          "name": "th\u00e9\u00e2tre marie jeanne",
+          "x": 1329.507080078125,
+          "z": 721.0948486328125,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise saint-jean baptiste@78,55",
+          "name": "\u00e9glise saint-jean baptiste",
+          "x": 1567.270751953125,
+          "z": 1109.211181640625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9cole de journalisme et de communication@82,27",
+          "name": "\u00e9cole de journalisme et de communication",
+          "x": 1642.169677734375,
+          "z": 540.4056396484375,
+          "height": 0
+        },
+        {
+          "key": "perier@71,94",
+          "name": "perier",
+          "x": 1419.3818359375,
+          "z": 1884.9298095703125,
+          "height": 0
+        },
+        {
+          "key": "basilique le sacr\u00e9-c\u0153ur@69,81",
+          "name": "basilique le sacr\u00e9-c\u0153ur",
+          "x": 1383.76220703125,
+          "z": 1620.1336669921875,
+          "height": 0
+        },
+        {
+          "key": "le prado@60,71",
+          "name": "le prado",
+          "x": 1194.0684814453125,
+          "z": 1426.2777099609375,
+          "height": 0
+        },
+        {
+          "key": "rond-point du prado@91,138",
+          "name": "rond-point du prado",
+          "x": 1811.513671875,
+          "z": 2753.416259765625,
+          "height": 0
+        },
+        {
+          "key": "h\u00f4pital saint-joseph@96,117",
+          "name": "h\u00f4pital saint-joseph",
+          "x": 1914.3863525390625,
+          "z": 2345.048828125,
+          "height": 0
+        },
+        {
+          "key": "clinique juge@70,128",
+          "name": "clinique juge",
+          "x": 1393.84423828125,
+          "z": 2552.858154296875,
+          "height": 0
+        },
+        {
+          "key": "parc chanot@93,139",
+          "name": "parc chanot",
+          "x": 1869.353759765625,
+          "z": 2784.7978515625,
+          "height": 0
+        },
+        {
+          "key": "l'archange@81,149",
+          "name": "l'archange",
+          "x": 1624.6353759765625,
+          "z": 2984.267578125,
+          "height": 0
+        },
+        {
+          "key": "cath\u00e9drale arm\u00e9nienne@78,145",
+          "name": "cath\u00e9drale arm\u00e9nienne",
+          "x": 1556.380126953125,
+          "z": 2904.98681640625,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise de saint-giniez@64,144",
+          "name": "\u00e9glise de saint-giniez",
+          "x": 1280.0946044921875,
+          "z": 2870.715087890625,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9ma le chambord@87,129",
+          "name": "cin\u00e9ma le chambord",
+          "x": 1747.822265625,
+          "z": 2585.742919921875,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise du coeur immacul\u00e9 de marie@67,125",
+          "name": "\u00e9glise du coeur immacul\u00e9 de marie",
+          "x": 1336.0560302734375,
+          "z": 2493.120849609375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise st fran\u00e7ois xavier@67,174",
+          "name": "\u00e9glise st fran\u00e7ois xavier",
+          "x": 1332.423828125,
+          "z": 3476.170654296875,
+          "height": 0
+        },
+        {
+          "key": "gymnase coll\u00e8ge daumier@61,191",
+          "name": "gymnase coll\u00e8ge daumier",
+          "x": 1213.4549560546875,
+          "z": 3821.609130859375,
+          "height": 0
+        },
+        {
+          "key": "association j.b fouque espace des saints anges@88,191",
+          "name": "association j.b fouque espace des saints anges",
+          "x": 1755.698974609375,
+          "z": 3829.21142578125,
+          "height": 0
+        },
+        {
+          "key": "complexe sportif ren\u00e9 magnac@87,166",
+          "name": "complexe sportif ren\u00e9 magnac",
+          "x": 1746.441650390625,
+          "z": 3320.22119140625,
+          "height": 0
+        },
+        {
+          "key": "stade alex caujolle@97,166",
+          "name": "stade alex caujolle",
+          "x": 1949.2119140625,
+          "z": 3316.876708984375,
+          "height": 0
+        },
+        {
+          "key": "parc henri fabre@56,182",
+          "name": "parc henri fabre",
+          "x": 1121.826171875,
+          "z": 3640.970458984375,
+          "height": 0
+        },
+        {
+          "key": "complexe sportif jean bouin@71,213",
+          "name": "complexe sportif jean bouin",
+          "x": 1410.2532958984375,
+          "z": 4268.8662109375,
+          "height": 0
+        },
+        {
+          "key": "stade de bonneveine antoine terrades@56,240",
+          "name": "stade de bonneveine antoine terrades",
+          "x": 1111.221435546875,
+          "z": 4799.36474609375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise sainte-anne@97,216",
+          "name": "\u00e9glise sainte-anne",
+          "x": 1941.1610107421875,
+          "z": 4325.548828125,
+          "height": 0
+        },
+        {
+          "key": "jardin botanique \u00e9douard-marie heckel@59,205",
+          "name": "jardin botanique \u00e9douard-marie heckel",
+          "x": 1185.2081298828125,
+          "z": 4104.30224609375,
+          "height": 0
+        },
+        {
+          "key": "marseille - bureau municipal de proximit\u00e9 de bonneveine - 8e arrondissement@76,261",
+          "name": "marseille - bureau municipal de proximit\u00e9 de bonneveine - 8e arrondissement",
+          "x": 1513.067626953125,
+          "z": 5211.982421875,
+          "height": 0
+        },
+        {
+          "key": "le pouce de c\u00e9sar@78,257",
+          "name": "le pouce de c\u00e9sar",
+          "x": 1566.6055908203125,
+          "z": 5143.03515625,
+          "height": 0
+        },
+        {
+          "key": "parc central de bonneveine@87,261",
+          "name": "parc central de bonneveine",
+          "x": 1746.591552734375,
+          "z": 5223.3427734375,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9mas de bonneveine@79,263",
+          "name": "cin\u00e9mas de bonneveine",
+          "x": 1574.3616943359375,
+          "z": 5262.89501953125,
+          "height": 0
+        },
+        {
+          "key": "m\u00e9diath\u00e8que bonneveine@76,264",
+          "name": "m\u00e9diath\u00e8que bonneveine",
+          "x": 1517.996826171875,
+          "z": 5286.3095703125,
+          "height": 0
+        },
+        {
+          "key": "mac@81,257",
+          "name": "mac",
+          "x": 1621.24951171875,
+          "z": 5142.54345703125,
+          "height": 0
+        },
+        {
+          "key": "mac - mus\u00e9e d'art contemporain@81,257",
+          "name": "mac - mus\u00e9e d'art contemporain",
+          "x": 1621.24951171875,
+          "z": 5142.54345703125,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9e d'art contemporain de marseille [mac]@81,257",
+          "name": "mus\u00e9e d'art contemporain de marseille [mac]",
+          "x": 1621.24951171875,
+          "z": 5142.54345703125,
+          "height": 0
+        },
+        {
+          "key": "cinq avenues longchamp@109,-39",
+          "name": "cinq avenues longchamp",
+          "x": 2187.45849609375,
+          "z": -781.6493530273438,
+          "height": 0
+        },
+        {
+          "key": "chapelle buffon@106,-42",
+          "name": "chapelle buffon",
+          "x": 2114.753662109375,
+          "z": -840.3762817382812,
+          "height": 0
+        },
+        {
+          "key": "jardin du plateau@104,-47",
+          "name": "jardin du plateau",
+          "x": 2073.209716796875,
+          "z": -936.0779418945312,
+          "height": 0
+        },
+        {
+          "key": "jardin de l'observatoire@102,-52",
+          "name": "jardin de l'observatoire",
+          "x": 2036.59765625,
+          "z": -1039.848388671875,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre de la girafe@112,-50",
+          "name": "th\u00e9\u00e2tre de la girafe",
+          "x": 2235.059326171875,
+          "z": -1001.9384155273438,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre des chartreux@121,-58",
+          "name": "th\u00e9\u00e2tre des chartreux",
+          "x": 2413.700439453125,
+          "z": -1150.9031982421875,
+          "height": 0
+        },
+        {
+          "key": "palais de longchamp@100,-44",
+          "name": "palais de longchamp",
+          "x": 2008.3209228515625,
+          "z": -870.0689697265625,
+          "height": 0
+        },
+        {
+          "key": "hangart@127,-54",
+          "name": "hangart",
+          "x": 2539.48876953125,
+          "z": -1080.1790771484375,
+          "height": 0
+        },
+        {
+          "key": "marseille - bureau municipal de proximit\u00e9 des chartreux - 4e arrondissement@123,-62",
+          "name": "marseille - bureau municipal de proximit\u00e9 des chartreux - 4e arrondissement",
+          "x": 2463.423095703125,
+          "z": -1239.3187255859375,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9um d'histoire naturelle@101,-41",
+          "name": "mus\u00e9um d'histoire naturelle",
+          "x": 2017.075927734375,
+          "z": -816.1969604492188,
+          "height": 0
+        },
+        {
+          "key": "mus\u00e9um d'histoire naturelle de marseille -mhnm-@101,-41",
+          "name": "mus\u00e9um d'histoire naturelle de marseille -mhnm-",
+          "x": 2017.075927734375,
+          "z": -816.1969604492188,
+          "height": 0
+        },
+        {
+          "key": "biblioth\u00e8que des cinq avenues@108,-31",
+          "name": "biblioth\u00e8que des cinq avenues",
+          "x": 2159.180908203125,
+          "z": -615.8853149414062,
+          "height": 0
+        },
+        {
+          "key": "parc longchamp@111,-51",
+          "name": "parc longchamp",
+          "x": 2212.48388671875,
+          "z": -1018.8092041015625,
+          "height": 0
+        },
+        {
+          "key": "funny parc@111,-51",
+          "name": "funny parc",
+          "x": 2211.318115234375,
+          "z": -1019.8468627929688,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e des bosquets@121,-16",
+          "name": "mosqu\u00e9e des bosquets",
+          "x": 2428.082275390625,
+          "z": -329.55267333984375,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 4e arrondissement@119,-7",
+          "name": "mairie de marseille - 4e arrondissement",
+          "x": 2371.116943359375,
+          "z": -145.38926696777344,
+          "height": 0
+        },
+        {
+          "key": "complexe sportif vallier@131,-19",
+          "name": "complexe sportif vallier",
+          "x": 2623.8037109375,
+          "z": -386.89862060546875,
+          "height": 0
+        },
+        {
+          "key": "cin\u00e9ma path\u00e9 madeleine@122,-22",
+          "name": "cin\u00e9ma path\u00e9 madeleine",
+          "x": 2430.80615234375,
+          "z": -430.16107177734375,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 5e arrondissement@119,-7",
+          "name": "mairie de marseille - 5e arrondissement",
+          "x": 2371.116943359375,
+          "z": -145.38926696777344,
+          "height": 0
+        },
+        {
+          "key": "la timone@124,31",
+          "name": "la timone",
+          "x": 2482.402099609375,
+          "z": 621.4392700195312,
+          "height": 0
+        },
+        {
+          "key": "ap-hm h\u00f4pital la timone enfants@138,33",
+          "name": "ap-hm h\u00f4pital la timone enfants",
+          "x": 2751.704345703125,
+          "z": 664.5247192382812,
+          "height": 0
+        },
+        {
+          "key": "institut hospitalo-universitaire m\u00e9diterran\u00e9e@127,37",
+          "name": "institut hospitalo-universitaire m\u00e9diterran\u00e9e",
+          "x": 2530.073486328125,
+          "z": 741.400634765625,
+          "height": 0
+        },
+        {
+          "key": "assistance public-h\u00f4pitaux de marseille h\u00f4pital de la conception@105,34",
+          "name": "assistance public-h\u00f4pitaux de marseille h\u00f4pital de la conception",
+          "x": 2100.5888671875,
+          "z": 670.7557373046875,
+          "height": 0
+        },
+        {
+          "key": "h\u00f4pital de la timone@136,38",
+          "name": "h\u00f4pital de la timone",
+          "x": 2723.363525390625,
+          "z": 750.0592041015625,
+          "height": 0
+        },
+        {
+          "key": "assistance public h\u00f4pitaux de marseille h\u00f4pital la timone@136,38",
+          "name": "assistance public h\u00f4pitaux de marseille h\u00f4pital la timone",
+          "x": 2723.363525390625,
+          "z": 750.0592041015625,
+          "height": 0
+        },
+        {
+          "key": "divaldo th\u00e9\u00e2tre@100,47",
+          "name": "divaldo th\u00e9\u00e2tre",
+          "x": 2009.6358642578125,
+          "z": 932.6917724609375,
+          "height": 0
+        },
+        {
+          "key": "divadlo th\u00e9\u00e2tre@100,47",
+          "name": "divadlo th\u00e9\u00e2tre",
+          "x": 2009.6358642578125,
+          "z": 932.6917724609375,
+          "height": 0
+        },
+        {
+          "key": "service p\u00e9diatrique la timone@138,32",
+          "name": "service p\u00e9diatrique la timone",
+          "x": 2755.26123046875,
+          "z": 649.3065795898438,
+          "height": 0
+        },
+        {
+          "key": "u.f.r. pharmacie universit\u00e9 aix-marseille 2@127,49",
+          "name": "u.f.r. pharmacie universit\u00e9 aix-marseille 2",
+          "x": 2541.22021484375,
+          "z": 970.183349609375,
+          "height": 0
+        },
+        {
+          "key": "gare de fret de marseille-prado@127,97",
+          "name": "gare de fret de marseille-prado",
+          "x": 2542.147705078125,
+          "z": 1936.832275390625,
+          "height": 0
+        },
+        {
+          "key": "paroisse orthodoxe saint-ir\u00e9n\u00e9e@120,71",
+          "name": "paroisse orthodoxe saint-ir\u00e9n\u00e9e",
+          "x": 2409.83740234375,
+          "z": 1418.7774658203125,
+          "height": 0
+        },
+        {
+          "key": "paroisse saint-d\u00e9fendant@108,74",
+          "name": "paroisse saint-d\u00e9fendant",
+          "x": 2159.944091796875,
+          "z": 1485.7305908203125,
+          "height": 0
+        },
+        {
+          "key": "centre soins dentaires berger@140,77",
+          "name": "centre soins dentaires berger",
+          "x": 2794.866943359375,
+          "z": 1530.99755859375,
+          "height": 0
+        },
+        {
+          "key": "parc du 26e centenaire@104,90",
+          "name": "parc du 26e centenaire",
+          "x": 2087.199462890625,
+          "z": 1794.760986328125,
+          "height": 0
+        },
+        {
+          "key": "parc du 26e centenaire - jean-claude gaudin@104,90",
+          "name": "parc du 26e centenaire - jean-claude gaudin",
+          "x": 2087.199462890625,
+          "z": 1794.760986328125,
+          "height": 0
+        },
+        {
+          "key": "gare routi\u00e8re de marseille-09@135,142",
+          "name": "gare routi\u00e8re de marseille-09",
+          "x": 2700.13916015625,
+          "z": 2841.18994140625,
+          "height": 0
+        },
+        {
+          "key": "sainte-marguerite dromel@131,144",
+          "name": "sainte-marguerite dromel",
+          "x": 2619.05126953125,
+          "z": 2886.0361328125,
+          "height": 0
+        },
+        {
+          "key": "parc chanot@108,132",
+          "name": "parc chanot",
+          "x": 2151.97998046875,
+          "z": 2631.841552734375,
+          "height": 0
+        },
+        {
+          "key": "stade v\u00e9lodrome@112,146",
+          "name": "stade v\u00e9lodrome",
+          "x": 2232.119140625,
+          "z": 2912.678955078125,
+          "height": 0
+        },
+        {
+          "key": "orange v\u00e9lodrome@112,146",
+          "name": "orange v\u00e9lodrome",
+          "x": 2232.119140625,
+          "z": 2912.678955078125,
+          "height": 0
+        },
+        {
+          "key": "jardin de la magalone@117,193",
+          "name": "jardin de la magalone",
+          "x": 2334.09814453125,
+          "z": 3868.14892578125,
+          "height": 0
+        },
+        {
+          "key": "stade pierre delort@117,153",
+          "name": "stade pierre delort",
+          "x": 2337.629150390625,
+          "z": 3064.101318359375,
+          "height": 0
+        },
+        {
+          "key": "clinique monticelli-v\u00e9lodrome@104,158",
+          "name": "clinique monticelli-v\u00e9lodrome",
+          "x": 2071.103271484375,
+          "z": 3151.158935546875,
+          "height": 0
+        },
+        {
+          "key": "mikv\u00e9 beer myriam@128,224",
+          "name": "mikv\u00e9 beer myriam",
+          "x": 2552.61083984375,
+          "z": 4479.39453125,
+          "height": 0
+        },
+        {
+          "key": "mamo - marseille modulor@107,198",
+          "name": "mamo - marseille modulor",
+          "x": 2148.952880859375,
+          "z": 3958.575927734375,
+          "height": 0
+        },
+        {
+          "key": "mamo - marseille modulor - centre d'art de la cit\u00e9 radieuse@107,198",
+          "name": "mamo - marseille modulor - centre d'art de la cit\u00e9 radieuse",
+          "x": 2148.952880859375,
+          "z": 3958.575927734375,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre la com\u00e9die ballet@187,107",
+          "name": "th\u00e9\u00e2tre la com\u00e9die ballet",
+          "x": 3737.01025390625,
+          "z": 2140.77734375,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e association des r\u00e9sidents du foyer@151,83",
+          "name": "mosqu\u00e9e association des r\u00e9sidents du foyer",
+          "x": 3023.95263671875,
+          "z": 1662.1533203125,
+          "height": 0
+        },
+        {
+          "key": "jardin mireille lauze@168,72",
+          "name": "jardin mireille lauze",
+          "x": 3354.77978515625,
+          "z": 1436.90087890625,
+          "height": 0
+        },
+        {
+          "key": "jardin guy aza\u00efs@166,91",
+          "name": "jardin guy aza\u00efs",
+          "x": 3314.693603515625,
+          "z": 1818.5413818359375,
+          "height": 0
+        },
+        {
+          "key": "jardin guy azais@166,91",
+          "name": "jardin guy azais",
+          "x": 3314.693603515625,
+          "z": 1818.5413818359375,
+          "height": 0
+        },
+        {
+          "key": "la pauline@165,135",
+          "name": "la pauline",
+          "x": 3308.970458984375,
+          "z": 2702.028564453125,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise sainte-\u00e9milie de vialar@163,130",
+          "name": "\u00e9glise sainte-\u00e9milie de vialar",
+          "x": 3251.883544921875,
+          "z": 2592.840087890625,
+          "height": 0
+        },
+        {
+          "key": "mosqu\u00e9e an nasr@156,110",
+          "name": "mosqu\u00e9e an nasr",
+          "x": 3113.14013671875,
+          "z": 2198.061767578125,
+          "height": 0
+        },
+        {
+          "key": "chapelle armenienne sainte-marie sainte-marguerite@171,138",
+          "name": "chapelle armenienne sainte-marie sainte-marguerite",
+          "x": 3417.471435546875,
+          "z": 2756.6943359375,
+          "height": 0
+        },
+        {
+          "key": "th\u00e9\u00e2tre atelier des arts@155,158",
+          "name": "th\u00e9\u00e2tre atelier des arts",
+          "x": 3093.5537109375,
+          "z": 3165.7548828125,
+          "height": 0
+        },
+        {
+          "key": "h\u00f4pital salvator@175,182",
+          "name": "h\u00f4pital salvator",
+          "x": 3496.93115234375,
+          "z": 3637.0263671875,
+          "height": 0
+        },
+        {
+          "key": "assistance public h\u00f4pitaux de marseille h\u00f4pitaux sud salvator@175,182",
+          "name": "assistance public h\u00f4pitaux de marseille h\u00f4pitaux sud salvator",
+          "x": 3496.93115234375,
+          "z": 3637.0263671875,
+          "height": 0
+        },
+        {
+          "key": "concistoire isra\u00e9lite de marseille@163,178",
+          "name": "concistoire isra\u00e9lite de marseille",
+          "x": 3256.6533203125,
+          "z": 3559.050537109375,
+          "height": 0
+        },
+        {
+          "key": "institut paoli calmettes@169,191",
+          "name": "institut paoli calmettes",
+          "x": 3378.7529296875,
+          "z": 3814.03271484375,
+          "height": 0
+        },
+        {
+          "key": "\u00e9glise sainte-marguerite@163,171",
+          "name": "\u00e9glise sainte-marguerite",
+          "x": 3257.465087890625,
+          "z": 3429.172119140625,
+          "height": 0
+        },
+        {
+          "key": "conservatoire du patrimoine m\u00e9dical de marseille@180,183",
+          "name": "conservatoire du patrimoine m\u00e9dical de marseille",
+          "x": 3599.3427734375,
+          "z": 3658.391357421875,
+          "height": 0
+        },
+        {
+          "key": "les salins de br\u00e9gille@166,196",
+          "name": "les salins de br\u00e9gille",
+          "x": 3321.706787109375,
+          "z": 3913.110595703125,
+          "height": 0
+        },
+        {
+          "key": "\u00e9cole les amis de ch\u00e2teau guis@170,189",
+          "name": "\u00e9cole les amis de ch\u00e2teau guis",
+          "x": 3391.30517578125,
+          "z": 3776.769287109375,
+          "height": 0
+        },
+        {
+          "key": "espace m\u00e9diterran\u00e9en de l'adolescence@179,181",
+          "name": "espace m\u00e9diterran\u00e9en de l'adolescence",
+          "x": 3580.284423828125,
+          "z": 3619.15673828125,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 9e arrondissement@187,160",
+          "name": "mairie de marseille - 9e arrondissement",
+          "x": 3747.7841796875,
+          "z": 3201.989013671875,
+          "height": 0
+        },
+        {
+          "key": "mairie de marseille - 10e arrondissement@187,160",
+          "name": "mairie de marseille - 10e arrondissement",
+          "x": 3747.7841796875,
+          "z": 3201.989013671875,
+          "height": 0
+        }
+      ],
+      "missionX": 0,
+      "missionZ": 0,
+      "missionAddress": "",
+      "mission": false
+    },
+    "errors": [],
+    "removedWelcomeNotice": true,
+    "unityStairTests": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    },
+    "shaderErrors": false,
+    "coastalWaterMasks": 54,
+    "cache": "7688f179329a7110"
+  },
+  "scope": "Escaliers connect\u00e9s aux passerelles dans les deux tours, mer uniforme jusque dans les ports, message de d\u00e9part retir\u00e9. Aucun changement DNS.",
+  "multiplayer": {
+    "maxPlayers": 8,
+    "protocol": {
+      "origin": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+      "code": "M8CA8C",
+      "players": 2,
+      "relay": true
+    },
+    "localUnity": {
+      "origin": "http://localhost:4184",
+      "code": "XN6M4W",
+      "joinedByInvite": true,
+      "unityRemoteLabels": true,
+      "movement": true,
+      "human": true,
+      "aircraft": true,
+      "meetAtBorely": true,
+      "leave": true,
+      "errors": []
+    },
+    "publicUnity": {
+      "origin": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+      "code": "LB77M2",
+      "joinedByInvite": true,
+      "unityRemoteLabels": true,
+      "movement": true,
+      "human": true,
+      "aircraft": true,
+      "meetAtBorely": true,
+      "leave": true,
+      "errors": []
+    }
+  },
+  "mobileTransportPicker": {
+    "focusRegressionReproduced": true,
+    "publicAssetsMatch": true,
+    "ui": {
+      "origin": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+      "rows": [
+        {
+          "size": {
+            "width": 844,
+            "height": 390
+          },
+          "touchPickerFocus": true,
+          "modes": [
+            "human",
+            "scooter",
+            "bird"
+          ],
+          "realUnity": false
+        },
+        {
+          "size": {
+            "width": 390,
+            "height": 844
+          },
+          "touchPickerFocus": true,
+          "modes": [
+            "human",
+            "scooter",
+            "bird"
+          ],
+          "realUnity": false
+        }
+      ]
+    },
+    "publicUnity": {
+      "origin": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+      "rows": [
+        {
+          "size": {
+            "width": 844,
+            "height": 390
+          },
+          "touchPickerFocus": true,
+          "modes": [
+            "human",
+            "scooter",
+            "bird"
+          ],
+          "realUnity": true
+        },
+        {
+          "size": {
+            "width": 390,
+            "height": 844
+          },
+          "touchPickerFocus": true,
+          "modes": [
+            "human",
+            "scooter",
+            "bird"
+          ],
+          "realUnity": true
+        }
+      ]
+    }
+  }
+}

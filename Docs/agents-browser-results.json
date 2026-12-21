@@ -1,0 +1,48 @@
+{
+  "at": "2026-10-17T13:28:49.148Z",
+  "spawned": 2,
+  "movementMeters": 2.1704609312505445,
+  "dialogues": [
+    {
+      "seq": 1,
+      "at": 1792243684616,
+      "agentId": "df73abfc-3e9f-492a-bb74-0a209ad5d7c9",
+      "name": "Marius",
+      "target": "4c653e5b-cd7e-4bd8-960f-69079a4cf9ff",
+      "text": "Salut Nina ! Ça te dit une balade sur le quai, puis d’explorer les petites rues du coin ?",
+      "kind": "speech"
+    },
+    {
+      "seq": 3,
+      "at": 1792243689513,
+      "agentId": "4c653e5b-cd7e-4bd8-960f-69079a4cf9ff",
+      "name": "Nina",
+      "target": "df73abfc-3e9f-492a-bb74-0a209ad5d7c9",
+      "text": "Avec plaisir, Marius ! On longe le quai, puis on découvre une petite rue ensemble ?",
+      "kind": "speech"
+    },
+    {
+      "seq": 5,
+      "at": 1792243694262,
+      "agentId": "player",
+      "name": "Toi",
+      "target": "df73abfc-3e9f-492a-bb74-0a209ad5d7c9",
+      "text": "Vous préférez découvrir le port ou les petites rues ?",
+      "kind": "speech"
+    },
+    {
+      "seq": 6,
+      "at": 1792243697351,
+      "agentId": "df73abfc-3e9f-492a-bb74-0a209ad5d7c9",
+      "name": "Marius",
+      "target": "player",
+      "text": "Un peu des deux ! Avec Nina, on pensait longer le quai, puis découvrir une petite rue. Tu viens avec nous ?",
+      "kind": "speech"
+    }
+  ],
+  "stopped": true,
+  "tokens": 25601,
+  "usageIncomplete": false,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,7 @@
+{
+  "beforeBerths": 1402,
+  "afterBerths": 701,
+  "beforeLodTriangles": 1200348,
+  "afterLodTriangles": 594935,
+  "note": "LOD geometry inventory; not measured hardware FPS"
+}

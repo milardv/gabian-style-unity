@@ -1,7 +1,7 @@
 using UnityEngine;
 namespace GabianStyle {
 [System.Serializable] public class ScooterState {
- public float x,z,altitude,heading,speed,nitroPower,airHeading,groundVelocity,contactHeight,landingCompression,drift,slipAngle,slipVelocity,steering,steeringVelocity,yawRate,lean,leanVelocity,pitch,pitchVelocity,verticalVelocity,acceleration,throttle,brake;public float wheelieAngle,wheelieVelocity,riderLean;public bool wheelieFallen,wasWheeliePulling;public bool airborne,hasContact,boundaryHit;
+ public float x,z,altitude,heading,speed,nitroPower,airHeading,groundVelocity,contactHeight,landingCompression,drift,slipAngle,slipVelocity,steering,steeringVelocity,yawRate,lean,leanVelocity,pitch,pitchVelocity,verticalVelocity,acceleration,throttle,brake;public float wheelieAngle,wheelieVelocity,riderLean;public bool wheelieFallen,wasWheeliePulling;public bool airborne,hasContact,boundaryHit;public float reverseWait;public bool reversing;
 }
 [System.Serializable] public class SailState {
  public float x,z,heading,altitude=.35f,time,speed,vx,vz,trim=.8f,rudder,rudderVelocity,yawRate,heel,heelVelocity,pitch,pitchVelocity,heaveVelocity,boom=.45f,boomVelocity,windAngle,apparentWind,power;public bool luffing=true,grounded,boundaryHit;
@@ -11,18 +11,40 @@ public static class VehicleModels {
  public static readonly float WindDirection=Mathf.Atan2(.55f,-.83f);
  static float Approach(float a,float b,float k,float dt)=>a+(b-a)*(1-Mathf.Exp(-k*dt));
  public static void Damped(ref float value,ref float velocity,float target,float frequency,float dt){float offset=value-target,decay=Mathf.Exp(-frequency*dt),c=velocity+frequency*offset;value=target+(offset+c*dt)*decay;velocity=(velocity-frequency*c*dt)*decay;}
+ // Small road defects are supported by the tyre footprint; compensation is bounded
+ // so the vehicle still follows the terrain rather than hovering over deep holes.
+ static float WheelHeight(MarseilleWorld world,float x,float z,float fallback,float referenceY){
+  if(!world.HasGround(x,z))return fallback;
+  float center=world.GroundHeight(x,z,referenceY),support=center;
+  foreach(var offset in WheelFootprint){float nx=x+offset.x,nz=z+offset.y;if(world.HasGround(nx,nz)&&world.Driveable(nx,nz,referenceY))support=Mathf.Max(support,world.GroundHeight(nx,nz,referenceY));}
+  return Mathf.Min(support,center+.3f);
+ }
+ static readonly Vector2[] WheelFootprint={new Vector2(.35f,0),new Vector2(-.35f,0),new Vector2(0,.35f),new Vector2(0,-.35f)};
+ static void ScooterGround(ScooterState s,MarseilleWorld world,float wheelbase,float rearOffset,bool rearOnly,out float roadPitch,out float contact){
+  float fallback=world.GroundHeight(s.x,s.z,s.altitude),frontOffset=rearOffset+wheelbase;
+  float front=WheelHeight(world,s.x+Mathf.Sin(s.heading)*frontOffset,s.z-Mathf.Cos(s.heading)*frontOffset,fallback,s.altitude),rear=WheelHeight(world,s.x+Mathf.Sin(s.heading)*rearOffset,s.z-Mathf.Cos(s.heading)*rearOffset,fallback,s.altitude);
+  roadPitch=Mathf.Atan2(front-rear,wheelbase);contact=(rearOnly?rear:(front+rear)*.5f)+.04f;
+ }
  public static void Scooter(ScooterState s,float throttle,float brake,float turn,bool drift,bool nitro,float dt,MarseilleWorld world,float wheelbase=Wheelbase,float rearOffset=float.NaN,bool rearOnly=false,float tractionLimit=float.PositiveInfinity,float controlResponse=1,float steeringGain=1){
-  if(dt<=0)return;s.throttle=Approach(s.throttle,Mathf.Clamp01(throttle),5*controlResponse,dt);s.brake=Approach(s.brake,Mathf.Clamp01(brake),10*controlResponse,dt);s.drift=Approach(s.drift,drift&&s.speed>3&&!s.airborne?1:0,drift?6:4,dt);s.nitroPower=Approach(s.nitroPower,nitro&&s.throttle>.01f&&!s.airborne?1:0,4,dt);s.landingCompression=Approach(s.landingCompression,0,10,dt);
-  float resistance=s.speed>.02f?.35f+.0018f*s.speed*s.speed+s.drift*2.3f:0,oldSpeed=s.speed,topSpeed=nitro?70:34;
-  s.acceleration=s.airborne?-.0018f*s.speed*s.speed:s.throttle*(4.8f+s.nitroPower*11)-s.brake*8.5f-resistance-Gravity*Mathf.Sin(Mathf.Atan2(s.groundVelocity,Mathf.Max(s.speed,.5f)))-Mathf.Max(0,s.speed-topSpeed)*.7f;
-  if(!s.airborne)s.acceleration=Mathf.Min(s.acceleration,tractionLimit);if(!s.airborne&&oldSpeed>topSpeed)s.acceleration=Mathf.Min(s.acceleration,-Mathf.Max(.8f,(oldSpeed-topSpeed)*.7f));s.speed=Mathf.Clamp(s.speed+s.acceleration*dt,0,Mathf.Max(topSpeed,oldSpeed));if(s.throttle<.01f&&s.speed<.02f)s.speed=0;s.acceleration=(s.speed-oldSpeed)/dt;
-  float limit=Gravity*Mathf.Tan(MaxLean)*steeringGain,assist=1+s.drift*.75f,steeringLimit=Mathf.Min(.58f*steeringGain,Mathf.Atan(wheelbase*limit*assist/Mathf.Max(s.speed*s.speed,1)));Damped(ref s.steering,ref s.steeringVelocity,Mathf.Clamp(turn,-1,1)*steeringLimit,10*controlResponse,dt);
-  float maxYaw=limit*assist/Mathf.Max(s.speed,.5f),yawTarget=s.speed/wheelbase*Mathf.Tan(s.steering);s.yawRate=s.airborne?Approach(s.yawRate,0,5,dt):Mathf.Clamp(Approach(s.yawRate,Mathf.Clamp(yawTarget,-maxYaw,maxYaw),9*controlResponse,dt),-maxYaw,maxYaw);if(s.speed<.02f)s.yawRate=0;
-  Damped(ref s.slipAngle,ref s.slipVelocity,s.airborne?s.slipAngle:Mathf.Clamp(turn,-1,1)*s.drift*.4f*Mathf.Clamp01((s.speed-2)/8),7,dt);float lateral=s.speed*(s.yawRate-s.slipVelocity);Damped(ref s.lean,ref s.leanVelocity,s.airborne?0:Mathf.Clamp(Mathf.Atan(lateral/Gravity),-Mathf.Atan(limit/Gravity),Mathf.Atan(limit/Gravity))*(1-s.drift*.2f),8,dt);
+  if(dt<=0)return;s.throttle=Approach(s.throttle,Mathf.Clamp01(throttle),5*controlResponse,dt);s.brake=Approach(s.brake,Mathf.Clamp01(brake),10*controlResponse,dt);s.drift=Approach(s.drift,drift&&s.speed>3&&!s.airborne?1:0,drift?12:7,dt);s.nitroPower=Approach(s.nitroPower,nitro&&s.throttle>.01f&&!s.airborne?1:0,4,dt);s.landingCompression=Approach(s.landingCompression,0,10,dt);
+  if(float.IsNaN(rearOffset))rearOffset=-wheelbase*.5f;
+  ScooterGround(s,world,wheelbase,rearOffset,rearOnly,out float roadPitch,out float contact);
+  // Spatial wheel slope remains stable at low speed. A climbing assist leaves
+  // enough motor force to restart on the steep lip of a pothole.
+  float slopeResistance=Mathf.Min(3f,Gravity*Mathf.Sin(roadPitch));
+  float resistance=s.speed>.02f?.35f+.0018f*s.speed*s.speed+s.drift*8f:0,oldSpeed=s.speed,topSpeed=nitro?70:34;
+  // Marche arrière : frein maintenu à l'arrêt, le pilote recule en poussant avec les pieds (2,2 m/s au plus).
+  if(!s.airborne&&brake>.5f&&throttle<.1f&&s.speed<.3f)s.reverseWait+=dt;else if(brake<.5f||throttle>.1f)s.reverseWait=0;s.reversing=s.reverseWait>.35f;
+  s.acceleration=s.airborne?-.0018f*s.speed*s.speed:s.throttle*(4.8f+s.nitroPower*11)-s.brake*8.5f-resistance-slopeResistance-Mathf.Max(0,s.speed-topSpeed)*.7f;
+  if(s.reversing)s.acceleration=(-2.2f*s.brake-s.speed)*2.5f;else if(s.speed<0)s.acceleration=Mathf.Min(4,-s.speed/dt);
+  if(!s.airborne)s.acceleration=Mathf.Min(s.acceleration,tractionLimit);if(!s.airborne&&oldSpeed>topSpeed)s.acceleration=Mathf.Min(s.acceleration,-Mathf.Max(.8f,(oldSpeed-topSpeed)*.7f));s.speed=Mathf.Clamp(s.speed+s.acceleration*dt,s.reversing||oldSpeed<0?-2.4f:0,Mathf.Max(topSpeed,oldSpeed));if(!s.reversing&&s.throttle<.01f&&Mathf.Abs(s.speed)<.02f)s.speed=0;s.acceleration=(s.speed-oldSpeed)/dt;
+  float limit=Gravity*Mathf.Tan(MaxLean)*steeringGain,assist=1+s.drift*1.6f,steeringLimit=Mathf.Min(.58f*steeringGain,Mathf.Atan(wheelbase*limit*assist/Mathf.Max(s.speed*s.speed,1)));Damped(ref s.steering,ref s.steeringVelocity,Mathf.Clamp(turn,-1,1)*steeringLimit,(10+s.drift*10)*controlResponse,dt);
+  float maxYaw=limit*assist/Mathf.Max(s.speed,.5f),yawTarget=s.speed/wheelbase*Mathf.Tan(s.steering);s.yawRate=s.airborne?Approach(s.yawRate,0,5,dt):Mathf.Clamp(Approach(s.yawRate,Mathf.Clamp(yawTarget,-maxYaw,maxYaw),(9+s.drift*9)*controlResponse,dt),-maxYaw,maxYaw);if(Mathf.Abs(s.speed)<.02f)s.yawRate=0;
+  Damped(ref s.slipAngle,ref s.slipVelocity,s.airborne?s.slipAngle:Mathf.Clamp(turn,-1,1)*s.drift*.55f*Mathf.Clamp01((s.speed-2)/8),7,dt);float lateral=s.speed*(s.yawRate-s.slipVelocity);Damped(ref s.lean,ref s.leanVelocity,s.airborne?0:Mathf.Clamp(Mathf.Atan(lateral/Gravity),-Mathf.Atan(limit/Gravity),Mathf.Atan(limit/Gravity))*(1-s.drift*.2f),8,dt);
   float middle=s.airborne?s.airHeading:s.heading+s.yawRate*dt*.5f-s.slipAngle,travel=(oldSpeed+s.speed)*.5f*dt,nx=s.x+Mathf.Sin(middle)*travel,nz=s.z-Mathf.Cos(middle)*travel;
-  s.boundaryHit=!world.Contains(nx,nz)||world.IsWater(nx,nz)||!world.HasGround(nx,nz);if(s.boundaryHit){s.speed=Mathf.Max(0,s.speed-10*dt);s.yawRate=Approach(s.yawRate,0,12,dt);}else{s.x=nx;s.z=nz;s.heading+=s.yawRate*dt;}
-  if(float.IsNaN(rearOffset))rearOffset=-wheelbase*.5f;float frontOffset=rearOffset+wheelbase;
-  float front=world.Height(s.x+Mathf.Sin(s.heading)*frontOffset,s.z-Mathf.Cos(s.heading)*frontOffset),rear=world.Height(s.x+Mathf.Sin(s.heading)*rearOffset,s.z-Mathf.Cos(s.heading)*rearOffset),roadPitch=Mathf.Atan2(front-rear,wheelbase),contact=(rearOnly?rear:(front+rear)*.5f)+.04f,prior=s.hasContact?s.contactHeight:world.Height(s.x,s.z)+.04f,velocity=(contact-prior)/dt;bool coherent=Mathf.Abs(contact-prior)<Mathf.Max(.5f,s.speed*dt*1.5f);
+  s.boundaryHit=!world.Driveable(nx,nz,s.altitude);if(s.boundaryHit){s.speed=Mathf.Max(0,s.speed-10*dt);s.yawRate=Approach(s.yawRate,0,12,dt);}else{s.x=nx;s.z=nz;s.heading+=s.yawRate*dt;}
+  float prior=contact;ScooterGround(s,world,wheelbase,rearOffset,rearOnly,out roadPitch,out contact);
+  prior=s.hasContact?s.contactHeight:prior;float velocity=(contact-prior)/dt;bool coherent=Mathf.Abs(contact-prior)<Mathf.Max(.5f,s.speed*dt*1.5f);
   if(!s.airborne&&s.hasContact&&coherent&&s.speed>4){float free=prior+s.groundVelocity*dt-Gravity*dt*dt*.5f;if(free-contact>.008f&&(s.groundVelocity>.5f||velocity<-1.5f)){s.airborne=true;s.airHeading=middle;s.altitude=Mathf.Max(s.altitude,prior);s.verticalVelocity=s.groundVelocity;}}
   if(s.airborne){s.altitude+=s.verticalVelocity*dt-Gravity*dt*dt*.5f;s.verticalVelocity-=Gravity*dt;if(s.altitude<=contact&&s.verticalVelocity<=velocity){float impact=Mathf.Max(0,velocity-s.verticalVelocity);s.airborne=false;s.altitude=contact;s.verticalVelocity=velocity;s.landingCompression=Mathf.Min(.12f,impact*.008f);s.speed*=1-Mathf.Min(.18f,impact*.008f);s.slipAngle=s.heading-s.airHeading;s.slipVelocity=0;}}
   else Damped(ref s.altitude,ref s.verticalVelocity,contact,18,dt);s.groundVelocity=coherent?Approach(s.groundVelocity,velocity,35,dt):0;s.contactHeight=contact;s.hasContact=true;Damped(ref s.pitch,ref s.pitchVelocity,s.airborne?Mathf.Clamp(Mathf.Atan2(s.verticalVelocity,Mathf.Max(s.speed,1)),-.65f,.5f):Mathf.Clamp(roadPitch+s.acceleration*.006f,-.3f,.3f),9,dt);

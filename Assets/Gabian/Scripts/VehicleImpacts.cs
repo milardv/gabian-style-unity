@@ -13,17 +13,18 @@ public class VehicleImpacts : MonoBehaviour {
   public TrafficActor actor;
   public object controller;
   public string mode;
-  public bool player,seen,initialized,contact;
-  public float mass,inertia,yaw,lastYaw,angular,baseAngular,height,lastHeight,halfHeight,lean,radius;
+  public bool player,seen,initialized,contact,recovered;
+  public float mass,inertia,lastYaw,angular,baseAngular,height,lastHeight,halfHeight,lean,radius,broadRadius;
+  float heading;Vector2 forward,right;public float yaw {get=>heading;set{heading=value;float sin=Mathf.Sin(value),cos=Mathf.Cos(value);forward=new Vector2(sin,cos);right=new Vector2(cos,-sin);}}
   public Vector2 half,center,last,position,target,velocity,baseVelocity,kick;
-  public Vector2 Forward=>new Vector2(Mathf.Sin(yaw),Mathf.Cos(yaw));
-  public Vector2 Right=>new Vector2(Mathf.Cos(yaw),-Mathf.Sin(yaw));
+  public Vector2 Forward=>forward;
+  public Vector2 Right=>right;
   public Vector2 Center=>position+Right*center.x+Forward*center.y;
  }
  readonly Dictionary<TierVehicle,Body> tracked=new Dictionary<TierVehicle,Body>();
  readonly List<Body> bodies=new List<Body>();
+ readonly List<(Body a,Body b)> pairs=new List<(Body,Body)>();
  readonly List<TierVehicle> stale=new List<TierVehicle>();
- static readonly RaycastHit[] hits=new RaycastHit[32];
  const float Restitution=.12f,Friction=.45f;
  static Vector2 Horizontal(Vector3 p)=>new Vector2(p.x,p.z);
  static float Cross(Vector2 arm,Vector2 force)=>arm.y*force.x-arm.x*force.y;
@@ -36,7 +37,12 @@ public class VehicleImpacts : MonoBehaviour {
   float dt=Mathf.Min(Time.deltaTime,.1f);if(dt<.0001f)return;
   float longest=0;
   foreach(var b in bodies){
-   var p=b.vehicle.transform.position;b.target=Horizontal(p);b.height=p.y;b.yaw=b.vehicle.transform.eulerAngles.y*Mathf.Deg2Rad;
+   var p=b.vehicle.transform.position;b.target=Horizontal(p);b.height=p.y;b.yaw=b.vehicle.transform.eulerAngles.y*Mathf.Deg2Rad;b.recovered=false;
+   if((!b.initialized||b.player||b.contact||(b.target-b.last).sqrMagnitude>.0001f)&&SceneryCollision.RecoverBox(ref p,new Vector3(b.center.x,b.halfHeight+.08f,b.center.y),new Vector3(b.half.x*.9f,Mathf.Max(.1f,b.halfHeight-.08f),b.half.y*.9f),Quaternion.Euler(0,b.yaw*Mathf.Rad2Deg,0),b.vehicle.transform,game.world)){
+    b.vehicle.transform.position=p;b.target=b.last=Horizontal(p);b.height=p.y;b.lastHeight=p.y;b.lastYaw=b.yaw;b.initialized=false;b.kick=Vector2.zero;b.angular=0;b.recovered=true;
+    if(b.player&&b.mode=="car")game.car.vx=game.car.vz=game.car.speed=0;else if(b.player){game.scooter.speed=0;game.scooter.groundVelocity=game.scooter.verticalVelocity=0;game.scooter.airborne=false;}
+    if(b.actor){b.actor.speed=0;b.actor.smoothVelocity=Vector3.zero;b.actor.impactRecovery=.7f;}
+   }
    object controller=b.player?(b.mode=="car"?(object)game.car:game.scooter):null;
    // Teleports, respawns and changing controller are discontinuities, never impacts.
    if(!b.initialized||(b.target-b.last).sqrMagnitude>100||!ReferenceEquals(controller,b.controller)){
@@ -46,8 +52,18 @@ public class VehicleImpacts : MonoBehaviour {
    b.baseVelocity=(b.target-b.last)/dt;
    b.baseAngular=Mathf.DeltaAngle(b.lastYaw*Mathf.Rad2Deg,b.yaw*Mathf.Rad2Deg)*Mathf.Deg2Rad/dt;
    b.velocity=b.baseVelocity+b.kick;
+   // Sweep normal driving too, not only impulses after a vehicle-to-vehicle hit.
+   if(SceneryBlocked(b,b.position,b.position+b.velocity*dt,out float clearDistance)){float travel=b.velocity.magnitude*dt;float fraction=travel>.0001f?Mathf.Clamp01((clearDistance-.025f)/travel):0;b.velocity*=fraction;b.kick=Vector2.zero;b.contact=true;}
+
    longest=Mathf.Max(longest,b.velocity.magnitude*dt);
    b.yaw=b.lastYaw;
+  }
+  // Cull swept pairs once, before the substeps. Distant parked vehicles no longer
+  // repeat the same pair rejection up to 288 times per rendered frame.
+  pairs.Clear();
+  for(int i=0;i<bodies.Count;i++)for(int j=i+1;j<bodies.Count;j++){
+   var a=bodies[i];var b=bodies[j];float reach=a.broadRadius+b.broadRadius+2+2*longest;
+   if((a.position-b.position).sqrMagnitude<=reach*reach)pairs.Add((a,b));
   }
   int steps=Mathf.Clamp(Mathf.CeilToInt(longest/.12f),1,96);float h=dt/steps;
   for(int step=0;step<steps;step++){
@@ -58,9 +74,12 @@ public class VehicleImpacts : MonoBehaviour {
     b.yaw+=(b.baseAngular+b.angular)*h;
    }
    // A few sequential iterations also propagate pushes through a queue of vehicles.
-   for(int iteration=0;iteration<3;iteration++)for(int i=0;i<bodies.Count;i++)for(int j=i+1;j<bodies.Count;j++){
-    var a=bodies[i];var b=bodies[j];
-    if((a.Center-b.Center).sqrMagnitude>(a.radius+b.radius+.05f)*(a.radius+b.radius+.05f))continue;
+   for(int iteration=0;iteration<3;iteration++)foreach(var pair in pairs){
+    var a=pair.a;var b=pair.b;
+    // Conservative circles about controller origins reject distant pairs without
+    // transforming body centres for every pair and solver iteration.
+    float reach=a.broadRadius+b.broadRadius+.05f;
+    if((a.position-b.position).sqrMagnitude>reach*reach)continue;
     if(a.height+2*a.halfHeight<b.height+.08f||b.height+2*b.halfHeight<a.height+.08f)continue;
     if(Contact(a,b,out var normal,out var depth,out var point))Resolve(a,b,normal,depth,point);
    }
@@ -76,7 +95,7 @@ public class VehicleImpacts : MonoBehaviour {
   if(game.cityTraffic)foreach(var a in game.cityTraffic.Actors)if(a)Add(a.vehicle,a.mode,false,null,a);
   if(game.tierFleet){foreach(var v in game.tierFleet.ParkedVehicles)Add(v,"tier",false,game.tierFleet,null);if(game.tierFleet.active)Add(game.tierFleet.active,"tier",game.vehicle=="tier",game.tierFleet,null);}
   if(game.vespaFleet){foreach(var v in game.vespaFleet.ParkedVehicles)Add(v,"scooter",false,game.vespaFleet,null);if(game.vespaFleet.active)Add(game.vespaFleet.active,"scooter",game.vehicle=="scooter",game.vespaFleet,null);}
-  if(game.mustang&&game.mustang.gameObject.activeInHierarchy)Add(game.mustang,"car",game.vehicle=="car",null,null);
+  foreach(var c in game.OwnedCars)if(c&&c.gameObject.activeInHierarchy)Add(c,"car",game.vehicle=="car"&&c==game.mustang,null,null);
   stale.Clear();foreach(var entry in tracked)if(!entry.Key||!entry.Value.seen)stale.Add(entry.Key);foreach(var v in stale)tracked.Remove(v);
  }
  void Add(TierVehicle v,string mode,bool player,TierFleet fleet,TrafficActor actor){
@@ -92,6 +111,7 @@ public class VehicleImpacts : MonoBehaviour {
   b.halfHeight=mode=="car"?.62f:(actor||player?.85f:.58f);
   b.mass=mode=="car"?1450:mode=="scooter"?(actor||player?200:115):(actor||player?100:25);
   b.inertia=b.mass*(b.half.x*b.half.x+b.half.y*b.half.y)/3;
+  b.broadRadius=b.radius+b.center.magnitude;
   bodies.Add(b);
  }
  static void Remember(Body b){b.last=Horizontal(b.vehicle.transform.position);b.lastYaw=b.vehicle.transform.eulerAngles.y*Mathf.Deg2Rad;b.lastHeight=b.vehicle.transform.position.y;b.initialized=true;}
@@ -136,26 +156,21 @@ public class VehicleImpacts : MonoBehaviour {
  }
  bool CanMove(Body b,Vector2 from,Vector2 to){
   var delta=to-from;if(delta.sqrMagnitude<1e-8f)return true;
-  var world=game.world;if(!world.Contains(to.x,-to.y)||!world.HasGround(to.x,-to.y)||world.IsWater(to.x,-to.y))return false;
-  if(Mathf.Abs(world.GroundHeight(to.x,-to.y)-world.GroundHeight(from.x,-from.y))>.4f+delta.magnitude*.65f)return false;
-  var offset=b.Right*b.center.x+b.Forward*b.center.y;
-  var center=new Vector3(from.x+offset.x,b.height+b.halfHeight+.08f,from.y+offset.y);
-  int count=Physics.BoxCastNonAlloc(center,new Vector3(b.half.x*.9f,Mathf.Max(.1f,b.halfHeight-.08f),b.half.y*.9f),new Vector3(delta.x,0,delta.y).normalized,hits,Quaternion.Euler(0,b.yaw*Mathf.Rad2Deg,0),delta.magnitude,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore);
-  for(int i=0;i<count;i++){
-   var hit=hits[i];if(hit.normal.y>.55f||hit.collider.transform.IsChildOf(b.vehicle.transform)||hit.collider.GetComponentInParent<TierVehicle>())continue;
-   var obstacle=hit.collider.GetComponent<FlightObstacle>();if(obstacle&&obstacle.label!="le sol"&&obstacle.label!="la mer")return false;
-  }
-  return true;
+  var world=game.world;if(!world.Contains(to.x,-to.y)||!world.HasGround(to.x,-to.y)||!world.Driveable(to.x,-to.y,b.height))return false;
+  if(Mathf.Abs(world.GroundHeight(to.x,-to.y,b.height)-world.GroundHeight(from.x,-from.y,b.height))>.4f+delta.magnitude*.65f)return false;
+  return !SceneryBlocked(b,from,to,out _);
  }
+ bool SceneryBlocked(Body b,Vector2 from,Vector2 to,out float distance){return SceneryCollision.Box(new Vector3(from.x,b.height,from.y),new Vector3(to.x,b.height,to.y),new Vector3(b.center.x,b.halfHeight+.08f,b.center.y),new Vector3(b.half.x*.9f,Mathf.Max(.1f,b.halfHeight-.08f),b.half.y*.9f),Quaternion.Euler(0,b.yaw*Mathf.Rad2Deg,0),b.vehicle.transform,out distance);}
+
  void Commit(Body b,float dt){
   var original=Horizontal(b.vehicle.transform.position);var shift=b.position-original;
   float yawShift=Mathf.DeltaAngle(b.vehicle.transform.eulerAngles.y,b.yaw*Mathf.Rad2Deg);
   bool displaced=shift.sqrMagnitude>.000001f||Mathf.Abs(yawShift)>.001f;
   if(b.player&&b.mode=="car"){
    var s=game.car;s.x=b.position.x;s.z=-b.position.y;s.heading=b.yaw;
-   var impulseVelocity=b.velocity-b.baseVelocity;s.vx+=impulseVelocity.x;s.vz-=impulseVelocity.y;
+   var impulseVelocity=b.velocity-b.baseVelocity;s.vx+=impulseVelocity.x;s.vz-=impulseVelocity.y;if(b.recovered){s.vx=s.vz=s.speed=s.verticalVelocity=0;s.altitude=b.height;s.airborne=false;}
    s.speed=Vector2.Dot(new Vector2(s.vx,-s.vz),b.Forward);
-   if(displaced&&!s.airborne)s.altitude=game.world.GroundHeight(s.x,s.z)+.04f;
+   if(displaced&&!s.airborne)s.altitude=game.world.GroundHeight(s.x,s.z,s.altitude)+.04f;
    s.rollVelocity=Mathf.Clamp(s.rollVelocity+b.lean*.01f,-2,2);
    // Translational momentum now belongs to CarState, do not apply it twice next frame.
    b.kick=Vector2.zero;
@@ -163,11 +178,12 @@ public class VehicleImpacts : MonoBehaviour {
    var s=game.scooter;s.x=b.position.x;s.z=-b.position.y;s.heading=b.yaw;
    var impulseVelocity=b.velocity-b.baseVelocity;float forwardChange=Vector2.Dot(impulseVelocity,b.Forward);
    float prior=s.speed;s.speed=Mathf.Max(0,s.speed+forwardChange);b.kick-=b.Forward*(s.speed-prior);
-   if(displaced&&!s.airborne){s.altitude=game.world.GroundHeight(s.x,s.z)+.04f;s.contactHeight=s.altitude;}
+   if(b.recovered){s.speed=s.verticalVelocity=0;s.altitude=s.contactHeight=b.height;s.airborne=false;}
+   if(displaced&&!s.airborne){s.altitude=game.world.GroundHeight(s.x,s.z,s.altitude)+.04f;s.contactHeight=s.altitude;}
    s.leanVelocity=Mathf.Clamp(s.leanVelocity+b.lean*.015f,-2,2);
   }else{
    var p=b.vehicle.transform.position;p.x=b.position.x;p.z=b.position.y;
-   if(displaced)p.y=game.world.GroundHeight(p.x,-p.z)+.04f;
+   if(displaced)p.y=game.world.GroundHeight(p.x,-p.z,p.y)+.04f;
    var rotation=b.vehicle.transform.eulerAngles;rotation.y=b.yaw*Mathf.Rad2Deg;
    b.vehicle.transform.SetPositionAndRotation(p,Quaternion.Euler(rotation));
    if(b.actor){

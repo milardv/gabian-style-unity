@@ -1,6 +1,33 @@
 using System;using System.Collections.Generic;using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using GabianStyle;
 public static class HistoricSloopBaker {
  const string Folder="Assets/Gabian/Models/HistoricSloop";public const string PrefabPath=Folder+"/HistoricSloop.prefab";
+ public const string WebMarinaPath=Folder+"/WebMarina.prefab";
+ public static void BakeWebMarina(){
+  var importer=(ModelImporter)AssetImporter.GetAtPath(Folder+"/WebMarina.fbx");
+  if(!importer)throw new Exception("Run Tools/prepare-sloop-marina-lod.py before building Web");
+  if(!importer.isReadable||importer.importAnimation||importer.materialImportMode!=ModelImporterMaterialImportMode.None){importer.isReadable=true;importer.importAnimation=false;importer.materialImportMode=ModelImporterMaterialImportMode.None;importer.SaveAndReimport();}
+  var original=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(Folder+"/LowPolySloop.fbx"));
+  var distant=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(Folder+"/WebMarina.fbx"));
+  var root=new GameObject("Voilier ancien — marina Web");
+  try{
+   var hull=Read(original.GetComponentsInChildren<MeshFilter>().Single(f=>f.name=="Main hull"));
+   var hullBounds=hull.bounds.Values.Where(b=>b.min.y< -1.5f).OrderByDescending(b=>b.size.z).First();
+   float scale=6f/hullBounds.size.z;var center=new Vector3(hullBounds.center.x,0,hullBounds.center.z);
+   var visual=new GameObject("Visuel normalisé").transform;visual.SetParent(root.transform,false);visual.localPosition=Vector3.down*.35f;
+   foreach(var filter in distant.GetComponentsInChildren<MeshFilter>()){
+    var material=AssetDatabase.LoadAssetAtPath<Material>(Folder+(filter.name=="WebMarinaCloth"?"/ToileEcrue.mat":"/BoisEtBleu.mat"));
+    var part=Part(filter.name,Read(filter),null,true,visual,Vector3.zero,scale,center,material);
+    part.GetComponent<MeshRenderer>().shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;
+   }
+   var expected=AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath).GetComponentsInChildren<MeshRenderer>().Select(r=>r.bounds).Aggregate((a,b)=>{a.Encapsulate(b);return a;});
+   var actual=root.GetComponentsInChildren<MeshRenderer>().Select(r=>r.bounds).Aggregate((a,b)=>{a.Encapsulate(b);return a;});
+   if(Vector3.Distance(expected.center,actual.center)>.2f||Vector3.Distance(expected.size,actual.size)>.4f)throw new Exception($"Distant sloop bounds differ: {expected} versus {actual}");
+   int triangles=root.GetComponentsInChildren<MeshFilter>().Sum(f=>f.sharedMesh.triangles.Length/3);
+   if(triangles>1500)throw new Exception("Distant sloop exceeds its triangle budget: "+triangles);
+   PrefabUtility.SaveAsPrefabAsset(root,WebMarinaPath);AssetDatabase.SaveAssets();
+   File.WriteAllText("/tmp/gabian-sloop-lod-validation.json",Newtonsoft.Json.JsonConvert.SerializeObject(new{triangles,bounds=actual.ToString(),originalTriangles=10699},Newtonsoft.Json.Formatting.Indented));
+  }finally{UnityEngine.Object.DestroyImmediate(original);UnityEngine.Object.DestroyImmediate(distant);UnityEngine.Object.DestroyImmediate(root);}
+ }
  class Geometry{public Vector3[] v;public Vector2[] uv;public int[] triangles,group;public Dictionary<int,Bounds> bounds;}
  static Geometry Read(MeshFilter f){var m=f.sharedMesh;var g=new Geometry{v=m.vertices,uv=m.uv,triangles=m.triangles};g.group=Enumerable.Range(0,g.v.Length).ToArray();var unique=new Dictionary<Vector3Int,int>();for(int i=0;i<g.v.Length;i++){g.v[i]=f.transform.TransformPoint(g.v[i]);var p=g.v[i];var key=new Vector3Int(Mathf.RoundToInt(p.x*1000),Mathf.RoundToInt(p.y*1000),Mathf.RoundToInt(p.z*1000));if(unique.TryGetValue(key,out var j))Union(g.group,i,j);else unique[key]=i;}for(int i=0;i<g.triangles.Length;i+=3){Union(g.group,g.triangles[i],g.triangles[i+1]);Union(g.group,g.triangles[i+1],g.triangles[i+2]);}g.bounds=new Dictionary<int,Bounds>();for(int i=0;i<g.v.Length;i++){g.group[i]=Find(g.group,i);if(!g.bounds.TryGetValue(g.group[i],out var b))b=new Bounds(g.v[i],Vector3.zero);else b.Encapsulate(g.v[i]);g.bounds[g.group[i]]=b;}return g;}
  static int Find(int[] p,int a){while(p[a]!=a){p[a]=p[p[a]];a=p[a];}return a;}static void Union(int[] p,int a,int b){p[Find(p,a)]=Find(p,b);}

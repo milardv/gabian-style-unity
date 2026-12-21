@@ -14,3 +14,7 @@ for r in roads.values():
   for i in range(n):
    t=i/n;u=(i+1)/n;segments.append([round(a[0]+(b[0]-a[0])*t,2),round(a[2]+(b[2]-a[2])*t,2),round(a[0]+(b[0]-a[0])*u,2),round(a[2]+(b[2]-a[2])*u,2),ids[name],float(r.get('width')or 4)])
 p=root/'ExternalData/Marseille/streets.json';p.write_text(json.dumps(dict(source='IGN BD TOPO — Licence Ouverte 2.0 ; voirie préparée dans gabian-style',names=names,segments=segments),ensure_ascii=False,separators=(',',':')));print(len(segments),'segments,',len(names)-1,'street names')
+
+# Flat numeric arrays are supported by Unity JsonUtility, unlike the web's nested arrays.
+native=root/'Assets/Gabian/Resources/StreetNames.json'
+native.write_text(json.dumps(dict(names=names,segments=[value for segment in segments for value in segment]),ensure_ascii=False,separators=(',',':')))

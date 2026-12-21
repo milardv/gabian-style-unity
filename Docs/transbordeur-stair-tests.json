@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "duration": 1.12,
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "TransporterBridgeTests.ElevatorCarriesPassengerAndReleasesAtWalkableUpperLanding",
+      "Status": "Passed",
+      "Duration": 0.1309861,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.NacelleCarriesPassengerAcrossInNinetySeconds",
+      "Status": "Passed",
+      "Duration": 0.1587414,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.PedestrianCanCrossUpperPasserelleAboveWater",
+      "Status": "Passed",
+      "Duration": 0.1683593,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.SouthStaircaseAllowsReturningFromPasserelleToQuay",
+      "Status": "Passed",
+      "Duration": 0.0839204,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.StaircaseReachesUpperLandingAndPasserelle(0)",
+      "Status": "Passed",
+      "Duration": 0.0719489,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "TransporterBridgeTests.StaircaseReachesUpperLandingAndPasserelle(1)",
+      "Status": "Passed",
+      "Duration": 0.0475121,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

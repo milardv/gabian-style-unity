@@ -1,0 +1,271 @@
+{
+  "date": "2026-10-14",
+  "scope": "Web local, voiture, 1440x900, GPU Intel Iris Xe via ANGLE",
+  "cache": "21c4d3ee98a26637",
+  "build": {
+    "bytes": 69758466,
+    "seconds": 127.615349,
+    "result": "Succeeded"
+  },
+  "before": {
+    "drawCallsPerFrame": 907.8765432098766,
+    "note": "Mesure des appels seulement : compilation concurrente, cadence non comparable."
+  },
+  "after": {
+    "counts": {
+      "bufferSubData": 88563,
+      "bufferData": 84,
+      "drawArrays": 3705,
+      "drawElements": 93359,
+      "drawElementsInstanced": 37635
+    },
+    "frames": 195,
+    "frameMedianMs": 43.69999998807907,
+    "frameP95Ms": 94.19999998807907,
+    "fps": 23.92821502685547,
+    "traffic": 13,
+    "scale": 0.3499999940395355,
+    "driving": {
+      "distance": 25.75275225965356,
+      "fps": 13.671875953674316,
+      "error": ""
+    },
+    "errors": []
+  },
+  "afterDrawCallsPerFrame": 690.7641025641026,
+  "drawCallReductionPercent": 23.914313269748554,
+  "limitations": [
+    "Charge importante des autres applications sur la machine.",
+    "Cadence non stabilisee : le probleme de saccades reste ouvert.",
+    "Scenario court : stationnement puis trois secondes de conduite, pas de validation tactile sur appareil physique."
+  ],
+  "tests": {
+    "result": "Passed",
+    "total": "95",
+    "passed": "95",
+    "failed": "0"
+  },
+  "performanceStatus": "Interpolation des virages ajoutee; saccades generales non declarees resolues",
+  "latestExperiments": {
+    "movingWithSystemLoad": {
+      "counts": {
+        "bufferData": 774,
+        "bufferSubData": 92584,
+        "drawArrays": 4541,
+        "drawElements": 86631,
+        "drawElementsInstanced": 38764
+      },
+      "frames": 239,
+      "averageFps": 15.9128587884095,
+      "canvas": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "sectors": 12,
+      "frameMedianMs": 51.69999998807907,
+      "frameP95Ms": 129.0999999642372,
+      "fps": 16.765287399291992,
+      "traffic": 13,
+      "scale": 0.3499999940395355,
+      "driving": {
+        "distance": 174.54709091244985,
+        "fps": 16.765287399291992,
+        "error": ""
+      },
+      "errors": []
+    },
+    "lowerResolution": [
+      {
+        "ratio": 1,
+        "available": true,
+        "fps": 17.825978558962852,
+        "width": 1440,
+        "height": 900,
+        "playing": false
+      },
+      {
+        "ratio": 0.6,
+        "available": true,
+        "fps": 20.073561498659686,
+        "width": 864,
+        "height": 540,
+        "playing": false
+      }
+    ],
+    "containersTemporarilyPaused": [
+      {
+        "version": "old",
+        "frames": 182,
+        "averageFps": 12.09101478159774,
+        "medianMs": 66.69999999999709,
+        "p95Ms": 116.69999999999709,
+        "maximumMs": 1183.3000000000175,
+        "distance": 178.2246834774286,
+        "scale": 0.3499999940395355,
+        "traffic": 13,
+        "sectors": 12,
+        "error": "",
+        "errors": []
+      },
+      {
+        "version": "new",
+        "frames": 195,
+        "averageFps": 12.97871490753102,
+        "medianMs": 66.69999999999709,
+        "p95Ms": 133.3000000000029,
+        "maximumMs": 400,
+        "distance": 184.6424171274762,
+        "scale": 0.3499999940395355,
+        "traffic": 13,
+        "sectors": 12,
+        "error": "",
+        "errors": []
+      }
+    ],
+    "verifiedDesktopComparison": {
+      "viewport": "1920x1080 CSS",
+      "serviceWorkers": "blocked",
+      "baselineFilesVerified": true,
+      "before": {
+        "counts": {
+          "bufferSubData": 179031,
+          "drawArrays": 9196,
+          "drawElements": 192729,
+          "drawElementsInstanced": 74614,
+          "bufferData": 415
+        },
+        "frames": 484,
+        "averageFps": 32.233144196778866,
+        "canvas": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "sectors": 12,
+        "frameMedianMs": 29,
+        "frameP95Ms": 48.59999996423721,
+        "fps": 34.44881820678711,
+        "traffic": 21,
+        "scale": 0.6000000238418579,
+        "driving": {
+          "distance": 177.47196028554197,
+          "fps": 34.44881820678711,
+          "error": ""
+        },
+        "errors": [],
+        "baselineRoutedFiles": [
+          "Web.loader.js",
+          "Web.framework.js.gz",
+          "Web.wasm.gz",
+          "Web.data.gz"
+        ],
+        "drawCallsPerFrame": 571.3615702479339,
+        "trianglesPerFrame": 4793512.363636363,
+        "woodTrianglesPerFrame": 1983121.5516528925
+      },
+      "after": {
+        "counts": {
+          "bufferSubData": 153572,
+          "drawArrays": 9690,
+          "drawElements": 195579,
+          "drawElementsInstanced": 57094,
+          "bufferData": 394
+        },
+        "frames": 510,
+        "averageFps": 33.9497543635689,
+        "canvas": {
+          "width": 1600,
+          "height": 900,
+          "dpr": 1
+        },
+        "sectors": 12,
+        "frameMedianMs": 27.900000035762787,
+        "frameP95Ms": 44.5,
+        "fps": 34.1796875,
+        "traffic": 18,
+        "scale": 0.5,
+        "driving": {
+          "distance": 177.54915626210638,
+          "fps": 34.1796875,
+          "error": ""
+        },
+        "errors": [],
+        "baselineRoutedFiles": [],
+        "drawCallsPerFrame": 514.4372549019607,
+        "trianglesPerFrame": 2830918.156862745,
+        "woodTrianglesPerFrame": 174790.55490196077
+      },
+      "fpsChangePercent": 5.32560570669236,
+      "note": "Essais sequentiels sur 15 secondes et environ 178 metres; autres applications non controlees. Le trajet finit devant une facade."
+    }
+  },
+  "benchmarkCaveats": [
+    "Les contextes Chromium du test avec conteneurs suspendus ont ete geles puis reactives ; les chiffres ne prouvent pas la fluidite dans le navigateur de l utilisateur.",
+    "Les anciens et nouveaux traces ne permettent pas de conclure a une amelioration suffisante.",
+    "Les anciens essais avec substitution de build pouvaient etre court-circuites par le service worker; seule la comparaison verifiedDesktopComparison confirme le chargement des anciens fichiers data et wasm."
+  ],
+  "webRenderProfile": {
+    "rendering": "Forward",
+    "ssao": false,
+    "depthCopy": false,
+    "opaqueCopy": false,
+    "nativeSettingsRestored": true
+  },
+  "minimap": {
+    "poiDots": false,
+    "expandedMapPoiDots": true,
+    "districtBoundariesPreserved": true
+  },
+  "containers": {
+    "rule": "stopped, unpaused (observed only; not modified during this task)",
+    "apps-import-export-1": "stopped, unpaused (observed only; not modified during this task)"
+  },
+  "webPerformanceChanges": {
+    "distantSloop": {
+      "triangles": 1211,
+      "bounds": "Center: (0.00, 2.31, 1.46), Extents: (1.07, 3.42, 4.41)",
+      "originalTriangles": 10699
+    },
+    "smallMooringFullDetailWebRadiusMeters": 120,
+    "perInstanceWebFrustumCulling": true,
+    "maximumCanvasPixels": 1440000,
+    "nativeCatalogAndRenderProfileRestored": true,
+    "resize1920x1080To1600x900Verified": true,
+    "districtMapAndPoiVisibilityChecksPassed": true
+  },
+  "flightPresentation": {
+    "fixedPhysicsHz": 60,
+    "renderInterpolation": true,
+    "physicsUnchanged": true,
+    "resetsOnPauseCollisionRecoveryAndTeleport": true,
+    "unitRenderRates": [
+      35,
+      90,
+      144
+    ],
+    "browserTurn": {
+      "turn": {
+        "frames": 453,
+        "averageFps": 37.735534711618904,
+        "medianMs": 16.700000000000728,
+        "p95Ms": 50,
+        "cameraTurnDegrees": 281.5253028869629,
+        "headingTurnRadians": 5.047845959663391,
+        "collision": false,
+        "reports": 45
+      },
+      "firstPersonChecked": true,
+      "pauseAndRecoveryChecked": true,
+      "final": {
+        "vehicle": "bird",
+        "sectors": 12,
+        "heading": 8.238519668579102,
+        "cameraYaw": 112.0321044921875,
+        "playing": true,
+        "error": ""
+      },
+      "errors": []
+    }
+  }
+}

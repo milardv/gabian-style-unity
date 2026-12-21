@@ -1,0 +1,18 @@
+{
+    "startupMs": 0.0,
+    "coldTravelMs": 0.0,
+    "warmTravelMs": 0.0,
+    "terrainSectors": 236,
+    "cachedDetailSectors": 17,
+    "detailLoads": 0,
+    "multiplayerPeers": 0,
+    "moved": false,
+    "human": false,
+    "aircraft": false,
+    "warmCache": false,
+    "multiplayerConnected": false,
+    "p95FrameMs": 0.0,
+    "memoryMb": 515.9213256835938,
+    "graphics": "Mesa Intel(R) Iris(R) Xe Graphics (RPL-P)",
+    "errors": []
+}

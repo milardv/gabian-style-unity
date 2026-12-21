@@ -1,0 +1,12 @@
+{
+  "origin": "http://localhost:4184",
+  "code": "XN6M4W",
+  "joinedByInvite": true,
+  "unityRemoteLabels": true,
+  "movement": true,
+  "human": true,
+  "aircraft": true,
+  "meetAtBorely": true,
+  "leave": true,
+  "errors": []
+}

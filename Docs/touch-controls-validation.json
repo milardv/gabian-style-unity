@@ -1,0 +1,804 @@
+{
+  "build": {
+    "bytes": 61795060,
+    "seconds": 120.51261699999999,
+    "result": "Succeeded"
+  },
+  "cache": "a10ee0343e61cf87",
+  "layout": [
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "bird",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "touch-cry",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "plane",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "touch-plane-power",
+        "touch-plane-gear",
+        "touch-plane-flaps",
+        "touch-plane-brake"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "human",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-run",
+        "touch-paint",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "tier",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "touch-wheelie",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "scooter",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "car",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "boat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-trim-down",
+        "touch-trim-up",
+        "touch-tilt",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "vehicle": "sailboat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "bird",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "touch-cry",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "plane",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "touch-plane-power",
+        "touch-plane-gear",
+        "touch-plane-flaps",
+        "touch-plane-brake"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "human",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-run",
+        "touch-paint",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "tier",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "touch-wheelie",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "scooter",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "car",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "boat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-trim-down",
+        "touch-trim-up",
+        "touch-tilt",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 667,
+        "height": 375
+      },
+      "vehicle": "sailboat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "bird",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "touch-cry",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "plane",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "touch-plane-power",
+        "touch-plane-gear",
+        "touch-plane-flaps",
+        "touch-plane-brake"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "human",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-run",
+        "touch-paint",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "tier",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "touch-wheelie",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "scooter",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "car",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "boat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-trim-down",
+        "touch-trim-up",
+        "touch-tilt",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 568,
+        "height": 320
+      },
+      "vehicle": "sailboat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "bird",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "touch-cry",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "plane",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "touch-plane-power",
+        "touch-plane-gear",
+        "touch-plane-flaps",
+        "touch-plane-brake"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "human",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-run",
+        "touch-paint",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "tier",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "touch-wheelie",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "scooter",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "car",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-handbrake",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "boat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-trim-down",
+        "touch-trim-up",
+        "touch-tilt",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "vehicle": "sailboat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "up",
+        "left",
+        "down",
+        "right",
+        "touch-glide",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "bird",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "plane",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "human",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "tier",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "scooter",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "car",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "boat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "tier-interact",
+        "quick-nitro"
+      ],
+      "overflow": false
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "vehicle": "sailboat",
+      "outside": [],
+      "covered": [],
+      "controls": [
+        "quick-nitro"
+      ],
+      "overflow": false
+    }
+  ],
+  "actualUnityTouch": {
+    "before": {
+      "heading": 1.5707963705062866,
+      "altitude": 249.64999389648438
+    },
+    "after": {
+      "heading": 1.6696877479553223,
+      "altitude": 254.06637573242188
+    },
+    "vehicle": "plane",
+    "power": 45,
+    "flaps": 0,
+    "messages": [
+      {
+        "method": "SetFlightDrag",
+        "arg": "0.997:0.547"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "0:0"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "-0.397:-0.472"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "0:0"
+      },
+      {
+        "method": "SetAircraftPower",
+        "arg": "45"
+      },
+      {
+        "method": "CycleAircraftFlaps",
+        "arg": ""
+      }
+    ],
+    "errors": [],
+    "input": "Chromium mobile emulation and CDP touch, actual Unity Web engine"
+  },
+  "notes": [
+    "Gestes tactiles CDP dans Chromium mobile emule ; aucun telephone physique teste.",
+    "Les volets restent rentres au-dessus de 240 km/h ; le bouton transmet bien la commande et le jeu explique cette limite."
+  ],
+  "publicUnityTouch": {
+    "before": {
+      "heading": 1.5707963705062866,
+      "altitude": 249.64999389648438
+    },
+    "after": {
+      "heading": 1.6792744398117065,
+      "altitude": 254.87632751464844
+    },
+    "vehicle": "plane",
+    "power": 45,
+    "flaps": 0,
+    "messages": [
+      {
+        "method": "SetFlightDrag",
+        "arg": "0.997:0.547"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "0:0"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "-0.397:-0.472"
+      },
+      {
+        "method": "SetFlightDrag",
+        "arg": "0:0"
+      },
+      {
+        "method": "SetAircraftPower",
+        "arg": "45"
+      },
+      {
+        "method": "CycleAircraftFlaps",
+        "arg": ""
+      }
+    ],
+    "errors": [],
+    "input": "Chromium mobile emulation and CDP touch, actual Unity Web engine"
+  },
+  "deployment": {
+    "url": "https://gabian-style-unity.gabian-style-unity-web.workers.dev",
+    "version": "c4381d92-43ff-4f9f-b19c-12ca700e221d"
+  }
+}

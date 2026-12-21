@@ -1,0 +1,40 @@
+{
+  "developmentAttempts": [
+    {
+      "tokens": 13072,
+      "calls": 2,
+      "errors": [
+        "Destination inconnue."
+      ],
+      "attempt": "first",
+      "issue": "Unknown destination"
+    },
+    {
+      "tokens": 13056,
+      "calls": 2,
+      "errors": [
+        "Destination inconnue."
+      ],
+      "attempt": "second",
+      "issue": "Target name instead of identifier"
+    },
+    {
+      "tokens": 13154,
+      "calls": 2,
+      "errors": [
+        "Véhicule indisponible."
+      ],
+      "attempt": "third",
+      "issue": "Person identifier used as vehicle target"
+    },
+    {
+      "tokens": 13630,
+      "calls": 1,
+      "errors": [],
+      "attempt": "fourth",
+      "issue": "Shared schema references constrained narrative fields"
+    }
+  ],
+  "developmentTokens": 52912,
+  "note": "Intermediate protocol attempts exposed target and shared-schema bugs. These are development validation costs, not production savings. Final accepted strategy is recorded separately in agents-strategy-protocol.json."
+}
